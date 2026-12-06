@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/bundle-llm-clean.test.ts"
+      ],
+      "started": "2026-11-24T00:20:33Z",
+      "finished": "2026-11-24T00:20:37Z",
+      "exit": 0,
+      "tree": "git:9f44334f47f416df49fb36b959d85e2b21614634",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "2600555facb10611fefd824e8bf3a28652d97bf24cbc1f5df5372a5a6c569a42"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/bundle-llm-clean.test.ts"
+      ],
+      "started": "2026-11-24T00:23:33Z",
+      "finished": "2026-11-24T00:23:35Z",
+      "exit": 0,
+      "tree": "git:801040361c61d8d5ff76f86c1ebbfb1055dfff0b",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "de6efa2c51a01e9479fa54138cc30d4dc8f484bbcba4529732d9743a87c69384"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "de6efa2c51a01e9479fa54138cc30d4dc8f484bbcba4529732d9743a87c69384"
+  }
+}

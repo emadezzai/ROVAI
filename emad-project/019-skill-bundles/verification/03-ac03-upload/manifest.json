@@ -1,0 +1,75 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skill-files-tab.test.tsx"
+      ],
+      "started": "2026-11-24T17:40:11Z",
+      "finished": "2026-11-24T17:40:14Z",
+      "exit": 0,
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "run.log": "74b80e1d6fbfc408083d543b9ac2e56cea344894917c1c18e902447305685402"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo",
+        "skillFiles before mixed upload: 0 records"
+      ],
+      "at": "2026-11-24T17:40:15Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "47cecbbd85e51463c49f79f8364868130c6fc9bdff5901ad5d31b9cdf7287d5a"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo",
+        "skillFiles after mixed upload: [references/notes.csv, references/rules.md] (2 rejected)"
+      ],
+      "at": "2026-11-24T17:40:15Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "5afa2e2ca81139359c748c23a219bc36d67c8368d4ffd7836daf22e42335eb20",
+        "db-proof.json": "5078080a4b00a0fe9bb07e9d0cd86f7dc5029135f438c038c3762dc835822cb1"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/019-skill-bundles/verification/03-ac03-upload/interrogate.md"
+      ],
+      "at": "2026-11-24T17:40:15Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "7136c1f5f830dd0c91dde39768347533e8ebe2145e31b0677a3e80e43e1a1796"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "74b80e1d6fbfc408083d543b9ac2e56cea344894917c1c18e902447305685402",
+    "state-before.txt": "47cecbbd85e51463c49f79f8364868130c6fc9bdff5901ad5d31b9cdf7287d5a",
+    "state-after.txt": "5afa2e2ca81139359c748c23a219bc36d67c8368d4ffd7836daf22e42335eb20",
+    "db-proof.json": "5078080a4b00a0fe9bb07e9d0cd86f7dc5029135f438c038c3762dc835822cb1",
+    "interrogate.md": "7136c1f5f830dd0c91dde39768347533e8ebe2145e31b0677a3e80e43e1a1796"
+  }
+}

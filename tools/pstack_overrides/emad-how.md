@@ -1,0 +1,4 @@
+- Invoked automatically in `emad-01-design`, `emad-02-plan`, and `emad-03-action` whenever grounding an unfamiliar subsystem, tracing runtime flow, or teaching how a module works (incorporates the merged **Progressive Visual Teaching** procedure from `teach`).
+- Explorer and explainer models resolve from `how explorer` and `how explainer` in `emad-project/PROJECT.md`. Use `emad-caveman` (`cavecrew-investigator`) compression for subagent exploration outputs.
+- Write all explanations in concise English with exact `file:line` citations. Never edit repository code from this skill.
+- Load `.agents/skills/emad-principles/references/automatic-delegation.md` only when coordinating helpers. Automatically execute applicable helpers in the same run and return to the current owner.

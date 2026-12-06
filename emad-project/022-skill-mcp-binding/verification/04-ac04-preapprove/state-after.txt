@@ -1,0 +1,1 @@
+{"skillPreApproved":["skill-linear-triage:mcp__linear__create_issue"]}

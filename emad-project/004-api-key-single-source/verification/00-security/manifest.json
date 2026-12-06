@@ -1,0 +1,115 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/004-api-key-single-source/verification/00-security"
+      ],
+      "started": "2026-11-24T00:12:54Z",
+      "finished": "2026-11-24T00:13:27Z",
+      "exit": 1,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "536d134f810755767859ddc7a48e78dd577513e657bb2432da2259916911e943",
+        "security-report.json": "795b13b8a4549febfd6db377ad7ed636c54a76f3082f694a0ccc16e8c435b4be",
+        "security-report.md": "813fb2818505086de1af985c1ed1a457168792e48f9025a7cc63472ace7e1217"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/004-api-key-single-source/verification/00-security"
+      ],
+      "started": "2026-11-24T00:15:33Z",
+      "finished": "2026-11-24T00:16:15Z",
+      "exit": 1,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "d74c9bff02db94e2c192648e610d6534eaa950a8e5566974c34992398514cd21",
+        "security-report.json": "0c61fde8ad9f30e4058d84323c2540a45a427e38a807d33e911095b28be5e67a",
+        "security-report.md": "5c36a35ad8f4a9dfd6af0efa356e719a51618c87967f6b0a7d6808785319433e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/004-api-key-single-source/verification/00-security"
+      ],
+      "started": "2026-11-24T06:47:34Z",
+      "finished": "2026-11-24T06:47:57Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "f43fdac3f6af64fd628a356382dadb934cb240b3e1e6dd89b58fb28dda94dc69",
+        "security-report.json": "0cdb1558974583e828adaed2933c7e84356555f78b0ad3e10347f631db21c6f6",
+        "security-report.md": "c3ab1a951df6748241940b2dbc66e3ad0d8b403d09b9d765fe27a384f4a97baa"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/004-api-key-single-source/verification/00-security"
+      ],
+      "started": "2026-11-24T06:50:48Z",
+      "finished": "2026-11-24T06:51:08Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "d50e7bb258434cc65f373f670d0500755d80dea45521f6f32e3a704e63d591d7",
+        "security-report.json": "b2c00c39632462421a66ed8c8669e4abdd2d8b54a54c32deb8a8576587feb56d",
+        "security-report.md": "ec2a5693516b0f9d5ee9791607871c17e5a9e1f4dc5eb96277af2ac9bea913b3"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/004-api-key-single-source/verification/00-security"
+      ],
+      "started": "2026-11-24T06:51:45Z",
+      "finished": "2026-11-24T06:52:04Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "f10c530620680217f82c3af7a97f9b64ef8c84c53b9d8f63aa6b1fc002580062",
+        "security-report.json": "0b7f6b660db82941497d8d1ecdddc4ab5928a4f7465b6e7f32e2e2836b1de3c1",
+        "security-report.md": "14908a0d3598b8f0b9c2d95ac70df9cb54daddc4c37f768ceb92be88819ad87f"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "f10c530620680217f82c3af7a97f9b64ef8c84c53b9d8f63aa6b1fc002580062",
+    "security-report.json": "0b7f6b660db82941497d8d1ecdddc4ab5928a4f7465b6e7f32e2e2836b1de3c1",
+    "security-report.md": "14908a0d3598b8f0b9c2d95ac70df9cb54daddc4c37f768ceb92be88819ad87f"
+  }
+}

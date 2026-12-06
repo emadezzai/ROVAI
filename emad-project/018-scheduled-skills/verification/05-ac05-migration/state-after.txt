@@ -1,0 +1,1 @@
+500 v2 stores (migrate x1 == migrate x3, legacy interval & prompt preserved)

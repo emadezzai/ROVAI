@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-book-to-site to turn this book, article, docs site, video, course folder or language course into an interactive Egyptian Arabic item in my library (~/Desktop/Library, http://localhost:10001)."
+  display_name: "Emad Book to Site"
+  short_description: "Any source (book, article, docs, video, course folder, language course) to an interactive Egyptian Arabic site in a one-port library, with one locked design, tags, folders, and coverage gates"

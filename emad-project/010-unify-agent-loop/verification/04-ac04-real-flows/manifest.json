@@ -1,0 +1,48 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run build && SCREENSHOT_DIR=../emad-project/010-unify-agent-loop/verification/04-ac04-real-flows PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/010-unify-agent-loop/verification/04-ac04-real-flows/playwright-report.json npx playwright test tests/integration/unified-loop.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T01:39:28Z",
+      "finished": "2026-11-24T01:40:16Z",
+      "exit": 0,
+      "tree": "git:6946bfa97520efea10ff11805b06ad160219da88",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "7dcc2721b62bd1a51038a1a83de75c4d68d4ad4fdf7928e7dd569e4cf2a1c91a",
+        "ac04-quiz.png": "08debbdc9a911026ac1a592b1526098b9374e2fc2cd06fe4f3ec57ed9eb75a91",
+        "playwright-report.json": "a8ab3c9a6a2106246e3d69d84351330558a0e8d862be4c8b5a129e3d16f4b572"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run build && SCREENSHOT_DIR=../emad-project/010-unify-agent-loop/verification/04-ac04-real-flows PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/010-unify-agent-loop/verification/04-ac04-real-flows/playwright-report.json npx playwright test tests/integration/unified-loop.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T09:16:38Z",
+      "finished": "2026-11-24T09:17:02Z",
+      "exit": 0,
+      "tree": "git:22ec72bd163ea99e48c28fa77b4ceb491f019070",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "run.log": "cda808098d04140c27d28bce91642ecdf75224b8a59be6cbfa61931a1dc68edf",
+        "ac04-quiz.png": "cc03a20b410739237bd44ea091d3cae10f53f69f5c939eae96fa6a8e14791448",
+        "playwright-report.json": "ca2b5ce9731002dd1098be79a87cc1a4dd21f9bdf2aa089a01a935f5cdcd4172"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "cda808098d04140c27d28bce91642ecdf75224b8a59be6cbfa61931a1dc68edf",
+    "ac04-quiz.png": "cc03a20b410739237bd44ea091d3cae10f53f69f5c939eae96fa6a8e14791448",
+    "playwright-report.json": "ca2b5ce9731002dd1098be79a87cc1a4dd21f9bdf2aa089a01a935f5cdcd4172"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts --reporter=json > /tmp/pw-004.json"
+      ],
+      "started": "2026-11-24T00:06:45Z",
+      "finished": "2026-11-24T00:08:13Z",
+      "exit": 1,
+      "tree": "git:ece418ade118414c25e57f44a4ce85b6da0c8172",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "5b09cef0a5801a329f8705c0a44b1bdfdeafb8bf9be4b370141eb2b492b422a4"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts tests/integration/onboarding-key.test.ts tests/integration/options-save.test.ts --reporter=json > /tmp/pw-004.json"
+      ],
+      "started": "2026-11-24T00:08:38Z",
+      "finished": "2026-11-24T00:09:28Z",
+      "exit": 1,
+      "tree": "git:110071ae94ed14b0d723daacc23df35a8f4625f1",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "301e700e990f37a896230de884238cc1bb76e78248bbd70f2fee34c2c283ac54"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts tests/integration/onboarding-key.test.ts tests/integration/options-save.test.ts --reporter=json > /tmp/pw-004.json"
+      ],
+      "started": "2026-11-24T00:09:47Z",
+      "finished": "2026-11-24T00:10:36Z",
+      "exit": 0,
+      "tree": "git:150c632a42731b22a7ea5ca53e08215bb7158b30",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "4a626b84f21b0fc1a669f80ae5e54f2f3613344729916462fc0afdaec8f963bd"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/004-api-key-single-source/verification/01-ac01-restart/screenshot.png",
+        "emad-project/004-api-key-single-source/verification/01-ac01-restart/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:11:07Z",
+      "tree": "git:150c632a42731b22a7ea5ca53e08215bb7158b30",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "75ad192c14c056b0091b137a72a37c0ee4710ef1cd009f925929a9a6cc871b4f",
+        "playwright-report.json": "0b9cb28d76850210efbfc2a5ddd950e98fb49831d95c5b1038999c0f8b4282dd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts -g 'AC-01'"
+      ],
+      "started": "2026-11-24T00:14:22Z",
+      "finished": "2026-11-24T00:14:43Z",
+      "exit": 0,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "4f47ad536f8f2e69eac65d25c9aa120f90c4bdbd399f7d0afb422ab490056159"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "4f47ad536f8f2e69eac65d25c9aa120f90c4bdbd399f7d0afb422ab490056159",
+    "screenshot.png": "75ad192c14c056b0091b137a72a37c0ee4710ef1cd009f925929a9a6cc871b4f",
+    "playwright-report.json": "0b9cb28d76850210efbfc2a5ddd950e98fb49831d95c5b1038999c0f8b4282dd"
+  }
+}

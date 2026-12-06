@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-codebase-design for this stage of the Emad project workflow."
+  display_name: "Emad Codebase Design"
+  short_description: "Vocabulary for deep-module design"

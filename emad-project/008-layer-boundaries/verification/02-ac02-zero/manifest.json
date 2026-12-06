@@ -1,0 +1,41 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "before",
+      "command": [
+        "cd ROVAI && npm run lint || true"
+      ],
+      "started": "2026-11-24T00:30:35Z",
+      "finished": "2026-11-24T00:30:52Z",
+      "exit": 0,
+      "tree": "git:5ab6549c96d29bd9137518f83fcf1159cb8c4910",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "before.log": "1fde460a44b71411b28ec6406d528e8908aaacce92af45907e3c49aadc161921"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx eslint src --quiet"
+      ],
+      "started": "2026-11-24T00:36:21Z",
+      "finished": "2026-11-24T00:36:29Z",
+      "exit": 0,
+      "tree": "git:d408f6fb40d686a00f014fce2087ec92a61c420f",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "617d7ff8c5f861204f86b5551c47118b8acdc3f79fbee857b5227cd09d9251a4"
+      }
+    }
+  ],
+  "files": {
+    "before.log": "1fde460a44b71411b28ec6406d528e8908aaacce92af45907e3c49aadc161921",
+    "run.log": "617d7ff8c5f861204f86b5551c47118b8acdc3f79fbee857b5227cd09d9251a4"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-architect for this stage of the Emad project workflow."
+  display_name: "Emad Architect"
+  short_description: "Sketch types and module boundaries before code"
+policy:
+  allow_implicit_invocation: false

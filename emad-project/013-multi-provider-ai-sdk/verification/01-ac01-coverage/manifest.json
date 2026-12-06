@@ -1,0 +1,201 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "red",
+      "command": [
+        "echo 'red proof: snapshot with unknown provider brand-new-provider fails the coverage test (observed manually, exit 1 expected below)'; cd ROVAI && sed -i.bak 's/\"zai\"$/\"zai\", \"brand-new-provider\"/' tests/fixtures/ai-sdk-npm-snapshot.json && (npx vitest run tests/unit/provider-catalog.test.ts; r=$?; mv tests/fixtures/ai-sdk-npm-snapshot.json.bak tests/fixtures/ai-sdk-npm-snapshot.json; test $r -ne 0)"
+      ],
+      "started": "2026-11-24T09:25:33Z",
+      "finished": "2026-11-24T09:25:36Z",
+      "exit": 0,
+      "tree": "git:d6e38e726d10ea2cee28815e2d77e8543962a443",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "red.log": "efcf1a1667e81863bd5b5a7ec4c47759249160bf38f988de122fe47ef36c5d8f"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-catalog.test.ts"
+      ],
+      "started": "2026-11-24T09:25:36Z",
+      "finished": "2026-11-24T09:25:38Z",
+      "exit": 0,
+      "tree": "git:d6e38e726d10ea2cee28815e2d77e8543962a443",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "run.log": "3671f47af919520e05098ceade0c537ddb756f5a394321fc2377116dd4eaa41b"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "red",
+      "command": [
+        "cd ROVAI && sed -i.bak 's/\"zai\"$/\"zai\", \"brand-new-provider\"/' tests/fixtures/ai-sdk-npm-snapshot.json && (npx vitest run tests/unit/provider-catalog.test.ts; r=$?; mv tests/fixtures/ai-sdk-npm-snapshot.json.bak tests/fixtures/ai-sdk-npm-snapshot.json; test $r -ne 0)"
+      ],
+      "started": "2026-11-24T11:28:14Z",
+      "finished": "2026-11-24T11:28:17Z",
+      "exit": 0,
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "red.log": "cb7caf7d5fc76898952c80314bb385c92f45279a40104767c5b711ed41afc32d"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-catalog.test.ts && node scripts/gen-provider-catalog.mjs --check"
+      ],
+      "started": "2026-11-24T11:28:18Z",
+      "finished": "2026-11-24T11:29:10Z",
+      "exit": 0,
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "0c4c1b5a95a06f65e5f3ace6b1870651fa4f822034cd5137dfd56321e9fc90ca"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "red",
+      "command": [
+        "cd ROVAI && sed -i.bak 's/\"zai\"$/\"zai\", \"brand-new-provider\"/' tests/fixtures/ai-sdk-npm-snapshot.json && (npx vitest run tests/unit/provider-catalog.test.ts; r=$?; mv tests/fixtures/ai-sdk-npm-snapshot.json.bak tests/fixtures/ai-sdk-npm-snapshot.json; test $r -ne 0)"
+      ],
+      "started": "2026-11-24T11:30:30Z",
+      "finished": "2026-11-24T11:30:33Z",
+      "exit": 0,
+      "tree": "git:fc54d2aff8816dd3f293d4ff13eb764f1ee4a00e",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "red.log": "1212d22cc0e535f612a711074095da5951f8d46676f380b49bd89fc15a00677e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-catalog.test.ts && node scripts/gen-provider-catalog.mjs --check"
+      ],
+      "started": "2026-11-24T11:30:33Z",
+      "finished": "2026-11-24T11:31:28Z",
+      "exit": 0,
+      "tree": "git:fc54d2aff8816dd3f293d4ff13eb764f1ee4a00e",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "443e2dcac74e0bd3737ac3869a917e7577019093d2a1c8b8a8cfc444d2f1271f"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "red",
+      "command": [
+        "cd ROVAI && sed -i.bak 's/\"zai\"$/\"zai\", \"brand-new-provider\"/' tests/fixtures/ai-sdk-npm-snapshot.json && (npx vitest run tests/unit/provider-catalog.test.ts; r=$?; mv tests/fixtures/ai-sdk-npm-snapshot.json.bak tests/fixtures/ai-sdk-npm-snapshot.json; test $r -ne 0)"
+      ],
+      "started": "2026-11-24T11:39:14Z",
+      "finished": "2026-11-24T11:39:17Z",
+      "exit": 0,
+      "tree": "git:f80eb7f64e548b76a2024fc487e8581e8c2f2001",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "red.log": "2f4187069559e41613253c053092c49fe62cdc6cce4588780ca016a1b1595e84"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-catalog.test.ts && node scripts/gen-provider-catalog.mjs --check"
+      ],
+      "started": "2026-11-24T11:39:17Z",
+      "finished": "2026-11-24T11:40:13Z",
+      "exit": 0,
+      "tree": "git:f80eb7f64e548b76a2024fc487e8581e8c2f2001",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "831403f4c5af604ded8d8920beea43c181a18d347c1a06e4afaa4aa70da0ec7a"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "red",
+      "command": [
+        "cd ROVAI && sed -i.bak 's/\"zai\"$/\"zai\", \"brand-new-provider\"/' tests/fixtures/ai-sdk-npm-snapshot.json && (npx vitest run tests/unit/provider-catalog.test.ts; r=$?; mv tests/fixtures/ai-sdk-npm-snapshot.json.bak tests/fixtures/ai-sdk-npm-snapshot.json; test $r -ne 0)"
+      ],
+      "started": "2026-11-24T11:43:08Z",
+      "finished": "2026-11-24T11:43:11Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "red.log": "8ba7c3f961d663607a836583b51edee19ba26c1c3a7b9cac80c98a4a9d947dc4"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-catalog.test.ts && node scripts/gen-provider-catalog.mjs --check"
+      ],
+      "started": "2026-11-24T11:43:11Z",
+      "finished": "2026-11-24T11:44:07Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "2d15077fb8e22e736fee354be58e62d825da8d85b38d860b0e7a98cd9eb4f547"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "red",
+      "command": [
+        "cd ROVAI && sed -i.bak 's/\"zai\"$/\"zai\", \"brand-new-provider\"/' tests/fixtures/ai-sdk-npm-snapshot.json && (npx vitest run tests/unit/provider-catalog.test.ts; r=$?; mv tests/fixtures/ai-sdk-npm-snapshot.json.bak tests/fixtures/ai-sdk-npm-snapshot.json; test $r -ne 0)"
+      ],
+      "started": "2026-11-24T12:16:25Z",
+      "finished": "2026-11-24T12:16:29Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "red.log": "0f32847bbd44316946c69a7a9c24ea5b2249a4abe5c1ef5615e3f26ca4c04a05"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-catalog.test.ts && node scripts/gen-provider-catalog.mjs --check"
+      ],
+      "started": "2026-11-24T12:16:30Z",
+      "finished": "2026-11-24T12:17:44Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "run.log": "f3ec83475e639cc2bb7052c3d1846dce901d54ac0fd14849e628d50c4d0e5e11"
+      }
+    }
+  ],
+  "files": {
+    "red.log": "0f32847bbd44316946c69a7a9c24ea5b2249a4abe5c1ef5615e3f26ca4c04a05",
+    "run.log": "f3ec83475e639cc2bb7052c3d1846dce901d54ac0fd14849e628d50c4d0e5e11"
+  }
+}

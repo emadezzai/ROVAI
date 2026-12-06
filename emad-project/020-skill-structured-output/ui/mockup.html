@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>020 · Structured skill output — ROVAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../skills-design-kit/kit.css">
+<style>.cell-miss { background: var(--warning-light); color: var(--warning); font-style: italic; }</style>
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Feature 020</p>
+      <h1 class="page-title">Structured skill output</h1>
+      <p class="page-lede">A skill can promise a shape: a table with named columns or a JSON object. The result is validated, shown as a real table, exported as CSV or JSON, and handed to the next skill without copy-paste.</p>
+      <nav class="page-nav"><a href="../../skills-design-kit/index.html">All skill features</a><a href="../020-skill-structured-output-design.md">Design spec</a><a href="../01-interview-decisions.md">Decisions</a></nav>
+    </div>
+    <dl class="page-meta"><dt>Status</dt><dd>DRAFT</dd><dt>Surfaces</dt><dd>Options · Sidecar</dd><dt>Mode</dt><dd>Operate</dd><dt>Depends on</dt><dd>014, 015</dd></dl>
+  </header>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">01</span><h2 class="screen-title">Define the output</h2>
+      <p class="screen-desc">Columns are edited as a table, not as JSON Schema. Power users can switch to the schema view; both edit the same definition.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · Details › Output</span>
+        <div class="card" style="width:720px;padding:20px 24px">
+          <div class="hstack" style="margin-bottom:14px"><h3 style="margin:0;font-size:14px">Output</h3><span class="grow"></span><div class="seg"><span>Text</span><span class="on">Table</span><span>JSON</span></div></div>
+          <table class="table">
+            <thead><tr><th style="width:24px"></th><th>Column</th><th style="width:110px">Type</th><th style="width:80px">Required</th><th>Description for the agent</th></tr></thead>
+            <tbody>
+              <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono">product</td><td>Text</td><td><span class="check on"></span></td><td class="muted">Product name as shown</td></tr>
+              <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono">price</td><td>Number</td><td><span class="check on"></span></td><td class="muted">Current price, no currency sign</td></tr>
+              <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono">currency</td><td>One of…</td><td><span class="check on"></span></td><td class="muted">USD, EUR, EGP</td></tr>
+              <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono">in_stock</td><td>Yes / No</td><td><span class="check"></span></td><td class="muted">—</td></tr>
+              <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono">url</td><td>Link</td><td><span class="check on"></span></td><td class="muted">Product page</td></tr>
+            </tbody>
+          </table>
+          <div class="hstack" style="margin-top:10px"><button class="btn btn-sm btn-ghost"><i class="i i-xs i-plus"></i>Add column</button><span class="grow"></span><a class="faint" href="#" style="font-size:12px">Edit as JSON Schema</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">02</span><h2 class="screen-title">Table result in the side panel</h2>
+      <p class="screen-desc">Numbers right-aligned in tabular figures. Missing required values are marked in the cell, not hidden. Actions sit in one toolbar under the table.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · 6 rows, 1 incomplete</span>
+        <div class="sidecar" style="width:520px;height:600px">
+          <div class="sc-head"><div class="sc-ctx"><span class="favicon sheet"></span><span class="ellipsis">Laptops — Compare prices · shop.example.com</span></div><button class="icon-btn"><i class="i i-more"></i></button></div>
+          <div class="sc-body">
+            <div class="msg-user">/price-table</div>
+            <div class="msg-ai">
+              <div class="attrib"><i class="i i-xs i-slash"></i>Using skill <span class="name">Price table</span><span class="num">· 6 rows</span></div>
+              <div class="card" style="overflow:hidden">
+                <table class="table" style="font-size:12px">
+                  <thead><tr><th>product</th><th class="num">price</th><th>currency</th><th>in_stock</th></tr></thead>
+                  <tbody>
+                    <tr><td>ThinkPad X1 Carbon G13</td><td class="num">1,849.00</td><td class="mono">USD</td><td>Yes</td></tr>
+                    <tr><td>MacBook Air 15 M4</td><td class="num">1,299.00</td><td class="mono">USD</td><td>Yes</td></tr>
+                    <tr><td>Dell XPS 14</td><td class="num">1,499.00</td><td class="mono">USD</td><td>No</td></tr>
+                    <tr><td>Framework 13 (Ryzen AI)</td><td class="num cell-miss">missing</td><td class="mono">USD</td><td>Yes</td></tr>
+                    <tr><td>Surface Laptop 7</td><td class="num">1,199.99</td><td class="mono">USD</td><td>Yes</td></tr>
+                    <tr><td>ASUS Zenbook S 14</td><td class="num">1,099.00</td><td class="mono">USD</td><td>—</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="hstack" style="margin-top:8px;flex-wrap:wrap">
+                <button class="btn btn-sm"><i class="i i-xs i-copy"></i>Copy CSV</button>
+                <button class="btn btn-sm"><i class="i i-xs i-download"></i>Download</button>
+                <button class="btn btn-sm"><i class="i i-xs i-branch"></i>Send to skill…</button>
+                <span class="grow"></span>
+                <span class="faint" style="font-size:11.5px">1 required value missing</span>
+              </div>
+            </div>
+          </div>
+          <div class="sc-foot"><div class="composer"><div class="composer-input"><span class="ph">Ask a follow-up</span></div><div class="composer-tools"><button class="icon-btn"><i class="i i-slash"></i></button><span class="spacer"></span><button class="send off"><i class="i i-sm i-send"></i></button></div></div></div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Chaining</b> · "Send to skill…"</span>
+        <div class="menu w-320">
+          <div class="menu-sec"><span>Send 6 rows to</span></div>
+          <div class="menu-item on"><i class="i i-doc-text"></i><div><div class="nm">Price alert</div><div class="ds">Accepts: product, price, url</div></div><span class="r"></span></div>
+          <div class="menu-item"><i class="i i-steps"></i><div><div class="nm">Add to tracking sheet</div><div class="ds">Accepts: product, price, currency</div></div><span class="r">4 steps</span></div>
+          <div class="menu-item" style="opacity:.5"><i class="i i-doc-text"></i><div><div class="nm">Release notes</div><div class="ds">Needs: commits</div></div><span class="r">no match</span></div>
+        </div>
+        <span class="frame-cap" style="margin-top:18px"><b>Failure</b> · output didn't match</span>
+        <div class="card pad w-420 stack">
+          <div class="banner err"><i class="i i-alert"></i><div><b>Result didn't match the table shape after 2 tries.</b> Column "price" had text like "from $999". Showing the raw answer.</div><span></span></div>
+          <div class="hstack"><button class="btn btn-sm">Try again</button><button class="btn btn-sm btn-ghost">Edit output definition</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

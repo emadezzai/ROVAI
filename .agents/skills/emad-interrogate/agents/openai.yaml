@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-interrogate for this stage of the Emad project workflow."
+  display_name: "Emad Interrogate"
+  short_description: "Adversarial V4 verification and shared-code blast-radius proof"
+policy:
+  allow_implicit_invocation: false

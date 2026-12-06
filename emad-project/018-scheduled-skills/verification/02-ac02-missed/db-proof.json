@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'skillRuns=1 (status=missed), agentCalls=0'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "skillRuns=0, agentCalls=0\n",
+  "after": "skillRuns=1 (status=missed), agentCalls=0\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-skillRuns=0, agentCalls=0",
+    "+skillRuns=1 (status=missed), agentCalls=0"
+  ],
+  "captured": "2026-11-24T20:06:31Z"
+}

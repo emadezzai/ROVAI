@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'scheduledTasks=1 (weekdays 08:30), chrome.alarms.scheduledTime>now'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "scheduledTasks=[], alarms=[]\n",
+  "after": "scheduledTasks=1 (weekdays 08:30), chrome.alarms.scheduledTime>now\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-scheduledTasks=[], alarms=[]",
+    "+scheduledTasks=1 (weekdays 08:30), chrome.alarms.scheduledTime>now"
+  ],
+  "captured": "2026-11-24T20:06:26Z"
+}

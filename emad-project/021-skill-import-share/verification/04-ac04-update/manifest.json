@@ -1,0 +1,80 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-diff.test.ts"
+      ],
+      "started": "2026-11-24T19:50:56Z",
+      "finished": "2026-11-24T19:50:58Z",
+      "exit": 0,
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "run.log": "cdcda4265cb51584c2a037d6d9ad4b4514c53589a743ec509e018e17a036c5cb"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'requires.mcp=[], pendingUpdates=1 (+2 capabilities)'"
+      ],
+      "at": "2026-11-24T19:50:59Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "4a0ab1ef9b5a63d1f169915dec51458bf99513d273b70d2bc845674afba98790"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'requires.mcp=[sheets-writer], pendingUpdates=0 (for brand-copy-review)'"
+      ],
+      "at": "2026-11-24T19:50:59Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "b3a12ca27844ad391ead7ab6bc26ae18b52eab81271792dace6081fdaa3db4cb",
+        "db-proof.json": "b854f04e85f5650974bb0e0a6cd0a4bea5caebc5472b0832ad7ccebb9aea0843"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-021-shots/02-update-card.png",
+        "/tmp/rovai-021-shots/03-update-diff-review.png",
+        "/tmp/rovai-021-shots/playwright-report.json",
+        "emad-project/021-skill-import-share/verification/04-ac04-update/interrogate.md"
+      ],
+      "at": "2026-11-24T19:50:59Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "02-update-card.png": "97354d799a2d240f3ab284238411f0c19395d08fb06f3a2528572d70e6023866",
+        "03-update-diff-review.png": "7433f9d055436e7cfe1f018e2c2dc2f55cd8bd63dfbc67ef94d7be90b71b7363",
+        "playwright-report.json": "e52bd72835fbea2d5d5fa6e11ca19a801e6d4706f5056cb8ed2371cc08582056",
+        "interrogate.md": "e1febcb24b89ed2d68af6a8e18eef7349e65eb596125246cdf29565e87ff5c70"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "cdcda4265cb51584c2a037d6d9ad4b4514c53589a743ec509e018e17a036c5cb",
+    "state-before.txt": "4a0ab1ef9b5a63d1f169915dec51458bf99513d273b70d2bc845674afba98790",
+    "state-after.txt": "b3a12ca27844ad391ead7ab6bc26ae18b52eab81271792dace6081fdaa3db4cb",
+    "db-proof.json": "b854f04e85f5650974bb0e0a6cd0a4bea5caebc5472b0832ad7ccebb9aea0843",
+    "02-update-card.png": "97354d799a2d240f3ab284238411f0c19395d08fb06f3a2528572d70e6023866",
+    "03-update-diff-review.png": "7433f9d055436e7cfe1f018e2c2dc2f55cd8bd63dfbc67ef94d7be90b71b7363",
+    "playwright-report.json": "e52bd72835fbea2d5d5fa6e11ca19a801e6d4706f5056cb8ed2371cc08582056",
+    "interrogate.md": "e1febcb24b89ed2d68af6a8e18eef7349e65eb596125246cdf29565e87ff5c70"
+  }
+}

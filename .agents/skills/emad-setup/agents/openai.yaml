@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-setup for this stage of the Emad project workflow."
+  display_name: "Emad Setup"
+  short_description: "Project Bootstrap, Stack Profiles & Verification Setup"
+policy:
+  allow_implicit_invocation: false

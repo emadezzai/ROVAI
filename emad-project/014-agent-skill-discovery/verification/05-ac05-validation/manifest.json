@@ -1,0 +1,92 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-schema.test.ts tests/unit/skills-settings.test.tsx"
+      ],
+      "started": "2026-11-24T16:53:51Z",
+      "finished": "2026-11-24T16:53:54Z",
+      "exit": 0,
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "21769c799c69cbf372f5ea4d7a6f6d59f5222330ef8626164088d3e458b5fe3c"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/05-ac05-validation/screenshot.png",
+        "emad-project/014-agent-skill-discovery/verification/05-ac05-validation/db-proof.json"
+      ],
+      "at": "2026-11-24T16:53:54Z",
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "523dd37e774aac2a4786d1d287374420125f8bb59aeca279ba1e0355eab00d3c",
+        "db-proof.json": "447f2b1947001d0d75f6516d991e268d697fea2216e9743d41f06446a3e6193e"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'const d=require(\"fs\").readFileSync(\"/tmp/rovai-014-shots/ac05-idb-proof.json\",\"utf8\"); console.log(JSON.stringify(JSON.parse(d).before))'"
+      ],
+      "at": "2026-11-24T16:56:12Z",
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'const d=require(\"fs\").readFileSync(\"/tmp/rovai-014-shots/ac05-idb-proof.json\",\"utf8\"); console.log(JSON.stringify(JSON.parse(d).after))'"
+      ],
+      "at": "2026-11-24T16:56:12Z",
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "db-proof.json": "68559c4abfeccdbbf1571f4a22b2fbb984b35f9e715a2d8bb6229315e7095e47"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/05-ac05-validation/screenshot.png",
+        "emad-project/014-agent-skill-discovery/verification/05-ac05-validation/playwright-report.json",
+        "emad-project/014-agent-skill-discovery/verification/05-ac05-validation/db-proof.txt"
+      ],
+      "at": "2026-11-24T16:56:13Z",
+      "tree": "git:994a91f5cf5c653271437b11c6bad9e9773ded50",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "4f002d070c8416390718a837f37fe37be1f7d3393355fd7d93efa254cb899e98",
+        "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087",
+        "db-proof.txt": "447f2b1947001d0d75f6516d991e268d697fea2216e9743d41f06446a3e6193e"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "21769c799c69cbf372f5ea4d7a6f6d59f5222330ef8626164088d3e458b5fe3c",
+    "screenshot.png": "4f002d070c8416390718a837f37fe37be1f7d3393355fd7d93efa254cb899e98",
+    "db-proof.json": "68559c4abfeccdbbf1571f4a22b2fbb984b35f9e715a2d8bb6229315e7095e47",
+    "state-before.txt": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "state-after.txt": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087",
+    "db-proof.txt": "447f2b1947001d0d75f6516d991e268d697fea2216e9743d41f06446a3e6193e"
+  }
+}

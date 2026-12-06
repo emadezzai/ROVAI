@@ -1,0 +1,57 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-runs-store.test.ts"
+      ],
+      "started": "2026-11-24T20:34:52Z",
+      "finished": "2026-11-24T20:34:56Z",
+      "exit": 0,
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "run.log": "ed8bbceac71f6143d695d733b895150dde445e2eee99103580b10d400502a6f0"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'runs=205, expiredTraces=1'"
+      ],
+      "at": "2026-11-24T20:34:57Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "9e2d4a8d4e016543e028c6a4d641f8c26d078b2e3fa46c993387a2182bfcc2a2"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'runs=200, expiredTraces=0 (pruned)'"
+      ],
+      "at": "2026-11-24T20:34:57Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "7b76512f31bf4eaddb1ea545c7081a3e55cc4f93245677baf4df25fca82834a9",
+        "db-proof.json": "12e132fe2d9094049c60f6e7c0515e80cd20422dcd0f03b1acd142d8f69fe5e2"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "ed8bbceac71f6143d695d733b895150dde445e2eee99103580b10d400502a6f0",
+    "state-before.txt": "9e2d4a8d4e016543e028c6a4d641f8c26d078b2e3fa46c993387a2182bfcc2a2",
+    "state-after.txt": "7b76512f31bf4eaddb1ea545c7081a3e55cc4f93245677baf4df25fca82834a9",
+    "db-proof.json": "12e132fe2d9094049c60f6e7c0515e80cd20422dcd0f03b1acd142d8f69fe5e2"
+  }
+}

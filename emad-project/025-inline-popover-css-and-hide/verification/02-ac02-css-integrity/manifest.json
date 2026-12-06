@@ -1,0 +1,44 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npx vitest run tests/unit/manifest.test.ts tests/unit/popover-html.test.ts && test -f dist/src/content/content.css && test -f dist/src/inline/popover.css && test -f dist/src/overlay/styles/overlay.css && echo ALL_DIST_CSS_PRESENT"
+      ],
+      "started": "2026-11-28T00:54:29Z",
+      "finished": "2026-11-28T00:54:31Z",
+      "exit": 0,
+      "tree": "git:3cb5b7a6369dc18961a3090ca8ee923e4c672363",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "f720ddbca6c0d89dba99559116fe211924887c06cef2c8ed094a79ae76efef8c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/manifest.test.ts tests/unit/popover-html.test.ts && test -f dist/src/content/content.css && test -f dist/src/inline/popover.css && test -f dist/src/overlay/styles/overlay.css && echo ALL_DIST_CSS_PRESENT"
+      ],
+      "started": "2026-11-28T00:56:07Z",
+      "finished": "2026-11-28T00:56:30Z",
+      "exit": 0,
+      "tree": "git:0ce9b047b9e330954aed73f99c5808004b16a177",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "e808bf10c00ba316a0fa05182459cb575d652bf12e32efe5ee70aa18cf09eae9"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "e808bf10c00ba316a0fa05182459cb575d652bf12e32efe5ee70aa18cf09eae9"
+  }
+}

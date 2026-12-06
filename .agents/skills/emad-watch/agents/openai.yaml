@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-watch for this stage of the Emad project workflow."
+  display_name: "Emad Watch"
+  short_description: "Video extraction, detailed content presentation, and confirmation gate before editing"

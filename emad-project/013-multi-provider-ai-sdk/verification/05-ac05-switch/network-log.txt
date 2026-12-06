@@ -1,0 +1,16 @@
+{
+  "providerA": [
+    "/v1/messages"
+  ],
+  "providerB": [
+    {
+      "url": "/v1/models",
+      "auth": "Bearer sk-B-1234567890"
+    },
+    {
+      "url": "/v1/chat/completions",
+      "auth": "Bearer sk-B-1234567890",
+      "model": "compat-model-2"
+    }
+  ]
+}

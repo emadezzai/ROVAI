@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-tdd for this stage of the Emad project workflow."
+  display_name: "Emad Tdd"
+  short_description: "Test-driven red-green-refactor"

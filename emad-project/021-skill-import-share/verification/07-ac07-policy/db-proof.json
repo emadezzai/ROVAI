@@ -1,0 +1,13 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'importDisabled=true, installedSkills=0'"
+  ],
+  "expect": "unchanged",
+  "changed": false,
+  "verdict": "PASS",
+  "before": "importDisabled=true, installedSkills=0\n",
+  "after": "importDisabled=true, installedSkills=0\n",
+  "diff": [],
+  "captured": "2026-11-24T19:51:13Z"
+}

@@ -1,0 +1,72 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/04-ac04-drift/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/04-ac04-drift/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:11:54Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "7710509a94a9a23ab597a1d85212938551fd426119af0e438723ca4c1bb6671e",
+        "playwright-report.json": "c0547779a1c234550e94882d122df4f977318f7f57ab2aaf0e423def317c9ab9"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-run-view.test.tsx"
+      ],
+      "started": "2026-11-24T18:11:55Z",
+      "finished": "2026-11-24T18:11:57Z",
+      "exit": 0,
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "72b986a750e6dc986c42328f3d4439b340fde1374db770785befbe36f750eba2"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/04-ac04-drift/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/04-ac04-drift/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:16:28Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "3f145c1d0ff2d199cf8707b866280dfd6cda21c9daa92698547e7aa6ed3d5d76",
+        "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-run-view.test.tsx"
+      ],
+      "started": "2026-11-24T18:16:28Z",
+      "finished": "2026-11-24T18:16:31Z",
+      "exit": 0,
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "cdbc2c5d7d99e2f2baed23c852339ecd06bbdd14cae35ffc00f750a88ce127c2"
+      }
+    }
+  ],
+  "files": {
+    "screenshot.png": "3f145c1d0ff2d199cf8707b866280dfd6cda21c9daa92698547e7aa6ed3d5d76",
+    "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26",
+    "run.log": "cdbc2c5d7d99e2f2baed23c852339ecd06bbdd14cae35ffc00f750a88ce127c2"
+  }
+}

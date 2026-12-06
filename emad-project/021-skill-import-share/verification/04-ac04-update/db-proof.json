@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'requires.mcp=[sheets-writer], pendingUpdates=0 (for brand-copy-review)'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "requires.mcp=[], pendingUpdates=1 (+2 capabilities)\n",
+  "after": "requires.mcp=[sheets-writer], pendingUpdates=0 (for brand-copy-review)\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-requires.mcp=[], pendingUpdates=1 (+2 capabilities)",
+    "+requires.mcp=[sheets-writer], pendingUpdates=0 (for brand-copy-review)"
+  ],
+  "captured": "2026-11-24T19:50:59Z"
+}

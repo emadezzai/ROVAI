@@ -1,0 +1,44 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T01:45:11Z",
+      "finished": "2026-11-24T01:45:23Z",
+      "exit": 2,
+      "tree": "git:39dcf64f5f5204b143e966fdd143c4d3068b11ca",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "1c7a90d34b8ae8dd4e0d9fc28e840d8292da73af1464bac8ee5a905306dc77fd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T01:46:06Z",
+      "finished": "2026-11-24T01:48:56Z",
+      "exit": 0,
+      "tree": "git:a07a18b96b608d1a3d98ea102068cb110f152172",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "b6375f61e1ef720c6757afc401859e1ab5936ee41bed1c69d55b90f46655d9ef"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "b6375f61e1ef720c6757afc401859e1ab5936ee41bed1c69d55b90f46655d9ef"
+  }
+}

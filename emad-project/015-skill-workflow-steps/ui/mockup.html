@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>015 · Skill workflow steps — ROVAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../skills-design-kit/kit.css">
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Feature 015</p>
+      <h1 class="page-title">Skill workflow steps</h1>
+      <p class="page-lede">A skill can be an ordered list of browser steps instead of one prompt. Steps are built in a form or recorded from what the user does, run with visible progress, and stop at approval gates before anything irreversible.</p>
+      <nav class="page-nav"><a href="../../skills-design-kit/index.html">All skill features</a><a href="../015-skill-workflow-steps-design.md">Design spec</a><a href="../01-interview-decisions.md">Decisions</a></nav>
+    </div>
+    <dl class="page-meta"><dt>Status</dt><dd>DRAFT</dd><dt>Surfaces</dt><dd>Options · Sidecar</dd><dt>Mode</dt><dd>Operate</dd><dt>Depends on</dt><dd>014</dd></dl>
+  </header>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">01</span><h2 class="screen-title">Step builder</h2>
+      <p class="screen-desc">Each row is one step with a type, a target and a plain-language instruction. The agent fills gaps at run time; the steps fix the order and the stopping points.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · 6 steps, one approval gate</span>
+        <div class="options short" style="height:640px">
+          <nav class="opt-nav"><div class="opt-brand">ROVAI</div><div class="opt-link"><i class="i i-gear"></i>General</div><div class="opt-link"><i class="i i-key"></i>Providers</div><div class="opt-link on"><i class="i i-slash"></i>Skills</div><div class="opt-link"><i class="i i-plug"></i>MCP servers</div><div class="opt-link"><i class="i i-clock"></i>Schedules</div></nav>
+          <div class="opt-main">
+            <div class="opt-head"><div><p class="faint" style="margin:0 0 2px;font-size:12px">Skills / Weekly invoice export</p><h1 class="opt-title">Weekly invoice export</h1></div><span class="spacer"></span><button class="btn"><i class="i i-sm i-record"></i>Record steps</button><button class="btn"><i class="i i-sm i-play"></i>Test run</button><button class="btn btn-primary">Save</button></div>
+            <div class="tabs"><span class="tab">Details</span><span class="tab on">Steps<span class="count">6</span></span><span class="tab">Inputs<span class="count">2</span></span><span class="tab">Runs</span></div>
+            <div class="opt-body" style="padding-top:8px">
+              <table class="table">
+                <thead><tr><th style="width:28px"></th><th style="width:36px">#</th><th style="width:130px">Type</th><th>Instruction</th><th style="width:220px">Target</th><th style="width:90px">On failure</th></tr></thead>
+                <tbody>
+                  <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono faint">1</td><td><span class="hstack"><i class="i i-sm i-globe muted"></i>Open page</span></td><td>Open the billing portal</td><td class="mono muted">billing.acme.io/invoices</td><td class="muted">Stop</td></tr>
+                  <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono faint">2</td><td><span class="hstack"><i class="i i-sm i-cursor muted"></i>Act</span></td><td>Filter by date range <span class="token">{{week}}</span></td><td class="mono muted">Date filter</td><td class="muted">Agent fixes</td></tr>
+                  <tr class="sel"><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono faint">3</td><td><span class="hstack"><i class="i i-sm i-table muted"></i>Extract</span></td><td>Read every row: number, customer, amount, status</td><td class="mono muted">Invoices table</td><td class="muted">Stop</td></tr>
+                  <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono faint">4</td><td><span class="hstack"><i class="i i-sm i-doc-text muted"></i>Ask model</span></td><td>Flag invoices overdue more than 30 days</td><td class="muted">—</td><td class="muted">Stop</td></tr>
+                  <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono faint">5</td><td><span class="hstack"><i class="i i-sm i-hand muted"></i>Approval</span></td><td>Confirm before sending reminders</td><td class="muted">—</td><td class="muted">—</td></tr>
+                  <tr><td class="faint"><i class="i i-sm i-drag"></i></td><td class="mono faint">6</td><td><span class="hstack"><i class="i i-sm i-cursor muted"></i>Act</span></td><td>Click "Send reminder" for each flagged invoice</td><td class="mono muted">Row action</td><td class="muted">Skip row</td></tr>
+                </tbody>
+              </table>
+              <div class="hstack" style="margin-top:10px"><button class="btn btn-ghost btn-sm"><i class="i i-sm i-plus"></i>Add step</button><span class="grow"></span><span class="faint" style="font-size:12px">Steps run top to bottom. Drag to reorder.</span></div>
+              <div class="divider"></div>
+              <div class="row2" style="grid-template-columns:1fr 1fr">
+                <div><p class="section-label">Step 3 · Extract</p>
+                  <div class="field"><span class="label">Instruction</span><div class="textarea" style="min-height:52px">Read every row: number, customer, amount, status</div></div>
+                  <div class="field"><span class="label">Target <span class="hint">recorded element, re-found by the agent if it moves</span></span><div class="input mono">table[aria-label="Invoices"]</div></div></div>
+                <div><p class="section-label">&nbsp;</p>
+                  <div class="field"><span class="label">On failure</span><div class="seg"><span class="on">Stop</span><span>Agent fixes</span><span>Skip</span></div></div>
+                  <div class="field"><span class="label">Save output as</span><div class="input mono">invoices</div><span class="field-help">Later steps read it as {{invoices}}.</span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">02</span><h2 class="screen-title">Record from the browser</h2>
+      <p class="screen-desc">The user does the task once. Each click, input and navigation becomes a draft step in the side panel, editable before saving. Typed passwords are never captured.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Recording</b> · 3 steps captured</span>
+        <div class="browser">
+          <div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url"><i class="i i-xs i-lock"></i><span class="host">billing.acme.io</span>/invoices?from=2026-11-17</div></div>
+          <div class="browser-body">
+            <div class="site">
+              <h1>Invoices</h1><p>Showing 18 invoices · 17–23 Nov 2026</p>
+              <div style="display:flex;gap:8px;margin:14px 0"><span class="tag">17 Nov – 23 Nov</span><span class="tag" style="outline:2px solid #1E4BD8;outline-offset:1px">Status: All</span></div>
+              <div class="bar" style="width:92%"></div><div class="bar" style="width:88%"></div><div class="bar" style="width:90%"></div><div class="bar" style="width:86%"></div><div class="bar" style="width:91%"></div><div class="bar" style="width:84%"></div>
+            </div>
+            <div class="sidecar">
+              <div class="sc-head" style="background:var(--bg-secondary)"><span class="status fail" style="color:var(--fg-primary);font-weight:500">Recording</span><span class="faint mono" style="font-size:11px;margin-left:6px">00:42</span><span class="grow"></span><button class="btn btn-sm">Discard</button><button class="btn btn-sm btn-primary"><i class="i i-xs i-stop"></i>Stop</button></div>
+              <div class="sc-body">
+                <ol class="steps">
+                  <li class="step done"><span class="step-n">1</span><div><div class="step-title">Open page</div><div class="step-sub mono">billing.acme.io/invoices</div></div><span class="r">nav</span></li>
+                  <li class="step done"><span class="step-n">2</span><div><div class="step-title">Set date range</div><div class="step-sub">17 Nov – 23 Nov · <span class="muted">make it an input?</span> <a href="#" class="muted" style="text-decoration:underline">Yes</a></div></div><span class="r">input</span></li>
+                  <li class="step run"><span class="step-n">3</span><div><div class="step-title">Click "Status: All"</div><div class="step-sub">Listening…</div></div><span class="r">click</span></li>
+                </ol>
+                <p class="faint" style="font-size:12px;margin:0">Password and payment fields are skipped automatically.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">03</span><h2 class="screen-title">Run with progress and approval gate</h2>
+      <p class="screen-desc">The run view replaces the chat body while active. The approval step summarises exactly what will happen next, with counts, before the user agrees.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Pending</b> · waiting at step 5</span>
+        <div class="sidecar">
+          <div class="sc-head"><div class="sc-ctx"><span class="favicon sheet"></span><span class="ellipsis">Invoices · Acme Billing</span></div><button class="icon-btn"><i class="i i-pause"></i></button><button class="icon-btn"><i class="i i-stop"></i></button></div>
+          <div class="sc-body">
+            <div class="attrib" style="margin:0"><i class="i i-xs i-steps"></i>Running <span class="name">Weekly invoice export</span><span class="num">· step 5 of 6</span></div>
+            <ol class="steps">
+              <li class="step done"><span class="step-n">1</span><div><div class="step-title">Open billing portal</div></div><span class="r">0.8s</span></li>
+              <li class="step done"><span class="step-n">2</span><div><div class="step-title">Filter 17–23 Nov</div></div><span class="r">1.9s</span></li>
+              <li class="step done"><span class="step-n">3</span><div><div class="step-title">Read invoices</div><div class="step-sub">18 rows</div></div><span class="r">2.4s</span></li>
+              <li class="step done"><span class="step-n">4</span><div><div class="step-title">Flag overdue</div><div class="step-sub">4 overdue &gt; 30 days</div></div><span class="r">3.1s</span></li>
+              <li class="step run"><span class="step-n">5</span><div><div class="step-title">Confirm before sending reminders</div></div><span class="r">waiting</span></li>
+              <li class="step"><span class="step-n">6</span><div><div class="step-title faint">Send reminders</div></div><span class="r"></span></li>
+            </ol>
+            <div class="card pad stack" style="gap:8px">
+              <div style="font-weight:600">Send 4 payment reminders?</div>
+              <table class="table" style="font-size:12px"><tbody>
+                <tr><td class="mono">INV-2291</td><td>Northwind Ltd</td><td class="num">$4,200.00</td></tr>
+                <tr><td class="mono">INV-2304</td><td>Contoso</td><td class="num">$1,180.00</td></tr>
+                <tr><td class="mono faint" colspan="3">+ 2 more</td></tr></tbody></table>
+              <div class="hstack"><button class="btn btn-primary btn-sm">Send 4 reminders</button><button class="btn btn-sm">Skip step</button><span class="grow"></span><button class="btn btn-ghost btn-sm btn-danger">Stop run</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Failure</b> · step 2 target not found</span>
+        <div class="sidecar">
+          <div class="sc-head"><div class="sc-ctx"><span class="favicon sheet"></span><span class="ellipsis">Invoices · Acme Billing</span></div><button class="icon-btn"><i class="i i-stop"></i></button></div>
+          <div class="sc-body">
+            <div class="attrib" style="margin:0"><i class="i i-xs i-steps"></i>Stopped <span class="name">Weekly invoice export</span><span class="num">· step 2 of 6</span></div>
+            <ol class="steps">
+              <li class="step done"><span class="step-n">1</span><div><div class="step-title">Open billing portal</div></div><span class="r">0.8s</span></li>
+              <li class="step fail"><span class="step-n">2</span><div><div class="step-title">Filter 17–23 Nov</div><div class="step-sub" style="color:var(--error)">Date filter not found on the page</div></div><span class="r">8.0s</span></li>
+            </ol>
+            <div class="banner err"><i class="i i-alert"></i><div><b>The page layout changed.</b> The recorded date filter is gone. ROVAI can look for a new one, or you can show it.</div><span></span></div>
+            <div class="hstack" style="flex-wrap:wrap"><button class="btn btn-primary btn-sm">Let agent find it</button><button class="btn btn-sm"><i class="i i-xs i-cursor"></i>Show me</button><button class="btn btn-sm"><i class="i i-xs i-refresh"></i>Retry step</button></div>
+            <p class="faint" style="font-size:12px;margin:0">"Show me" re-records this one step and updates the skill after you confirm.</p>
+          </div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Empty</b> · new workflow skill</span>
+        <div class="card pad w-420">
+          <div class="empty">
+            <i class="i i-steps muted" style="width:20px;height:20px"></i>
+            <div class="empty-title">No steps yet</div>
+            <div class="empty-text">Record the task once in the browser, or add steps by hand. You can edit recorded steps before saving.</div>
+            <div class="hstack"><button class="btn btn-primary"><i class="i i-sm i-record"></i>Record steps</button><button class="btn"><i class="i i-sm i-plus"></i>Add step</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

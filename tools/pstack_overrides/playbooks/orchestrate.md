@@ -1,0 +1,3 @@
+- This playbook runs only when the user explicitly asked for PR work. Do not start it because a change is ready.
+- Forge commands use `gh` by default. The Origin CLI is an optional alternative, used only when `command -v origin` succeeds.
+- Merging, force-pushing and arming auto-merge are on the Always-pause list of `emad-principles` unless the user's request names them.

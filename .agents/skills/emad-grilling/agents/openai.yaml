@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-grilling for this stage of the Emad project workflow."
+  display_name: "Emad Grilling"
+  short_description: "Stress-test thinking a round of questions at a time"

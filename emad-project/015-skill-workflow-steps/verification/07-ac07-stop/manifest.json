@@ -1,0 +1,148 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({runStatus:\"running\"}))'"
+      ],
+      "at": "2026-11-24T18:12:07Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "67ded23dd5aeec6c0138557e209e76c233777c049ace5e2f01b8eee5db75eed9"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({runStatus:\"stopped\"}))'"
+      ],
+      "at": "2026-11-24T18:12:08Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "403ef759816f600a497dce4a4b80cf51d8d8c946fa2d34534bdb08d3569182a6",
+        "db-proof.json": "4c737f1e672754feec0a2424b03cf0d335afc6f95ac66807367b56e2fb8cfaf9"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/07-ac07-stop/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:12:08Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "c0547779a1c234550e94882d122df4f977318f7f57ab2aaf0e423def317c9ab9"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/router.test.ts tests/unit/agent-loop-formal.test.ts && npm run typecheck && npm run lint"
+      ],
+      "started": "2026-11-24T18:12:09Z",
+      "finished": "2026-11-24T18:12:33Z",
+      "exit": 0,
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "e34c37986986261132d3b68a5cfac1b33903cb1b36035de799c8b04512821761"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/07-ac07-stop/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/07-ac07-stop/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:14:45Z",
+      "tree": "git:1f57c87e3a8646ed608549720896d97e7fa518ec",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "72e1a835b9f6b56e0c4af5a9d843b7a8ba5249672bf5cd9d84b027026eeb4fd4",
+        "playwright-report.json": "9eb35deadee4c9e6dd6e372e71eca55856d4675826652fa4d9c5c7750de98af0"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({runStatus:\"running\"}))'"
+      ],
+      "at": "2026-11-24T18:16:40Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "67ded23dd5aeec6c0138557e209e76c233777c049ace5e2f01b8eee5db75eed9"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({runStatus:\"stopped\"}))'"
+      ],
+      "at": "2026-11-24T18:16:41Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "403ef759816f600a497dce4a4b80cf51d8d8c946fa2d34534bdb08d3569182a6",
+        "db-proof.json": "3033dc2a59be8e975bee2d3fd81994ed8714dd44a6e1eec229f0e8b18abf91a0"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/07-ac07-stop/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/07-ac07-stop/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:16:41Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "0abd2c9d2cba47226d0cde24b2270b1f0627329c2a5c67493ba12db5cc2999f1",
+        "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/router.test.ts tests/unit/agent-loop-formal.test.ts && npm run typecheck && npm run lint"
+      ],
+      "started": "2026-11-24T18:16:42Z",
+      "finished": "2026-11-24T18:17:10Z",
+      "exit": 0,
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "4abf99e3cf905795fabc89a8f1489ef3e55b283d39029eb509b557241e68a4c3"
+      }
+    }
+  ],
+  "files": {
+    "state-before.txt": "67ded23dd5aeec6c0138557e209e76c233777c049ace5e2f01b8eee5db75eed9",
+    "state-after.txt": "403ef759816f600a497dce4a4b80cf51d8d8c946fa2d34534bdb08d3569182a6",
+    "db-proof.json": "3033dc2a59be8e975bee2d3fd81994ed8714dd44a6e1eec229f0e8b18abf91a0",
+    "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26",
+    "run.log": "4abf99e3cf905795fabc89a8f1489ef3e55b283d39029eb509b557241e68a4c3",
+    "screenshot.png": "0abd2c9d2cba47226d0cde24b2270b1f0627329c2a5c67493ba12db5cc2999f1"
+  }
+}

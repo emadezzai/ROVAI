@@ -1,0 +1,5 @@
+# 025 inline-popover-css-and-hide — Task Cards
+
+- [x] T-01: Add failing regression tests in `ROVAI/tests/unit/manifest.test.ts`, `ROVAI/tests/unit/popover-html.test.ts`, and `ROVAI/tests/integration/inline-hide.test.ts` (asserting real computed `position: absolute`, styled buttons, `toBeHidden()` on dismiss, zero-rect guard, and no relative `@import` in content CSS) — AC-01, AC-02 — Verify: V3
+- [x] T-02: Remove broken relative `@import` from `ROVAI/src/content/content.css`, declare `src/inline/popover.css` and `src/overlay/styles/overlay.css` directly in `ROVAI/src/manifest.json` `content_scripts[0].css`, harden `ROVAI/src/inline/popover.css` against host-page CSS leakage, enforce `hidden` + `style.display = 'none'` in `ROVAI/src/inline/popover.ts`, and guard zero-sized rects & collapsed `selectionchange` in `ROVAI/src/inline/inline.ts` — AC-01, AC-02 — Verify: V3
+- [x] T-03: Run full `emad-verify-rovai` checks (typecheck, lint, unit tests, build, Playwright E2E with screenshots via `tools/evidence.py`), inspect screenshots, run `validate_feature.py`, `security_gate.py`, and `emad.py finish` — AC-01, AC-02 — Verify: V3

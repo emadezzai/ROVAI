@@ -1,0 +1,4 @@
+- Invoke automatically inside `emad-02-plan` (via `emad-architect`) or `emad-03-action` when two or more competing approaches warrant a parallel bakeoff.
+- Record the evaluation matrix, winning base, and grafted parts in `02-architecture.md` (during Plan) or `03-execution-log.md` (during Action) in concise English.
+- Runner models resolve from `arena runners` and `arena cross-judge pool` in `emad-project/PROJECT.md`. Without subagent support, evaluate candidates sequentially and record `isolation: none`.
+- Load `.agents/skills/emad-principles/references/automatic-delegation.md` only when coordinating helpers. Automatically execute applicable helpers in the same run and return to the current owner.

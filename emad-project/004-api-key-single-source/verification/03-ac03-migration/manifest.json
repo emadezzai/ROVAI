@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/migrate-key.test.ts tests/unit/storage-schemas.test.ts"
+      ],
+      "started": "2026-11-24T00:00:45Z",
+      "finished": "2026-11-24T00:00:52Z",
+      "exit": 0,
+      "tree": "git:34b8f5f335a7baf98e20b6608eeeb70e2a2f08de",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "e3044e8286487ae57e90fc87254a7acc0baffbc88fab73e27ae4728f794160ab"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/migrate-key.test.ts tests/unit/storage-schemas.test.ts"
+      ],
+      "started": "2026-11-24T00:14:07Z",
+      "finished": "2026-11-24T00:14:15Z",
+      "exit": 0,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "fb0a1bb62d132d8df2d256fc12f4715acd16f78f286a697b4dffe95f9d7cd7fc"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "fb0a1bb62d132d8df2d256fc12f4715acd16f78f286a697b4dffe95f9d7cd7fc"
+  }
+}

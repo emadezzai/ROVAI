@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "skills.importDisabled": {
+      "type": "boolean",
+      "description": "Lock external skill import and remote sync in enterprise managed Chrome deployments."
+    }
+  }
+}

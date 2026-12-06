@@ -1,0 +1,157 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/013-multi-provider-ai-sdk/verification/00-security"
+      ],
+      "started": "2026-11-24T11:26:53Z",
+      "finished": "2026-11-24T11:26:57Z",
+      "exit": 0,
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "security.log": "2e322117b9d51edf69be368c3eae6db376bb58c049895a63b36c30a3a6591fdb",
+        "security-report.json": "a2e122fa347cca536b6b79f51cacc7b8c7990248f770ea1ac2bcb4ec330e78b7",
+        "security-report.md": "bb6741469b2df05e05ca579b68ac4c87cb4662f14f6f7195387264243f29d1a9"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/013-multi-provider-ai-sdk/verification/00-security"
+      ],
+      "started": "2026-11-24T11:38:55Z",
+      "finished": "2026-11-24T11:38:58Z",
+      "exit": 0,
+      "tree": "git:e847cb4124dea264088444d6649c615d083c975f",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "security.log": "1d2e78febc34f9286165f1960340d4dab34639f9b96043121de4b8dae9e9e372",
+        "security-report.json": "53fdec77ac01166500d03e1bef90abcb717b61da9a85617bcc2f98cb2c84a11f",
+        "security-report.md": "8d5af8597fb2a508e19f86fb6b295d01cc2b67940a4c5a4f0eb12636cc64e8c8"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/013-multi-provider-ai-sdk/verification/00-security"
+      ],
+      "started": "2026-11-24T11:42:46Z",
+      "finished": "2026-11-24T11:42:49Z",
+      "exit": 0,
+      "tree": "git:f80eb7f64e548b76a2024fc487e8581e8c2f2001",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "security.log": "b61fc6baeb14357076d9294e4d619a150a30ca64af2ab504be783998398a7eb6",
+        "security-report.json": "97d4efc9f7cea72e401c3f696e43524e63cbd244a0476b4a3ade4a036d8603f5",
+        "security-report.md": "8cf9f25c32d7e9c987bedf010c13d9687e7d252a763b00cb20e70b673f5e2dad"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/013-multi-provider-ai-sdk/verification/00-security"
+      ],
+      "started": "2026-11-24T11:46:39Z",
+      "finished": "2026-11-24T11:46:44Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "security.log": "5d8f2a4ed41e3db41ec81d585563a0efdd63487e90be486bdf39e2ddfbd1feb0",
+        "security-report.json": "330c60011a908c71e935e61fc19597278671608e5c26e727aa976b4f6dfb9590",
+        "security-report.md": "e85db78d2d399acfdf020627ea6a55ebb4045892e2b02beaaa4bb57462264754"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/013-multi-provider-ai-sdk/verification/00-security"
+      ],
+      "started": "2026-11-24T11:46:52Z",
+      "finished": "2026-11-24T11:46:56Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "security.log": "3075595524184ab73cdf1288cc4fc3721dbe1c0a83de41b2a392c81b4d986724",
+        "security-report.json": "6e2f0ee268872641dfc5890032a4991d3bbba0c5a5941c2818477915c97b0ce7",
+        "security-report.md": "97e7da7d41631675d139ddf9833a8beb56ceeda1d4586cd434203f52961331c5"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/013-multi-provider-ai-sdk/verification/00-security"
+      ],
+      "started": "2026-11-24T12:21:27Z",
+      "finished": "2026-11-24T12:21:32Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "security.log": "05724a9983bd1421630f01a16ecfa299b1c1860eb529a1d27c7698a68deef192",
+        "security-report.json": "1601e1b0d4a07b127bc737d8bd9e7c5c1bb28b8ed2de028c2b071d050e3de874",
+        "security-report.md": "68ae84d5f35d078c0b13b234ecbe6b35a3d305e6d0747a0bf458db01ed0bee51"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/013-multi-provider-ai-sdk/verification/00-security"
+      ],
+      "started": "2026-11-24T12:24:06Z",
+      "finished": "2026-11-24T12:24:11Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "security.log": "9f6458f2601ea0dc6a1a590539068ec77f4be06dd548715d5c2645f9f91d3f16",
+        "security-report.json": "a23d02c49d12ea3566fc55af84a1f7cb02a7610001ab7627c0e716124c2ebbca",
+        "security-report.md": "029a65a24fac0e2d779c928fcd4ca449ef17dfa04a31f77e4435ed3b78ec2703"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "9f6458f2601ea0dc6a1a590539068ec77f4be06dd548715d5c2645f9f91d3f16",
+    "security-report.json": "a23d02c49d12ea3566fc55af84a1f7cb02a7610001ab7627c0e716124c2ebbca",
+    "security-report.md": "029a65a24fac0e2d779c928fcd4ca449ef17dfa04a31f77e4435ed3b78ec2703"
+  }
+}

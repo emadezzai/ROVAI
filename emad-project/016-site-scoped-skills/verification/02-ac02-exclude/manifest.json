@@ -1,0 +1,26 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-match.test.ts"
+      ],
+      "started": "2026-11-24T17:12:43Z",
+      "finished": "2026-11-24T17:12:45Z",
+      "exit": 0,
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "run.log": "20c4320c39df5aeea5cd6dd4902ecad9305f1e538706e4c940fd152a0eb2a495"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "20c4320c39df5aeea5cd6dd4902ecad9305f1e538706e4c940fd152a0eb2a495"
+  }
+}

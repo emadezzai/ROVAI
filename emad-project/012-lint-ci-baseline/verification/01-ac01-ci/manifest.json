@@ -1,0 +1,130 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T00:46:15Z",
+      "finished": "2026-11-24T00:46:29Z",
+      "exit": 2,
+      "tree": "git:66d83a50783d24321a2e878850a92f716cb7f8a7",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "ddd85698e2c9e57a537fcbfe3afeb78691aba128c58db69e58653d78741ec7a7"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T00:48:45Z",
+      "finished": "2026-11-24T00:52:08Z",
+      "exit": 1,
+      "tree": "git:2ea98636ddefcbce11ccb526744fb0eb9b97ef10",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "30e5b141daecf6ccfa59247d81fcb309882e9ddfa3e3810a0e669a26142e630f"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T00:56:32Z",
+      "finished": "2026-11-24T00:56:47Z",
+      "exit": 2,
+      "tree": "git:dd0f64d18350cb92e4dfe200475b972a074ce243",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "6b8af3949f1da346a102640d5f6ddfd48915ce2d04a32163bfd2f5a4641252c7"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T00:57:37Z",
+      "finished": "2026-11-24T00:58:17Z",
+      "exit": 1,
+      "tree": "git:f638871bd03d9068d30c1f82c0a2e6e2be23a781",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "a895ef3eb0b703ef4ec799b4853c286ae6fee50cbc29f72e427927c4977cd885"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T00:58:51Z",
+      "finished": "2026-11-24T01:02:08Z",
+      "exit": 1,
+      "tree": "git:5d87e557dd52a8d5a757dd5eb376354a5edb1e58",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "57930bcf466985b95f0e23dddb1033d94d2ee740dac6821b3e425e77cf78cde7"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T01:03:05Z",
+      "finished": "2026-11-24T01:05:58Z",
+      "exit": 1,
+      "tree": "git:92da54724ffbdb69eb975cf99129a42239df0945",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "de0e7ed1229e7d47e9de9b9753050be6efde999f3b847d7d31191b23f3d300b6"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit"
+      ],
+      "started": "2026-11-24T01:06:29Z",
+      "finished": "2026-11-24T01:09:04Z",
+      "exit": 0,
+      "tree": "git:d89f472a04c05a4626030c93e19a9c23ebbebec3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "3884adda4cb9df358b7f2f1d02e0b00a4154410f63ea2b8c219f81a43f987139"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "3884adda4cb9df358b7f2f1d02e0b00a4154410f63ea2b8c219f81a43f987139"
+  }
+}

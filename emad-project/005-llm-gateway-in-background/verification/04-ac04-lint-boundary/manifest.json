@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/lint-boundaries.test.ts"
+      ],
+      "started": "2026-11-24T00:20:25Z",
+      "finished": "2026-11-24T00:20:32Z",
+      "exit": 0,
+      "tree": "git:9f44334f47f416df49fb36b959d85e2b21614634",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "28590282021f033a08ea2f0f00f92db45adfe54d986690280bbd2817f167dfb3"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/lint-boundaries.test.ts"
+      ],
+      "started": "2026-11-24T00:23:30Z",
+      "finished": "2026-11-24T00:23:33Z",
+      "exit": 0,
+      "tree": "git:801040361c61d8d5ff76f86c1ebbfb1055dfff0b",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "95fccf3ae6c32adc77540f5bcb56d12c0755a8805b75c6dfc9d69adaa402faee"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "95fccf3ae6c32adc77540f5bcb56d12c0755a8805b75c6dfc9d69adaa402faee"
+  }
+}

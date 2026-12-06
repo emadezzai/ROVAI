@@ -1,0 +1,258 @@
+{
+  "firstParty": [
+    "alibaba",
+    "amazon-bedrock",
+    "anthropic",
+    "assemblyai",
+    "azure",
+    "baseten",
+    "black-forest-labs",
+    "bytedance",
+    "cartesia",
+    "cerebras",
+    "cohere",
+    "deepgram",
+    "deepinfra",
+    "deepseek",
+    "elevenlabs",
+    "fal",
+    "fireworks",
+    "gateway",
+    "gladia",
+    "google",
+    "google-vertex",
+    "groq",
+    "heygen",
+    "huggingface",
+    "hume",
+    "klingai",
+    "luma",
+    "minimax",
+    "mistral",
+    "moonshotai",
+    "open-responses",
+    "openai",
+    "openai-compatible",
+    "perplexity",
+    "prodia",
+    "replicate",
+    "revai",
+    "togetherai",
+    "vercel",
+    "voyage",
+    "xai",
+    "zai"
+  ],
+  "community": [
+    {
+      "id": "openrouter",
+      "npm": "@openrouter/ai-sdk-provider",
+      "factory": "createOpenRouter"
+    },
+    {
+      "id": "ollama",
+      "npm": "ollama-ai-provider-v2",
+      "factory": "createOllama"
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "npm": "workers-ai-provider",
+      "factory": "createWorkersAI",
+      "probeModel": "@cf/meta/llama-3.1-8b-instruct",
+      "methods": {
+        "language": "chat"
+      }
+    },
+    {
+      "id": "friendliai",
+      "npm": "@friendliai/ai-provider",
+      "factory": "createFriendli"
+    },
+    {
+      "id": "zhipu",
+      "npm": "zhipu-ai-provider",
+      "factory": "createZhipu"
+    },
+    {
+      "id": "aihubmix",
+      "npm": "@aihubmix/ai-sdk-provider",
+      "factory": "createAihubmix"
+    },
+    {
+      "id": "mixedbread",
+      "npm": "mixedbread-ai-provider",
+      "factory": "createMixedbread"
+    },
+    {
+      "id": "requesty",
+      "npm": "@requesty/ai-sdk",
+      "factory": "createRequesty"
+    },
+    {
+      "id": "interfaze",
+      "npm": "@interfaze-ai/ai-sdk",
+      "factory": "createInterfaze"
+    },
+    {
+      "id": "zerogpu",
+      "npm": "@zerogpu/ai-sdk-provider",
+      "factory": "createZeroGPU"
+    },
+    {
+      "id": "ollm",
+      "npm": "@ofoundation/ollm",
+      "factory": "createOLLM"
+    },
+    {
+      "id": "neon-ai-gateway",
+      "npm": "@neon/ai-sdk-provider",
+      "factory": "createNeon"
+    },
+    {
+      "id": "soniox",
+      "npm": "@soniox/vercel-ai-sdk-provider",
+      "factory": "createSoniox"
+    }
+  ],
+  "excluded": [
+    {
+      "npm": "@ai-sdk/lmnt",
+      "reason": "LMNT has shut down; the package states it no longer works"
+    },
+    {
+      "npm": "ai-sdk-provider-claude-code",
+      "reason": "Spawns the Claude Code CLI process; impossible in a browser extension and excluded by owner (D-09)"
+    },
+    {
+      "npm": "ai-sdk-provider-codex-cli",
+      "reason": "CLI process provider (D-09)"
+    },
+    {
+      "npm": "ai-sdk-provider-gemini-cli",
+      "reason": "CLI process provider (D-09)"
+    },
+    {
+      "npm": "ai-sdk-provider-opencode-sdk",
+      "reason": "CLI process provider (D-09)"
+    },
+    {
+      "npm": "@mcpc-tech/acp-ai-provider",
+      "reason": "ACP agent process provider (D-09)"
+    },
+    {
+      "npm": "@mcpc-tech/mcp-sampling-ai-provider",
+      "reason": "MCP sampling bridge, not a model API"
+    },
+    {
+      "npm": "a2a-ai-provider",
+      "reason": "Agent-to-agent protocol, not a model API"
+    },
+    {
+      "npm": "@ai-sdk/harness-*",
+      "reason": "Agent harness adapters that drive local CLIs (D-09)"
+    },
+    {
+      "npm": "@mem0/vercel-ai-provider",
+      "reason": "Memory service, not a model provider"
+    },
+    {
+      "npm": "@letta-ai/vercel-ai-sdk-provider",
+      "reason": "Memory/agent service, not a model provider"
+    },
+    {
+      "npm": "@supermemory/tools",
+      "reason": "Memory tooling, not a model provider"
+    },
+    {
+      "npm": "@vectorize-io/hindsight-ai-sdk",
+      "reason": "Memory tooling, not a model provider"
+    },
+    {
+      "npm": "@redis/vercel-ai-sdk",
+      "reason": "Memory tooling, not a model provider"
+    },
+    {
+      "npm": "@upstash/agentkit-ai-sdk",
+      "reason": "Agent tooling, not a model provider"
+    },
+    {
+      "npm": "@portkey-ai/vercel-provider",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 1.x) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "sarvam-ai-provider",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 1.x) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "@langdb/vercel-provider",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 1.x) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "@ai-ml.api/aimlapi-vercel-ai",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 2.x) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "@crosshatch/ai-provider",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 1.x) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "dify-ai-provider",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 2.x) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "spark-ai-provider",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 1.x) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "anthropic-vertex-ai",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 0.x; superseded by @ai-sdk/google-vertex (Anthropic models)) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "crusoe-ai-provider",
+      "reason": "targets an older provider spec than ai@7 (@ai-sdk/provider 2.x) and fails the ai@7 compatibility check"
+    },
+    {
+      "npm": "@apertis/ai-sdk-provider",
+      "reason": "peer dependency is ai ^6 only"
+    },
+    {
+      "npm": "@jerome-benoit/sap-ai-provider",
+      "reason": "SAP AI Core needs SAP service-key auth and Node-only SDKs; not runnable in a browser extension"
+    },
+    {
+      "npm": "@telnyx/ai-sdk-provider",
+      "reason": "failed the ai@7 smoke test (generateText with mocked fetch) on 2026-11-24"
+    },
+    {
+      "npm": "zeroentropy-ai-provider",
+      "reason": "reranking-only; targets provider spec 3.x and no app slot uses reranking"
+    },
+    {
+      "npm": "voyage-ai-provider",
+      "reason": "superseded by first-party @ai-sdk/voyage"
+    },
+    {
+      "npm": "ollama-ai-provider",
+      "reason": "superseded by ollama-ai-provider-v2 (provider spec 1.x)"
+    },
+    {
+      "npm": "browser-ai",
+      "reason": "runs models inside the page via WebGPU/Chrome built-in AI, not an API provider"
+    }
+  ],
+  "entries": {
+    "google-vertex": "@ai-sdk/google-vertex/edge"
+  },
+  "entriesNote": "Package entry points that avoid Node-only dependencies (R1). google-vertex's default entry pulls google-auth-library (fs, crypto, stream); its /edge entry signs with Web Crypto.",
+  "extraKinds": {
+    "minimax": {
+      "speech": [
+        "speech-2.8-hd",
+        "speech-2.6-hd",
+        "speech-02-hd",
+        "speech-02-turbo"
+      ]
+    }
+  },
+  "extraKindsNote": "Capabilities the AI SDK package does not ship but the provider offers. @ai-sdk/minimax has no speech model; ROVAI supplies one over MiniMax's documented T2A endpoint (providers/minimax-speech.ts)."
+}

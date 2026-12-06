@@ -1,0 +1,102 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/013-multi-provider-ai-sdk/verification/08-ac08-secrets/interrogate.md"
+      ],
+      "at": "2026-11-24T11:27:53Z",
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "ea2fc0f02a4df88fa2900bd28dd7ec252d5e68977897654101926809b7fa9a36"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-slots.test.ts tests/unit/provider-registry.test.ts tests/unit/provider-oauth.test.ts tests/unit/api-key-single-reader.test.ts"
+      ],
+      "started": "2026-11-24T11:29:52Z",
+      "finished": "2026-11-24T11:29:56Z",
+      "exit": 0,
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "e9f4ef45051154478a345bbd46fd36486fed48cbbec18c9839e90837b5f51fbf"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-slots.test.ts tests/unit/provider-registry.test.ts tests/unit/provider-oauth.test.ts tests/unit/api-key-single-reader.test.ts"
+      ],
+      "started": "2026-11-24T11:33:26Z",
+      "finished": "2026-11-24T11:33:29Z",
+      "exit": 0,
+      "tree": "git:fc54d2aff8816dd3f293d4ff13eb764f1ee4a00e",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "fb84047ef813c006254b94cc5dfbcb612087d10ddfd20a440529767f8175a19f"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-slots.test.ts tests/unit/provider-registry.test.ts tests/unit/provider-oauth.test.ts tests/unit/api-key-single-reader.test.ts"
+      ],
+      "started": "2026-11-24T11:42:15Z",
+      "finished": "2026-11-24T11:42:19Z",
+      "exit": 0,
+      "tree": "git:f80eb7f64e548b76a2024fc487e8581e8c2f2001",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "1f1e5461f6ec477d2242e3b8e83d1f01bb6f44d853b77ed4c2c2f2f56ed7a65a"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-slots.test.ts tests/unit/provider-registry.test.ts tests/unit/provider-oauth.test.ts tests/unit/api-key-single-reader.test.ts"
+      ],
+      "started": "2026-11-24T11:46:12Z",
+      "finished": "2026-11-24T11:46:16Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "2af468f7fc2ecfb86137a8ad530347ef82fd7fad335a0aa1af24a692a18a3f0a"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-slots.test.ts tests/unit/provider-registry.test.ts tests/unit/provider-oauth.test.ts tests/unit/api-key-single-reader.test.ts"
+      ],
+      "started": "2026-11-24T12:20:52Z",
+      "finished": "2026-11-24T12:20:58Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "run.log": "e3f000a33e24e5895f88621c00a2f72f1ae3cb832ed091221b64d47319ef8bb1"
+      }
+    }
+  ],
+  "files": {
+    "interrogate.md": "ea2fc0f02a4df88fa2900bd28dd7ec252d5e68977897654101926809b7fa9a36",
+    "run.log": "e3f000a33e24e5895f88621c00a2f72f1ae3cb832ed091221b64d47319ef8bb1"
+  }
+}

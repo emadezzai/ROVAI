@@ -1,0 +1,61 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-settings.test.tsx"
+      ],
+      "started": "2026-11-24T17:12:53Z",
+      "finished": "2026-11-24T17:12:56Z",
+      "exit": 0,
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "run.log": "f297427276e11cd74843a3cc60c200e33e4aaa930b6e24e2d081b1dbb15c24e5"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo",
+        "IDB skills count before invalid pattern save: 10"
+      ],
+      "at": "2026-11-24T17:12:56Z",
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "9e1aa86d3d34e916a4aa14b07980c6d5711ad90ac5affba91a7c05911c5b809b"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo",
+        "IDB skills count before invalid pattern save: 10"
+      ],
+      "at": "2026-11-24T17:12:57Z",
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "9e1aa86d3d34e916a4aa14b07980c6d5711ad90ac5affba91a7c05911c5b809b",
+        "db-proof.json": "f9203d6b1c9e0b147682a69e6a6749b6fa49180ec00173193efadb0bad91e80b"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "f297427276e11cd74843a3cc60c200e33e4aaa930b6e24e2d081b1dbb15c24e5",
+    "state-before.txt": "9e1aa86d3d34e916a4aa14b07980c6d5711ad90ac5affba91a7c05911c5b809b",
+    "state-after.txt": "9e1aa86d3d34e916a4aa14b07980c6d5711ad90ac5affba91a7c05911c5b809b",
+    "db-proof.json": "f9203d6b1c9e0b147682a69e6a6749b6fa49180ec00173193efadb0bad91e80b"
+  }
+}

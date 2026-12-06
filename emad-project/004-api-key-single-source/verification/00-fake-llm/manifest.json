@@ -1,0 +1,56 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/fake-llm.test.ts"
+      ],
+      "started": "2026-11-23T23:58:34Z",
+      "finished": "2026-11-23T23:58:50Z",
+      "exit": 1,
+      "tree": "git:f18f1e1e95941bb3b055fccb8868029d91d5759a",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "ebef95e63c0d57db9ca9092705c3307b8b5ba35fabe1211e04dd2917775771bb"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/fake-llm.test.ts"
+      ],
+      "started": "2026-11-23T23:59:42Z",
+      "finished": "2026-11-23T23:59:45Z",
+      "exit": 0,
+      "tree": "git:ac4263f9bf37a27efc75b6e8166bd166ef5a674d",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "8e685eebcd80349ad33afab1af51dda04e83860337f3514ae332039cb21d1422"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/fake-llm.test.ts"
+      ],
+      "started": "2026-11-24T00:14:01Z",
+      "finished": "2026-11-24T00:14:07Z",
+      "exit": 0,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "0801468eab8cbf0d02827362884e5a287acf1b8fbf8a7dbcd278bb822dd49ca1"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "0801468eab8cbf0d02827362884e5a287acf1b8fbf8a7dbcd278bb822dd49ca1"
+  }
+}

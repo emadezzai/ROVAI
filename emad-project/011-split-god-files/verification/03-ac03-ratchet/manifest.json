@@ -1,0 +1,26 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/lint-boundaries.test.ts"
+      ],
+      "started": "2026-11-24T01:46:42Z",
+      "finished": "2026-11-24T01:46:47Z",
+      "exit": 0,
+      "tree": "git:a07a18b96b608d1a3d98ea102068cb110f152172",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "755ed39d8de362f7bc2c3dcc130b8e5c012a1cb4ddc486c9a940a46079b5e155"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "755ed39d8de362f7bc2c3dcc130b8e5c012a1cb4ddc486c9a940a46079b5e155"
+  }
+}

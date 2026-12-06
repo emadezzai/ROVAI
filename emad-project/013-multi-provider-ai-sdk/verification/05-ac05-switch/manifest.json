@@ -1,0 +1,55 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/013-multi-provider-ai-sdk/verification/05-ac05-switch PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/013-multi-provider-ai-sdk/verification/05-ac05-switch/playwright-report.json npx playwright test tests/integration/providers-switch.test.ts -g 'AC-05' --reporter=json,list"
+      ],
+      "started": "2026-11-24T11:46:23Z",
+      "finished": "2026-11-24T11:46:31Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "6158d9e5113d60835aab438827ea70b17675a54ccd7dd124bfc6c506102de676",
+        "playwright-report.json": "4df3c07039859e47e980a2dd399ed1b20a0b0f6e29c4d1c7abaa97d78372295c",
+        "settings-chat-slot-provider-B.png": "cd5c4a61cf21bc61f67da380d2d7a14c07d14390f9775e413e1d96f09359f397",
+        "before-switch-provider-A.png": "cb186eec3e7949c4b82351f243cd588792375c1a714c02ce45299b96afc7796e",
+        "after-switch-provider-B.png": "92eb31ae1154d1d1175b9731a9b3da68467fd97cd376c9110b0d53b7da6d8adf",
+        "network-log.txt": "9363551de443596a5dc7f7a9012e015540a4f599051b9b96b0bb02613a77dca6"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/013-multi-provider-ai-sdk/verification/05-ac05-switch PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/013-multi-provider-ai-sdk/verification/05-ac05-switch/playwright-report.json npx playwright test tests/integration/providers-switch.test.ts -g 'AC-05' --reporter=json,list"
+      ],
+      "started": "2026-11-24T12:21:08Z",
+      "finished": "2026-11-24T12:21:18Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "run.log": "194571adca16da3557638f52f6cbd22a3034f3e3db37eb0e1ace668a26646440",
+        "playwright-report.json": "2b16576a9baa0e252e957d916492866316f263d7b9b90ace6edc4ffb59efb018",
+        "settings-chat-slot-provider-B.png": "cd5c4a61cf21bc61f67da380d2d7a14c07d14390f9775e413e1d96f09359f397",
+        "before-switch-provider-A.png": "7fd39710512716aa0940bcdb75a14c0318042e600d84ce7fc96a1092b9c9f044",
+        "after-switch-provider-B.png": "9dcef3795a370470f41ede7c030c3107c294c317677c2f9361f3d4a12e5aa969",
+        "network-log.txt": "9363551de443596a5dc7f7a9012e015540a4f599051b9b96b0bb02613a77dca6"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "194571adca16da3557638f52f6cbd22a3034f3e3db37eb0e1ace668a26646440",
+    "playwright-report.json": "2b16576a9baa0e252e957d916492866316f263d7b9b90ace6edc4ffb59efb018",
+    "settings-chat-slot-provider-B.png": "cd5c4a61cf21bc61f67da380d2d7a14c07d14390f9775e413e1d96f09359f397",
+    "before-switch-provider-A.png": "7fd39710512716aa0940bcdb75a14c0318042e600d84ce7fc96a1092b9c9f044",
+    "after-switch-provider-B.png": "9dcef3795a370470f41ede7c030c3107c294c317677c2f9361f3d4a12e5aa969",
+    "network-log.txt": "9363551de443596a5dc7f7a9012e015540a4f599051b9b96b0bb02613a77dca6"
+  }
+}

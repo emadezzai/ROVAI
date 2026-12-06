@@ -1,0 +1,88 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/api-key.test.ts"
+      ],
+      "started": "2026-11-23T23:59:46Z",
+      "finished": "2026-11-23T23:59:49Z",
+      "exit": 1,
+      "tree": "git:ac4263f9bf37a27efc75b6e8166bd166ef5a674d",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "096437fa07b7c75149a242f25aaa9e48a6c22a20fe51e7130a4205616052abb8"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/api-key.test.ts"
+      ],
+      "started": "2026-11-24T00:00:13Z",
+      "finished": "2026-11-24T00:00:18Z",
+      "exit": 0,
+      "tree": "git:d4e340086c84fde4ab27169718987372f72737df",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "3fb48519cffd2c5c2759c3e71538b71200c286589797b927ec1939d463a8124c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/api-key.test.ts tests/unit/api-key-single-reader.test.ts"
+      ],
+      "started": "2026-11-24T00:02:51Z",
+      "finished": "2026-11-24T00:02:56Z",
+      "exit": 1,
+      "tree": "git:280bc1791be9f2b51138246f451c849d512e3ffa",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "74f8c2c25739467f44f810c5e756d519b756143943c0b2d08b0d19267626094d"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/api-key.test.ts tests/unit/api-key-single-reader.test.ts"
+      ],
+      "started": "2026-11-24T00:03:09Z",
+      "finished": "2026-11-24T00:03:12Z",
+      "exit": 0,
+      "tree": "git:4640b647142db171f6cff40a7e605bed3e3a9f6f",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "176315bc57f00e9c5b81c4c7344233ed0948307d510fcacaa81bf3f98cc743e4"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/api-key.test.ts tests/unit/api-key-single-reader.test.ts"
+      ],
+      "started": "2026-11-24T00:14:15Z",
+      "finished": "2026-11-24T00:14:21Z",
+      "exit": 0,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "6ff6788da76513a01e065ea56f6d0d75fb1953cdb6e175d952a5c8d0d8e128b4"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "6ff6788da76513a01e065ea56f6d0d75fb1953cdb6e175d952a5c8d0d8e128b4"
+  }
+}

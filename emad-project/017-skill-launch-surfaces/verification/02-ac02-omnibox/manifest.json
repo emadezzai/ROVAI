@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-launch.test.ts"
+      ],
+      "started": "2026-11-24T17:30:08Z",
+      "finished": "2026-11-24T17:30:11Z",
+      "exit": 0,
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "run.log": "4ad2b7467ed0a674b245ce4b0a5b33e20693c708edd243f209f7915cfe8931a6"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/017-skill-launch-surfaces/verification/02-ac02-omnibox/screenshot.png"
+      ],
+      "at": "2026-11-24T17:30:11Z",
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "23697cc381594c98f980b97467ce5b8911cecbb944ddbe3a9df9274ec644455b"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "4ad2b7467ed0a674b245ce4b0a5b33e20693c708edd243f209f7915cfe8931a6",
+    "screenshot.png": "23697cc381594c98f980b97467ce5b8911cecbb944ddbe3a9df9274ec644455b"
+  }
+}

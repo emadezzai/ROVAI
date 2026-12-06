@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Premium Warm Charcoal & Deep Terracotta Background -->
+    <linearGradient id="rovaiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#262522"/>
+      <stop offset="100%" stop-color="#191817"/>
+    </linearGradient>
+
+    <!-- ROVAI Fiery Terracotta & Amber Star Gradient -->
+    <linearGradient id="rovaiGrad" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF9B73"/>
+      <stop offset="50%" stop-color="#DA7756"/>
+      <stop offset="100%" stop-color="#B34B26"/>
+    </linearGradient>
+
+    <!-- Velocity Tail -->
+    <linearGradient id="rovaiTail" x1="10" y1="64" x2="74" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DA7756" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#FF9B73" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <radialGradient id="coreGlow" cx="64" cy="64" r="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DA7756" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#DA7756" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#DA7756" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Squircle App Icon Base -->
+  <rect x="0" y="0" width="128" height="128" rx="28" ry="28" fill="url(#rovaiBg)"/>
+  <rect x="0" y="0" width="128" height="128" rx="28" ry="28" fill="none" stroke="rgba(218, 119, 86, 0.3)" stroke-width="2"/>
+
+  <!-- Glowing Ambient Field -->
+  <circle cx="64" cy="64" r="42" fill="url(#coreGlow)"/>
+
+  <!-- Celestial Orbital Ring -->
+  <ellipse cx="64" cy="64" rx="48" ry="18" transform="rotate(-28 64 64)" stroke="url(#rovaiGrad)" stroke-width="3" stroke-dasharray="8 5" opacity="0.8"/>
+
+  <!-- Aerodynamic ROVAI Trail Streamers -->
+  <path d="M 14 56 C 34 56 46 61 62 64" stroke="url(#rovaiTail)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 22 74 C 40 71 50 67 65 65" stroke="url(#rovaiTail)" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- ROVAI 8-Pointed Navigator's Diamond Star -->
+  <path d="M 64 16 
+           Q 64 54 26 64 
+           Q 64 74 64 112 
+           Q 64 74 102 64 
+           Q 64 54 64 16 Z" fill="url(#rovaiGrad)"/>
+
+  <!-- Diagonal Radiant Cross Rays -->
+  <path d="M 37 37 Q 58 58 64 64 Q 58 58 37 37 Z" stroke="#FFB999" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M 91 37 L 64 64 L 91 91" stroke="#FFE6DC" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Nucleus Brilliance -->
+  <circle cx="64" cy="64" r="7.5" fill="#FFF8F5"/>
+  <circle cx="64" cy="64" r="3.2" fill="#DA7756"/>
+</svg>

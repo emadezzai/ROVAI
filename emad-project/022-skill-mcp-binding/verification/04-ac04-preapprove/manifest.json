@@ -1,0 +1,88 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({skillPreApproved:[]}))'"
+      ],
+      "at": "2026-11-24T17:54:42Z",
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "0636ac89f6e21c1e770f5d540e7853b75b94496f6fc2ab6f47c1d83624d30eec"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({skillPreApproved:[\"skill-linear-triage:mcp__linear__create_issue\"]}))'"
+      ],
+      "at": "2026-11-24T17:54:42Z",
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "10c9bd2a4265ac49f7a1e07c073cc818e10c4b862ae1188aa8f589bc17dc9076",
+        "db-proof.json": "cb519311dd1014a3f32ea9a1d27dd6504c1a54ee7d22f33ead72e89adcdd1a91"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/022-skill-mcp-binding/verification/04-ac04-preapprove/screenshot.png",
+        "emad-project/022-skill-mcp-binding/verification/04-ac04-preapprove/playwright-report.json"
+      ],
+      "at": "2026-11-24T17:54:43Z",
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "f6c3f80fc192dc50fd1cd54522d755ee108ee115914af58308fcea959cdf44ae",
+        "playwright-report.json": "51e44c5bf5dbbfaed7caa6da834ec346a076b3fa7cc4344cfe82437c438ccffc"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-approval.test.ts"
+      ],
+      "started": "2026-11-24T17:54:43Z",
+      "finished": "2026-11-24T17:54:46Z",
+      "exit": 0,
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "run.log": "2d4a0b20fc0a31801785dde23d18f8df26615b5a9996582333ea87bd06b64e9f"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/022-skill-mcp-binding/verification/04-ac04-preapprove/interrogate.md"
+      ],
+      "at": "2026-11-24T17:56:08Z",
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "37c1a55083add88410d2a0f0c70ebb2d5119418b3a2882fe24196a69fb094a5a"
+      }
+    }
+  ],
+  "files": {
+    "state-before.txt": "0636ac89f6e21c1e770f5d540e7853b75b94496f6fc2ab6f47c1d83624d30eec",
+    "state-after.txt": "10c9bd2a4265ac49f7a1e07c073cc818e10c4b862ae1188aa8f589bc17dc9076",
+    "db-proof.json": "cb519311dd1014a3f32ea9a1d27dd6504c1a54ee7d22f33ead72e89adcdd1a91",
+    "screenshot.png": "f6c3f80fc192dc50fd1cd54522d755ee108ee115914af58308fcea959cdf44ae",
+    "playwright-report.json": "51e44c5bf5dbbfaed7caa6da834ec346a076b3fa7cc4344cfe82437c438ccffc",
+    "run.log": "2d4a0b20fc0a31801785dde23d18f8df26615b5a9996582333ea87bd06b64e9f",
+    "interrogate.md": "37c1a55083add88410d2a0f0c70ebb2d5119418b3a2882fe24196a69fb094a5a"
+  }
+}

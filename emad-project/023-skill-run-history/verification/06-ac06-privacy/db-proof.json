@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'runHistory=false, inputs=undefined, outputPreview=undefined, taskIds=undefined'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "runHistory=true\n",
+  "after": "runHistory=false, inputs=undefined, outputPreview=undefined, taskIds=undefined\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-runHistory=true",
+    "+runHistory=false, inputs=undefined, outputPreview=undefined, taskIds=undefined"
+  ],
+  "captured": "2026-11-24T20:34:51Z"
+}

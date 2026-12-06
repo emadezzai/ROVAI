@@ -1,0 +1,26 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/file-size.test.ts"
+      ],
+      "started": "2026-11-24T01:46:39Z",
+      "finished": "2026-11-24T01:46:42Z",
+      "exit": 0,
+      "tree": "git:a07a18b96b608d1a3d98ea102068cb110f152172",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "07d42d2f1c748dfa74badfab51a4086f4ad287f7d2f2f532152474c464ee4561"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "07d42d2f1c748dfa74badfab51a4086f4ad287f7d2f2f532152474c464ee4561"
+  }
+}

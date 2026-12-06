@@ -1,0 +1,6 @@
+- This playbook runs only when the user explicitly asked for PR work. Do not start it because a change is ready.
+- Forge commands use `gh` by default. The Origin CLI is an optional alternative, used only when `command -v origin` succeeds.
+- Merging, force-pushing and arming auto-merge are on the Always-pause list of `emad-principles` unless the user's request names them.
+- The watcher script is `.agents/skills/emad-playbooks/scripts/watch-pr/watch-pr` and needs Bun and `gh`.
+- After merge, run the release/observe pass only when the user asked for release or deploy work: update the changelog and version from `CHANGELOG.md`/`VERSION`, open or prepare the release artifact, and wait for explicit human approval before tagging, publishing, deploying, or rolling back.
+- For production observation, check the project's declared health/readiness signals and error telemetry for a bounded window; on regression, capture the failing signal with `tools/evidence.py`, run `python3 tools/memory.py recall --error-file <log>` before debugging, fix through `emad-03-action`, and record the solved incident with `python3 tools/memory.py add --type lesson ... --error-file <log>`.

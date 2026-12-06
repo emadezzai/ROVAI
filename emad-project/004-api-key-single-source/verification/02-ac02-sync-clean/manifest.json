@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts -g 'AC-02'"
+      ],
+      "started": "2026-11-24T00:11:10Z",
+      "finished": "2026-11-24T00:11:24Z",
+      "exit": 0,
+      "tree": "git:150c632a42731b22a7ea5ca53e08215bb7158b30",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "4f9be5577d72b125eecb52d0f407c642ecb6941ae1fbbb422aa4ade4fdb6549c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts -g 'AC-02'"
+      ],
+      "started": "2026-11-24T00:14:44Z",
+      "finished": "2026-11-24T00:14:58Z",
+      "exit": 0,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "4bcfb8b6b5070d6ab42c8b23990a168c2dedaf9ab342261044daccc04174f479"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "4bcfb8b6b5070d6ab42c8b23990a168c2dedaf9ab342261044daccc04174f479"
+  }
+}

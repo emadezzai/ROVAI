@@ -1,0 +1,1 @@
+invocation=both, catalog_includes=true (after manual run)

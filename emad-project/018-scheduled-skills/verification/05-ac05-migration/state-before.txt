@@ -1,0 +1,1 @@
+500 random v1 stores (interval=hourly|daily|weekly)

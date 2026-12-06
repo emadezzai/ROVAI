@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/ipc-trust.test.ts -g 'AC-01' --reporter=json > /tmp/pw-007-ac01.json"
+      ],
+      "started": "2026-11-24T00:26:22Z",
+      "finished": "2026-11-24T00:26:28Z",
+      "exit": 1,
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "286dc4f0a5f436cd98b3ec00202460517abaeeea2552f0732b3d4b3277433da4"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/ipc-trust.test.ts -g 'AC-01' --reporter=json > /tmp/pw-007-ac01.json"
+      ],
+      "started": "2026-11-24T00:26:54Z",
+      "finished": "2026-11-24T00:26:59Z",
+      "exit": 0,
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "a27d24ceaf17e10733740bf9261afa86e7c02becb43dec9d9b335f0abc7f55d5"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "a27d24ceaf17e10733740bf9261afa86e7c02becb43dec9d9b335f0abc7f55d5"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/popover-html.test.ts tests/unit/skills-launch.test.ts"
+      ],
+      "started": "2026-11-28T01:04:19Z",
+      "finished": "2026-11-28T01:04:49Z",
+      "exit": 1,
+      "tree": "git:d4207caeebd1bde8abce6ee41fc93f793172c574",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "d207ec01706eed1310be530bd7e71da5dc7564d3bfd47850111affcd0d3bf9b8"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/popover-html.test.ts tests/unit/skills-launch.test.ts"
+      ],
+      "started": "2026-11-28T01:06:29Z",
+      "finished": "2026-11-28T01:06:54Z",
+      "exit": 0,
+      "tree": "git:87c495fe2edfc7b62928bb1cff2abd823407067e",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "debe7dfe2eaee0c51ee864d2744377d7204d24cd6eba53e1df7b236a4ab93a82"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/popover-html.test.ts tests/unit/skills-launch.test.ts"
+      ],
+      "started": "2026-11-28T01:29:59Z",
+      "finished": "2026-11-28T01:30:26Z",
+      "exit": 0,
+      "tree": "git:fd77337b1df6af9dc436e804424113ebae21b494",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "881dc6c978a77b69552ad1b0b4501b01b348731ed8d50135be01c7634d179424"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "881dc6c978a77b69552ad1b0b4501b01b348731ed8d50135be01c7634d179424"
+  }
+}

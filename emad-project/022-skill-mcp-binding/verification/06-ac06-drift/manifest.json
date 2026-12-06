@@ -1,0 +1,41 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/022-skill-mcp-binding/verification/06-ac06-drift/screenshot.png",
+        "emad-project/022-skill-mcp-binding/verification/06-ac06-drift/playwright-report.json"
+      ],
+      "at": "2026-11-24T17:54:50Z",
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "fad4b1bf781a175a09573d2c092566e72a86b527a1288c62972da61e12a1024b",
+        "playwright-report.json": "51e44c5bf5dbbfaed7caa6da834ec346a076b3fa7cc4344cfe82437c438ccffc"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-connections.test.tsx tests/unit/skills-mcp.test.ts tests/unit/mcp-client.test.ts && npm run typecheck && npm run lint"
+      ],
+      "started": "2026-11-24T17:54:51Z",
+      "finished": "2026-11-24T17:55:13Z",
+      "exit": 0,
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "run.log": "64769c725a10061fed2b58a27de12e6b880e04c619897f7d32f1bbe83f9a17bb"
+      }
+    }
+  ],
+  "files": {
+    "screenshot.png": "fad4b1bf781a175a09573d2c092566e72a86b527a1288c62972da61e12a1024b",
+    "playwright-report.json": "51e44c5bf5dbbfaed7caa6da834ec346a076b3fa7cc4344cfe82437c438ccffc",
+    "run.log": "64769c725a10061fed2b58a27de12e6b880e04c619897f7d32f1bbe83f9a17bb"
+  }
+}

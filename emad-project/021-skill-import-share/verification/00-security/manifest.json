@@ -1,0 +1,32 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/021-skill-import-share/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T19:51:47Z",
+      "finished": "2026-11-24T19:51:51Z",
+      "exit": 0,
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "security.log": "6c221ae4afea3c909c37610d9354797fa748ef52eaf31922d2874b9106c6866e",
+        "security-report.json": "1c1f0b53840efc13371803cbf682956d841948e3e697af43343563b1dc9a05e2",
+        "security-report.md": "8ada668850fa7d57711772b0c01c56a2868f5143ec982268e0cd46b1b8082046"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "6c221ae4afea3c909c37610d9354797fa748ef52eaf31922d2874b9106c6866e",
+    "security-report.json": "1c1f0b53840efc13371803cbf682956d841948e3e697af43343563b1dc9a05e2",
+    "security-report.md": "8ada668850fa7d57711772b0c01c56a2868f5143ec982268e0cd46b1b8082046"
+  }
+}

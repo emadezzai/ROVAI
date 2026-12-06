@@ -1,0 +1,204 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/chat-characterization.test.ts"
+      ],
+      "started": "2026-11-24T01:23:56Z",
+      "finished": "2026-11-24T01:23:59Z",
+      "exit": 1,
+      "tree": "git:f59e055f815bb4f32f6879f37c162435b9549ad4",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "d48956758de22a82881e7fb3ebceec0474bf8f1e5456c322341e07a0a1d816ba"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/chat-characterization.test.ts"
+      ],
+      "started": "2026-11-24T01:24:17Z",
+      "finished": "2026-11-24T01:24:19Z",
+      "exit": 1,
+      "tree": "git:5bbb0dc2bb206f16490b30166dc0447e17a80823",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "a9f15698b0a4322599108b589cd8608ef53d844561d5bf1b5bad023baacc499e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/chat-characterization.test.ts"
+      ],
+      "started": "2026-11-24T01:24:39Z",
+      "finished": "2026-11-24T01:24:43Z",
+      "exit": 1,
+      "tree": "git:0727abe92f934eb57ff20eb94e9ba4147a01f573",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "b5fba5bed8bcaed476d46cccb13d8e400484d077dc6217df9133002142b80b12"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/chat-characterization.test.ts"
+      ],
+      "started": "2026-11-24T01:25:24Z",
+      "finished": "2026-11-24T01:25:29Z",
+      "exit": 0,
+      "tree": "git:ff0e5cb426227e3ede872317b2d85f3a46f7244a",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "6e7716a99e4836881d2f1b310df4947657755838a7490d154c9be24fc03790fe"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-characterization.test.ts tests/unit/chat-tool-loop.test.ts tests/unit/agent-options.test.ts tests/unit/single-executor.test.ts"
+      ],
+      "started": "2026-11-24T01:34:49Z",
+      "finished": "2026-11-24T01:34:57Z",
+      "exit": 2,
+      "tree": "git:abf6fcfc7518f35e6554d83a26410435c83f7b28",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "d5c383db5831fcdb6501191099ef06ef3f812e6c5f369db3b1447674e1a49fd4"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-characterization.test.ts tests/unit/chat-tool-loop.test.ts tests/unit/agent-options.test.ts tests/unit/single-executor.test.ts"
+      ],
+      "started": "2026-11-24T01:35:08Z",
+      "finished": "2026-11-24T01:35:39Z",
+      "exit": 1,
+      "tree": "git:b9f55b70749ed92946debbbbc0e7739f40a84cef",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "564334fc19bc48d32c37d32cd6e825485cf4797bfdd06a4a59ce199116219499"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-characterization.test.ts tests/unit/chat-tool-loop.test.ts tests/unit/agent-options.test.ts tests/unit/single-executor.test.ts"
+      ],
+      "started": "2026-11-24T01:36:12Z",
+      "finished": "2026-11-24T01:36:34Z",
+      "exit": 1,
+      "tree": "git:df3fbf79691b71876f6bdb4fce063864ed30228a",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "2b97bdd2a69bdd914c47cad0821f3b638825275cf6f44e054c928e91817e562c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-characterization.test.ts tests/unit/chat-tool-loop.test.ts tests/unit/agent-options.test.ts tests/unit/single-executor.test.ts tests/unit/agent-loop-formal.test.ts"
+      ],
+      "started": "2026-11-24T01:37:04Z",
+      "finished": "2026-11-24T01:37:28Z",
+      "exit": 1,
+      "tree": "git:af9b8b8e122df6d129ba50563834e7cc9da469a3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "7f8ee0b21c5fee339d57bdbfdc1b6d5ae33f853f3af4a691b72568cddeac3371"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-characterization.test.ts tests/unit/chat-tool-loop.test.ts tests/unit/agent-options.test.ts tests/unit/single-executor.test.ts tests/unit/agent-loop-formal.test.ts"
+      ],
+      "started": "2026-11-24T01:38:06Z",
+      "finished": "2026-11-24T01:38:26Z",
+      "exit": 1,
+      "tree": "git:707f9825160dcf9f9336a5a04192753dc63dfb5a",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "065b7704e82bc1141cf49eee17c63b6b1ead12fdb20d808fab12583d7015d6da"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-characterization.test.ts tests/unit/chat-tool-loop.test.ts tests/unit/agent-options.test.ts tests/unit/single-executor.test.ts"
+      ],
+      "started": "2026-11-24T01:38:40Z",
+      "finished": "2026-11-24T01:39:06Z",
+      "exit": 0,
+      "tree": "git:1cdb7aa4f62e6ffc1f65919078b24b1db43873fb",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "7e653a6979d21c3ffccd6dae5c36adfd1afc64d4db2bf88eff621ec29a882b6e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/chat-characterization.test.ts"
+      ],
+      "started": "2026-11-24T09:16:28Z",
+      "finished": "2026-11-24T09:16:31Z",
+      "exit": 0,
+      "tree": "git:22ec72bd163ea99e48c28fa77b4ceb491f019070",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "run.log": "cd1f1945eeb4d8a5956e6a4899e7b057ef7c5b22e0e246b800504869d64cf791"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "cd1f1945eeb4d8a5956e6a4899e7b057ef7c5b22e0e246b800504869d64cf791"
+  }
+}

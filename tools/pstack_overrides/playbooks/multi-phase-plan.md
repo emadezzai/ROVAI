@@ -1,0 +1,4 @@
+- A single feature uses `emad-02-plan`. Use this playbook only for programs that span several PRs. The plan file is `02-program-plan.md` in the numbered folder.
+- Check it with `node .agents/skills/emad-playbooks/scripts/check-plan.mjs <plan.md>`. The checker requires the literal texts `git show origin/main:`, `/loop 1h` and `status message`.
+- The program checklist lines `git show origin/main:<path>` re-read the playbook and skill files from the trunk on every audit tick. They are meaningful only when those files are committed to the project repository's default branch. When they are not (the kit is installed outside the repository), keep each line, because the checker requires the text, and add a plan note that names the real path the files are read from.
+- The verification block of every PR maps to `emad-verification`: unit to V2, live to V3, and the perf gate to `emad-benchmark-checklist`.

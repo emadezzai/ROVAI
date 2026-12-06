@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-swarm for this stage of the Emad project workflow."
+  display_name: "Emad Swarm"
+  short_description: "Fan out parallel workers and return one report"
+policy:
+  allow_implicit_invocation: false

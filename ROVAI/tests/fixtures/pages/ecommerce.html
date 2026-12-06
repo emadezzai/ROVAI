@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>E-Commerce Product Page</title>
+</head>
+<body>
+  <div class="product-container">
+    <h1 class="product-title">Autonomous Drone Pro X</h1>
+    <div class="product-price">$799.00</div>
+    <p class="product-description">
+      Next-generation autonomous quadcopter with 4K HDR camera, obstacle avoidance, and 45-minute battery life.
+    </p>
+    <div class="product-specs">
+      <ul>
+        <li>Weight: 249g</li>
+        <li>Range: 10km</li>
+        <li>Flight Time: 45 min</li>
+      </ul>
+    </div>
+    <div class="cart-actions">
+      <input id="quantity" type="number" value="1" min="1" max="5" />
+      <button id="add-to-cart-btn" onclick="window.__inCart = (window.__inCart || 0) + 1">Add to Cart</button>
+      <button id="buy-now-btn">Buy Now</button>
+    </div>
+  </div>
+</body>
+</html>

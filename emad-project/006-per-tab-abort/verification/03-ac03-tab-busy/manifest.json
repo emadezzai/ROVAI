@@ -1,0 +1,62 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-streams.test.ts tests/unit/sidecar-stream-filter.test.tsx tests/unit/chat-tool-loop.test.ts"
+      ],
+      "started": "2026-11-24T01:11:14Z",
+      "finished": "2026-11-24T01:11:48Z",
+      "exit": 1,
+      "tree": "git:271da7e8bb3c15b59017debf54a0ce12e62cd51c",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "35e4beeeb0cb8a80fd415c79000d99262a98c09522bd5012f2d9f1560f5ccc28"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-streams.test.ts tests/unit/sidecar-stream-filter.test.tsx tests/unit/chat-tool-loop.test.ts"
+      ],
+      "started": "2026-11-24T01:12:17Z",
+      "finished": "2026-11-24T01:12:59Z",
+      "exit": 1,
+      "tree": "git:8cb95d2eb3840bd0fc703301f1facb727ae3ef3a",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "ab33e06a8b9e72031a3c96fc96cc776194c5451a90b1e60dc209c8ba3ac8a765"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run tests/unit/chat-streams.test.ts tests/unit/sidecar-stream-filter.test.tsx tests/unit/chat-tool-loop.test.ts"
+      ],
+      "started": "2026-11-24T01:13:10Z",
+      "finished": "2026-11-24T01:13:38Z",
+      "exit": 0,
+      "tree": "git:b6de494586d2cc8c3fd6095fa1e621f2c14bcbe2",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "540be0be9a2c029fb571a5d5cd0e3ba7dd88c78870170025bf4adb819b48069e"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "540be0be9a2c029fb571a5d5cd0e3ba7dd88c78870170025bf4adb819b48069e"
+  }
+}

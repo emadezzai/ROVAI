@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-ask for this stage of the Emad project workflow."
+  display_name: "Emad Ask"
+  short_description: "Default Orchestrator & Router"

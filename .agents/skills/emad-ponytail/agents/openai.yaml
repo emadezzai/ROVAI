@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-ponytail for this stage of the Emad project workflow."
+  display_name: "Emad Ponytail"
+  short_description: "Lean code generation, YAGNI diff review, and debt tracking"

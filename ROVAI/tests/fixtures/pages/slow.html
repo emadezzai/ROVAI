@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Slow Loading Page</title>
+  <script>
+    // Simulate delayed content injection
+    setTimeout(() => {
+      const container = document.getElementById('delayed-container');
+      if (container) {
+        const p = document.createElement('p');
+        p.id = 'delayed-content';
+        p.textContent = 'This content loaded after 1500ms delay.';
+        container.appendChild(p);
+      }
+    }, 1500);
+  </script>
+</head>
+<body>
+  <h1>Initial Content</h1>
+  <div id="delayed-container"></div>
+</body>
+</html>

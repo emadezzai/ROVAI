@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نموذج الموقع التفاعلي الشامل — Emad Web Explainer</title>
+  <link rel="stylesheet" href="../templates/zapier-theme.css" />
+</head>
+<body data-project-id="sample-interactive-showcase">
+
+  <!-- الشريط العلوي الثابت مع مؤشر التقدم -->
+  <header class="top-navbar">
+    <div class="brand-area">
+      <span class="brand-dot"></span>
+      <span class="brand-title">Emad Interactive Explainer · نموذج تفاعلي شامل</span>
+    </div>
+    <div class="progress-container">
+      <div class="progress-track">
+        <div class="progress-fill"></div>
+      </div>
+      <span class="progress-label">التقدم: 0% (0/4)</span>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <!-- القائمة الجانبية التفاعلية مع البحث السريع -->
+    <aside class="sidebar">
+      <input type="search" class="sidebar-search" placeholder="🔍 ابحث جوة الشرح..." />
+      <ul class="nav-list">
+        <li>
+          <a class="nav-item active" data-tab-target="sec-concept">
+            <span>1. الفكرة بالتفاعل والمحاكي</span>
+            <input type="checkbox" data-complete-id="sec-1" title="علّم كـ مفهوم" />
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-tab-target="sec-live-code">
+            <span>2. كود يشتغل لايف في المتصفح</span>
+            <input type="checkbox" data-complete-id="sec-2" title="علّم كـ مفهوم" />
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-tab-target="sec-builder">
+            <span>3. بناء كود ضخم طوبة طوبة</span>
+            <input type="checkbox" data-complete-id="sec-3" title="علّم كـ مفهوم" />
+          </a>
+        </li>
+        <li>
+          <a class="nav-item" data-tab-target="sec-lang-quiz">
+            <span>4. دمج اللغات + أسئلة الفهم</span>
+            <input type="checkbox" data-complete-id="sec-4" title="علّم كـ مفهوم" />
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- مساحة العرض الرئيسية -->
+    <main class="main-stage">
+
+      <!-- بطاقة المقدمة الرئيسية -->
+      <section class="hero-card">
+        <span class="pill-badge orange">✨ Zapier Calm Theme · تفاعل ثنائي الاتجاه</span>
+        <h1>إزاي نحول أي فيديو 3 ساعات أو كتاب أو <span class="en">Documentation</span> لموقع تفاعلي يغنيك عن المصدر؟</h1>
+        <p class="hero-subtitle">
+          بدل الرغي النظري والكلام العلمي الجامد، هنا كل فكرة <mark class="hl">معرية قدامك ومقسّمة حتة حتة</mark>، بالتشبيهات، بالرسومات، وبالكود اللي إما يشتغل لايف جوة المتصفح أو يتبني معاك طوبة طوبة.
+        </p>
+      </section>
+
+      <!-- القسم الأول: الفكرة بالتفاعل + الرسم التوضيحي -->
+      <div data-tab-pane="sec-concept">
+        <section class="lesson-section">
+          <div class="section-header">
+            <h2 class="section-title">1️⃣ تحويل الفكرة لتفاعل (<span class="en">Two-Way Interaction</span>)</h2>
+            <span class="pill-badge blue">⏱️ من الآخر وبدون فذلكة</span>
+          </div>
+
+          <div class="callout-grid">
+            <div class="callout analogy">
+              <div class="callout-title">💡 تشبيه من أرض الواقع</div>
+              <p>
+                تخيل الفرق بين واحد بيديك **كتالوج عربية 500 صفحة أبيض وأسود**، وواحد بيقعدك قدام **تابلوه العربية الحقيقي** ويقولك: «دوس على الزرار ده وشوف الموتور بيعمل إيه دلوقتي!». الموقع التفاعلي ده هو التابلوه الحقيقي.
+              </p>
+            </div>
+            <div class="callout center-meaning">
+              <div class="callout-title">🎯 الزتونة (Straight to the Center)</div>
+              <p>
+                لما السيرفر بيستقبل طلبات كتير، لو اشتغل بنظام <span class="en">Synchronous</span> (واحد ورا التاني) الدنيا هتقف، لكن بنظام <span class="en">Message Queue</span> بيرد فوراً وينفذ في الخلفية.
+              </p>
+            </div>
+          </div>
+
+          <!-- تقطيع القطع الكبيرة لليست منظمة بهايلايت -->
+          <h3 style="margin:1.25rem 0 0.65rem;font-weight:800">📋 إيه اللي بيحصل في الطلب الواحد؟ (مقطّع حتة حتة):</h3>
+          <ul class="chunk-list">
+            <li>
+              <span class="chunk-num">1</span>
+              <div>
+                <strong>استلام الطلب (<span class="en">API Gateway</span>):</strong> البوابة اللي بتستقبل طلب العميل وتتأكد إن معاه تصريح دخول <mark class="hl">في أقل من 5 ملي ثانية</mark>.
+              </div>
+            </li>
+            <li>
+              <span class="chunk-num">2</span>
+              <div>
+                <strong>طابور المهام (<span class="en">Redis / RabbitMQ Queue</span>):</strong> بدل ما نعطل العميل، بنرمي المهمة التقيلة (زي إصدار ملف <span class="en">PDF</span>) في طابور ذكي ونرجع للعميل رد فوري.
+              </div>
+            </li>
+            <li>
+              <span class="chunk-num">3</span>
+              <div>
+                <strong>العامل الخلفي (<span class="en">Background Worker</span>):</strong> يسحب المهمة من الطابور بهدوء، يخلصها، ويبعت إشعار للعميل أول ما تجهز.
+              </div>
+            </li>
+          </ul>
+
+          <!-- محاكي تفاعلي يجرب فيه المستخدم الفرق بيده -->
+          <div class="interactive-widget" data-simulator>
+            <div class="widget-header">
+              <strong>🎮 محاكي تفاعلي: جرب بنفسك الفرق بين النظامين لما يدخل 100 عميل في نفس اللحظة!</strong>
+              <span class="pill-badge orange">اضغط على الأزرار تحت 👇</span>
+            </div>
+            <div class="widget-controls">
+              <button type="button" class="btn active" data-sim-state="sync">🐢 الطريقة التقليدية (Synchronous)</button>
+              <button type="button" class="btn" data-sim-state="queue">🚀 طريقة الطابور الذكي (Async Queue)</button>
+            </div>
+            <div class="simulator-stage">
+              <div data-sim-view="sync">
+                <p><mark class="hl-amber">⚠️ النتيجة في الطريقة التقليدية:</mark> العميل رقم 100 هيستنى <strong>500 ثانية كاملة</strong> لحد ما الـ 99 اللي قبله يخلصوا طبع الفواتير، والمتصفح هيديله <span class="en">504 Gateway Timeout</span>!</p>
+              </div>
+              <div data-sim-view="queue" style="display:none">
+                <p><mark class="hl-green">✅ النتيجة مع الطابور الذكي (Queue):</mark> الـ 100 عميل استلموا رد <strong>في 0.02 ثانية</strong> («طلبك بيتجهز!»)، و4 عمال في الخلفية خلصوا الفواتير كلها من غير ما سيرفر واحد يقع!</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- رسمة Mermaid رأسية واضحة -->
+          <div class="diagram-box">
+            <pre class="mermaid">
+flowchart TD
+    A["👤 العميل يضغط زرار إصدار التقرير"] --> B["⚡ السيرفر يسجل الطلب في الـ Queue"]
+    B --> C["✅ رد فوري للعميل: جاري التجهيز"]
+    B --> D["⚙️ الـ Worker يسحب الطلب في الخلفية"]
+    D --> E["📄 تجهيز ملف الـ PDF وإرسال إشعار"]
+            </pre>
+          </div>
+        </section>
+      </div>
+
+      <!-- القسم الثاني: كود يشتغل لايف في المتصفح (Python + Vue/Colors) -->
+      <div data-tab-pane="sec-live-code" style="display:none">
+        <section class="lesson-section">
+          <div class="section-header">
+            <h2 class="section-title">2️⃣ كود يشتغل لايف جوة المتصفح (<span class="en">Python &amp; Live UI</span>)</h2>
+            <span class="pill-badge green">▶ تقدر تعدل وتشغل بإيدك</span>
+          </div>
+
+          <p>
+            لما تكون الفكرة ينفع تترن في المتصفح (زي <span class="en">Python</span>، أو <span class="en">JavaScript</span>، أو <span class="en">Vue</span>، أو تجربة ألوان وتصميم)، مش بنكتفي بعرض الكود — أنت بتعدله وتشغله لايف هنا:
+          </p>
+
+          <!-- مشغل Python مباشر -->
+          <div class="live-runner" data-lang="python" data-fallback-output="المنتج: لابتوب — السعر بعد الضريبة: 34200.0 جنيه">
+            <div class="live-runner-header">
+              <div>
+                <span class="pill-badge green">🐍 Python Live (Pyodide)</span>
+                <strong style="margin-right:0.5rem">غيّر السعر أو نسبة الضريبة واضغط «شغّل الكود»</strong>
+              </div>
+              <div>
+                <button type="button" class="btn sage" data-run-code>▶ شغّل الكود (Run)</button>
+                <button type="button" class="btn" data-reset-code>↺ رجّع الأصلي</button>
+              </div>
+            </div>
+            <div class="live-runner-grid">
+              <textarea class="live-editor" spellcheck="false">def add_vat(product_name, price, vat_percent=14):
+    final_price = price * (1 + vat_percent / 100)
+    return f"المنتج: {product_name} — السعر بعد الضريبة: {final_price:.1f} جنيه"
+
+print(add_vat("لابتوب", 30000))</textarea>
+              <pre class="live-output-pane">اضغط «▶ شغّل الكود» لتشغيل Python مباشرة جوة المتصفح...</pre>
+            </div>
+          </div>
+
+          <!-- معمل ألوان وواجهة تفاعلية -->
+          <div class="live-runner" data-lang="html">
+            <div class="live-runner-header">
+              <div>
+                <span class="pill-badge orange">🎨 معمل الألوان والواجهة الحية (HTML / CSS / JS)</span>
+                <strong style="margin-right:0.5rem">جرب تغير اللون أو الكود وشوف النتيجة على الشمال في نفس اللحظة</strong>
+              </div>
+              <div>
+                <button type="button" class="btn primary" data-run-code>🔄 تحديث المعاينة</button>
+                <button type="button" class="btn" data-reset-code>↺ رجّع الأصلي</button>
+              </div>
+            </div>
+            <div class="live-runner-grid">
+              <textarea class="live-editor" spellcheck="false">&lt;!DOCTYPE html&gt;
+&lt;html dir="rtl"&gt;
+&lt;body style="font-family:Cairo,sans-serif;padding:18px;background:#FFFDF9;color:#1F1B18"&gt;
+  &lt;div style="display:flex;align-items:center;gap:12px;margin-bottom:14px"&gt;
+    &lt;label style="font-weight:bold"&gt;اختار لون الكارت:&lt;/label&gt;
+    &lt;input type="color" value="#FF4F00" oninput="card.style.background=this.value" /&gt;
+  &lt;/div&gt;
+  &lt;div id="card" style="padding:22px;border-radius:14px;background:#FF4F00;color:#fff;font-weight:bold;text-align:center;transition:0.2s"&gt;
+    ✨ الكارت ده بيتغير لونه لايف جوة المتصفح!
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+              <iframe class="live-preview-iframe" title="Live Color Playground"></iframe>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- القسم الثالث: بناء مشروع كبير طوبة طوبة -->
+      <div data-tab-pane="sec-builder" style="display:none">
+        <section class="lesson-section">
+          <div class="section-header">
+            <h2 class="section-title">3️⃣ بناء الكود الكبير طوبة طوبة (<span class="en">Block-by-Block Project Builder</span>)</h2>
+            <span class="pill-badge orange">🧱 ممنوع رمي 1,000 سطر مرة واحدة</span>
+          </div>
+
+          <p>
+            لو الكود كبير (مثلاً مشروع 1,000 سطر أو موديول <span class="en">Odoo</span> كامل)، بنقسمه **طوبات متتالية**. في كل طوبة هتعرف: <mark class="hl">ليه بنيناها؟ إزاي بتشتغل؟ لو فيه بديل كنا عملنا إيه؟</mark> وفي التبويب التالت تشوف الكود وهو بيتجمع طوبة فوق طوبة لحد ما المشروع يكمل!
+          </p>
+
+          <div class="code-builder">
+            <div class="code-builder-header">
+              <div>
+                <span class="pill-badge orange">🧱 بانِي المشاريع التفاعلي</span>
+                <h3 style="margin-top:0.3rem;font-weight:800">بناء نظام اعتماد أوامر الشراء في <span class="en">Odoo 18</span></h3>
+              </div>
+              <div style="display:flex;gap:0.5rem">
+                <button type="button" class="btn" data-builder-prev>→ الطوبة السابقة</button>
+                <button type="button" class="btn primary" data-builder-next>الطوبة الجاية ←</button>
+                <button type="button" class="btn" data-builder-copy>📋 انسخ المشروع كامل</button>
+              </div>
+            </div>
+
+            <div class="block-stepper"></div>
+
+            <div class="code-builder-body">
+              <div class="builder-explanation-pane">
+                <div class="builder-subtabs">
+                  <button type="button" class="builder-subtab active" data-subtab="why-how">💡 ليه وإزاي بتشتغل؟</button>
+                  <button type="button" class="builder-subtab" data-subtab="alternative">🔄 البديل (لو معملناش كده؟)</button>
+                  <button type="button" class="builder-subtab" data-subtab="assembled">🧱 تجميع الكود لحد هنا</button>
+                </div>
+                <div class="builder-explanation-content"></div>
+              </div>
+
+              <div class="builder-code-pane" dir="ltr">
+                <div class="builder-code-toolbar">
+                  <span class="builder-code-title">models/purchase_request.py</span>
+                  <span>Python · Odoo 18</span>
+                </div>
+                <pre class="builder-code-pre"></pre>
+              </div>
+            </div>
+
+            <script type="application/json" class="builder-data">
+            [
+              {
+                "title": "تأسيس الموديل والحالات (States)",
+                "file": "models/purchase_request.py",
+                "why": "عشان نتحكم في دورة حياة طلب الشراء من ساعة ما الموظف يكتبه لحد ما المدير يعتمده، لازم نبدأ بتعريف الموديل وحقل الـ <span class='en'>state</span>.",
+                "steps": [
+                  "ورثنا <span class='en'>mail.thread</span> عشان أي تغيير في حالة الطلب يتسجل في الـ <span class='en'>Chatter</span> بالوقت واسم المستخدم.",
+                  "حددنا 3 حالات واضحة في <span class='en'>Selection</span>: مسودة <span class='en'>draft</span>، في انتظار الاعتماد <span class='en'>to_approve</span>، ومعتمد <span class='en'>approved</span>."
+                ],
+                "alternative": "كان ممكن نعمل حقل <span class='en'>Boolean</span> اسمه <span class='en'>is_approved</span> وخلاص، بس ساعتها مش هتعرف تفرّق بين المسودة والطلب اللي اتبعت للمدير ومستني المراجعة!",
+                "code": "from odoo import models, fields, api\nfrom odoo.exceptions import UserError\n\nclass PurchaseRequest(models.Model):\n    _name = 'company.purchase.request'\n    _description = 'Internal Purchase Request'\n    _inherit = ['mail.thread']\n\n    name = fields.Char(string='Request Reference', required=True, default='New')\n    state = fields.Selection([\n        ('draft', 'Draft'),\n        ('to_approve', 'Waiting Approval'),\n        ('approved', 'Approved'),\n    ], default='draft', tracking=True)"
+              },
+              {
+                "title": "حساب الإجمالي التلقائي (@api.depends)",
+                "file": "models/purchase_request.py",
+                "why": "المدير مش هيفتح يجمع سطور الأصناف بإيده؛ لازم الحقل <span class='en'>total_cost</span> يتحدث أوتوماتيك كل ما صنف يزيد أو سعره يتغير.",
+                "steps": [
+                  "استخدمنا الديكوريتور <span class='en'>@api.depends('line_ids.subtotal')</span> عشان أودو يراقب أي تعديل في سطور الطلب.",
+                  "فعلنا <span class='en'>store=True</span> عشان القيمة تتحفظ في الداتابيز ونقدر نفلتر ونرتب بيها الطلبات الكبيرة."
+                ],
+                "alternative": "لو حسبناها بـ <span class='en'>@api.onchange</span> بس، الحساب هيشتغل في الشاشة لكن لو سحبنا بيانات من <span class='en'>Excel Import</span> الإجمالي هيفضل صفر!",
+                "code": "    total_cost = fields.Float(string='Total Cost', compute='_compute_total_cost', store=True)\n\n    @api.depends(' amount_untaxed', 'tax_amount')\n    def _compute_total_cost(self):\n        for rec in self:\n            rec.total_cost = sum(rec.mapped('line_ids.subtotal'))"
+              },
+              {
+                "title": "زرار الاعتماد وقفل الصلاحيات",
+                "file": "models/purchase_request.py",
+                "why": "آخر طوبة هي دالة <span class='en'>action_approve</span> اللي بتربط زرار الشاشة بالمنطق وتمنع اعتماد طلب فاضي.",
+                "steps": [
+                  "نتأكد الأول إن <span class='en'>total_cost &gt; 0</span>، ولو صفر نطلع رسالة <span class='en'>UserError</span> واضحة للمستخدم.",
+                  "نحول الحالة لـ <span class='en'>approved</span> عشان تقفل التعديل في الشاشة."
+                ],
+                "alternative": "لو اعتمدنا على إخفاء الزرار في الـ <span class='en'>XML View</span> بس من غير فحص في الـ <span class='en'>Python</span>، أي حد يقدر يبعت <span class='en'>RPC Call</span> ويعتمد طلب فاضي!",
+                "code": "    def action_approve(self):\n        for rec in self:\n            if rec.total_cost <= 0:\n                raise UserError('لا يمكن اعتماد طلب شراء قيمته صفر!')\n            rec.state = 'approved'"
+              }
+            ]
+            </script>
+          </div>
+        </section>
+      </div>
+
+      <!-- القسم الرابع: دمج اللغات + أسئلة الفهم -->
+      <div data-tab-pane="sec-lang-quiz" style="display:none">
+        <section class="lesson-section">
+          <div class="section-header">
+            <h2 class="section-title">4️⃣ دمج اللغات (إنجليزي / ألماني / فرنسي) + أسئلة تثبيت الفهم</h2>
+            <span class="pill-badge blue">🔊 نطق صوتي + تفاعل</span>
+          </div>
+
+          <p>
+            لما يكون المحتوى كورس لغة (إنجليزي، ألماني، أو فرنسي)، بنفصل اتجاه الجملة الأجنبية على الشمال (<span class="en">LTR</span>) مع زرار نطق صوتي فوري، والشرح بالمصري على اليمين (<span class="en">RTL</span>):
+          </p>
+
+          <div class="bilingual-card">
+            <div class="arabic-side">
+              <span class="pill-badge orange">💡 المعنى والاستخدام من الآخر</span>
+              <h4 style="margin:0.4rem 0;font-weight:800">لما تحب تقول في اجتماع شغل: «خلينا نخش في الموضوع على طول من غير لف ودوران»</h4>
+              <p>
+                تعبير <span class="en">cut to the chase</span> أصله من أفلام السينما القديمة (يعني سيبك من الحوارات وهات مشهد المطاردة المهم على طول!).
+              </p>
+            </div>
+            <div class="foreign-side" dir="ltr">
+              <span class="pill-badge blue">English Idiom in Action</span>
+              <p style="font-size:1.15rem;font-weight:800;margin:0.5rem 0;color:#1F1B18">
+                "We only have ten minutes left, so let's <u>cut to the chase</u>."
+              </p>
+              <button type="button" class="btn primary" data-speak-text="We only have ten minutes left, so let's cut to the chase." data-speak-lang="en-US">
+                🔊 اسمع النطق الصحيح (Normal)
+              </button>
+              <button type="button" class="btn" data-speak-text="We only have ten minutes left, so let's cut to the chase." data-speak-lang="en-US" data-speak-rate="0.72">
+                🐢 اسمع ببطء (Slow)
+              </button>
+            </div>
+          </div>
+
+          <!-- سؤال تفاعلي فوري -->
+          <div class="quiz-card" data-explanation="لأن @api.depends مع store=True بيشتغل في كل الحالات سواء من الشاشة أو من الكود الخلفي أو الـ API ويتحفظ في الداتابيز.">
+            <div class="quiz-question">❓ سؤال سريع لتثبيت الفهم: لو عايز حقل الإجمالي في <span class="en">Odoo</span> يتحسب أوتوماتيك ويتحفظ في الداتابيز حتى لو البيانات جت من <span class="en">API</span> خارجي، تستخدم إيه؟</div>
+            <div class="quiz-options">
+              <button type="button" class="quiz-option" data-correct="false" data-explanation="@api.onchange بيشتغل بس جوه فورم الشاشة لما المستخدم يغير القيمة بإيده.">
+                1. نستخدم <span class="en">@api.onchange</span> لوحده من غير <span class="en">compute</span>
+              </button>
+              <button type="button" class="quiz-option" data-correct="true" data-explanation="بالظبط! @api.depends مع store=True بيضمن إن الحقل يتحدث في كل مكان ويتخزن في PostgreSQL.">
+                2. نستخدم دالة <span class="en">compute</span> مع <span class="en">@api.depends</span> و <span class="en">store=True</span>
+              </button>
+              <button type="button" class="quiz-option" data-correct="false" data-explanation="الحساب في الـ XML مش موجود أصلاً ومش بيحفظ حاجة في الداتابيز.">
+                3. نكتب معادلة الجمع جوه ملف الـ <span class="en">XML View</span>
+              </button>
+            </div>
+            <div class="quiz-feedback"></div>
+          </div>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="../templates/interactive-engine.js"></script>
+</body>
+</html>

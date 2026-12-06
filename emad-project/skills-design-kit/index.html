@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ROVAI Skills — design set 014–023</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+  .idx { border-top: 1px solid #D6D1C4; margin-top: 28px; }
+  .idx a { display: grid; grid-template-columns: 56px 280px 1fr 120px; gap: 16px; padding: 16px 4px; border-bottom: 1px solid #D6D1C4; color: inherit; text-decoration: none; align-items: baseline; }
+  .idx a:hover { background: rgba(255,255,255,.5); }
+  .idx .n { font-family: var(--font-mono); font-size: 12px; color: var(--fg-tertiary); }
+  .idx .t { font-weight: 600; font-size: 14px; }
+  .idx .d { color: var(--fg-secondary); }
+  .idx .dep { font-family: var(--font-mono); font-size: 11px; color: var(--fg-tertiary); text-align: right; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Design set</p>
+      <h1 class="page-title">Skills that work like a browser platform</h1>
+      <p class="page-lede">Ten features that take ROVAI skills from slash-command prompts to agent-chosen, multi-step, scheduled, connected and auditable workflows. Each links to its mockup; the spec and decisions sit next to it.</p>
+    </div>
+    <dl class="page-meta"><dt>Status</dt><dd>DRAFT</dd><dt>Date</dt><dd>2026-11-24</dd><dt>Rules</dt><dd>README.md</dd></dl>
+  </header>
+  <nav class="idx">
+    <a href="../014-agent-skill-discovery/ui/mockup.html"><span class="n">014</span><span class="t">Agent skill discovery</span><span class="d">The agent picks skills from their descriptions; the user sees and can change the choice.</span><span class="dep">—</span></a>
+    <a href="../015-skill-workflow-steps/ui/mockup.html"><span class="n">015</span><span class="t">Workflow steps</span><span class="d">Ordered browser steps, recorded or built, with approval gates and drift recovery.</span><span class="dep">014</span></a>
+    <a href="../016-site-scoped-skills/ui/mockup.html"><span class="n">016</span><span class="t">Site-scoped skills</span><span class="d">Skills declare their sites and surface first there.</span><span class="dep">014</span></a>
+    <a href="../017-skill-launch-surfaces/ui/mockup.html"><span class="n">017</span><span class="t">Launch surfaces</span><span class="d">Right-click, selection toolbar, address bar, new tab and shortcuts.</span><span class="dep">014</span></a>
+    <a href="../018-scheduled-skills/ui/mockup.html"><span class="n">018</span><span class="t">Scheduled skills</span><span class="d">Run skills on a schedule with a results inbox and honest missed runs.</span><span class="dep">014 015</span></a>
+    <a href="../019-skill-bundles/ui/mockup.html"><span class="n">019</span><span class="t">Skill bundles</span><span class="d">SKILL.md plus reference files, read only when needed.</span><span class="dep">014</span></a>
+    <a href="../020-skill-structured-output/ui/mockup.html"><span class="n">020</span><span class="t">Structured output</span><span class="d">Validated tables and JSON, export, and hand-off to the next skill.</span><span class="dep">014 015</span></a>
+    <a href="../021-skill-import-share/ui/mockup.html"><span class="n">021</span><span class="t">Import and sharing</span><span class="d">Standard folders in and out, with a capability review before install.</span><span class="dep">014 019</span></a>
+    <a href="../022-skill-mcp-binding/ui/mockup.html"><span class="n">022</span><span class="t">Connections (MCP)</span><span class="d">Declared MCP tools, pre-run checks and write confirmations.</span><span class="dep">014</span></a>
+    <a href="../023-skill-run-history/ui/mockup.html"><span class="n">023</span><span class="t">Runs and versions</span><span class="d">Per-skill run log with traces, and restorable versions.</span><span class="dep">014 015 018</span></a>
+  </nav>
+</main>
+</body>
+</html>

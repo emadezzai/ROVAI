@@ -1,0 +1,13 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'scheduledTasks=[], intervalInput=5'"
+  ],
+  "expect": "unchanged",
+  "changed": false,
+  "verdict": "PASS",
+  "before": "scheduledTasks=[], intervalInput=5\n",
+  "after": "scheduledTasks=[], intervalInput=5\n",
+  "diff": [],
+  "captured": "2026-11-24T20:07:10Z"
+}

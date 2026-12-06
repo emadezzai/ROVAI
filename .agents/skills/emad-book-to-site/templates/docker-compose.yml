@@ -1,0 +1,26 @@
+# The whole library on one port. Run from this folder:  docker compose up -d
+# Then open http://localhost:10001  (restarts by itself whenever Docker starts)
+name: emad-library
+services:
+  library:
+    image: nginx:1.27-alpine
+    container_name: emad-library
+    ports:
+      - "127.0.0.1:10001:80"
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+      - ./docker/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    restart: unless-stopped
+    depends_on:
+      - state
+  # reading progress / highlights shared across browsers (one JSON file per item in .state/)
+  state:
+    image: python:3.12-alpine
+    container_name: emad-library-state
+    command: ["python3", "/app/state_server.py"]
+    environment:
+      STATE_DIR: /data
+    volumes:
+      - ./docker/state_server.py:/app/state_server.py:ro
+      - ./.state:/data
+    restart: unless-stopped

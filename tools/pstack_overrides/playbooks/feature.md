@@ -1,0 +1,2 @@
+- A feature is not run from this file in Emad. `emad-01-design` owns the interview and the design, `emad-02-plan` owns the architecture, contracts, verification plan and task cards, and `emad-03-action` owns the implementation and the gates.
+- Use this file only for step 3 (the throughput checkpoint) and the delegation rules of step 4; apply both inside Plan and Action. The PR steps apply only on request.

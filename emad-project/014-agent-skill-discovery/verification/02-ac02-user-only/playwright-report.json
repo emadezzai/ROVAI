@@ -1,0 +1,191 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/Cellar/node/26.7.0/bin/node",
+      "/Users/emadezz/Documents/comet-app/ROVAI/node_modules/.bin/playwright",
+      "test",
+      "--reporter=json",
+      "tests/integration/skills-agent-picks.test.ts"
+    ],
+    "configFile": "/Users/emadezz/Documents/comet-app/ROVAI/playwright.config.ts",
+    "rootDir": "/Users/emadezz/Documents/comet-app/ROVAI/tests/integration",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/emadezz/Documents/comet-app/ROVAI/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/emadezz/Documents/comet-app/ROVAI/tests/integration",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "skills-agent-picks.test.ts",
+      "file": "skills-agent-picks.test.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "014 agent-skill-discovery E2E",
+          "file": "skills-agent-picks.test.ts",
+          "line": 107,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AC-01, AC-02, AC-03, AC-07: agent picks skill, Change->No skill reruns, user-only excluded, slash icons have no emoji",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5605,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-24T16:55:56.255Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa73f4637972aaf5e75d-81ed9fc572c2dfe6589a",
+              "file": "skills-agent-picks.test.ts",
+              "line": 115,
+              "column": 3
+            },
+            {
+              "title": "AC-05: Options validation blocks <40 char agent description with focus and leaves IDB unchanged",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3057,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-24T16:56:01.899Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa73f4637972aaf5e75d-2ef85f6dee0eb7385ff6",
+              "file": "skills-agent-picks.test.ts",
+              "line": 232,
+              "column": 3
+            },
+            {
+              "title": "AC-06 & AC-08: deleted mid-turn shows warning banner; agent loop path scopes tools & rejects out-of-scope",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4845,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-11-24T16:56:04.968Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa73f4637972aaf5e75d-86aab1ee199f5fabbb25",
+              "file": "skills-agent-picks.test.ts",
+              "line": 268,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-24T16:55:55.424Z",
+    "duration": 14464.355,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

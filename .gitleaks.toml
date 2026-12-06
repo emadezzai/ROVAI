@@ -1,0 +1,21 @@
+# gitleaks config for this repo. Default rules stay on (useDefault = true).
+# Allowlisted paths are reviewed false positives, not real credentials:
+#  - ROVAI/tests/**: unit and e2e fixtures with placeholder values such as
+#    'sk-gw-test-123456', used to exercise key storage and the LLM gateway.
+#  - emad-project/**: design and verification notes that quote placeholder keys.
+#  - vendor/reverse-skill/**, reverse-skill/**: security reference docs with example
+#    curl commands, sample JWTs and payloads for authorized testing.
+#  - vendor/pstack/MANIFEST.json: a git commit hash, not a token.
+# Add a path here only after checking every hit in it is a fixture, doc example, or hash.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Reviewed false positives: test fixtures, security reference docs, commit hashes"
+paths = [
+  '''^ROVAI/tests/''',
+  '''^emad-project/''',
+  '''^vendor/reverse-skill/''',
+  '''^reverse-skill/''',
+  '''^vendor/pstack/MANIFEST\.json$''',
+]

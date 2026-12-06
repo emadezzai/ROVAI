@@ -1,0 +1,1 @@
+ROVAI/src/shared/llm/storage.ts:generic-secret # STORAGE_KEYS.API_KEY is a chrome.storage key name ('llm.apiKey'), not a secret

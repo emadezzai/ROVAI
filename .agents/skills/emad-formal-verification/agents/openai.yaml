@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-formal-verification for this stage of the Emad project workflow."
+  display_name: "Emad Formal Verification"
+  short_description: "Create, maintain, and model-check V5 formal properties and TLA+ statecharts"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,64 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit && npx playwright test tests/integration/dogfood-30-tasks.test.ts"
+      ],
+      "started": "2026-12-02T09:16:17Z",
+      "finished": "2026-12-02T09:18:52Z",
+      "exit": 1,
+      "tree": "git:ac085a9f1e5aeb6714a55b322f39771ad3b13e7e",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "a086a206ae186c2636a33962e6ac837e3379a484605216b1653e2884584b63dd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npm run test:unit && npx playwright test tests/integration/dogfood-30-tasks.test.ts"
+      ],
+      "started": "2026-12-02T09:20:20Z",
+      "finished": "2026-12-02T09:23:29Z",
+      "exit": 0,
+      "tree": "git:f4d11d534074f47149fe421d2e32057643bf49c8",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "7a139f98377c0479977e1512f066212828a5930cef41c51d3994cac363b28014",
+        "sidecar-verified.png": "6e263847a02ab4489ba1b8e0f24a5157e812be79481daf01e9c4c90f211fdca4",
+        "ntp-verified.png": "5685c94ae13f2e453baf637330675199bff97a1a83721f5952e86f028376f26e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/027-real-world-dogfood-fixes/verification/01-ac01-dogfood-30-tasks/playwright-report.json npx playwright test tests/integration/dogfood-30-tasks.test.ts --reporter=json"
+      ],
+      "started": "2026-12-02T09:26:03Z",
+      "finished": "2026-12-02T09:26:41Z",
+      "exit": 0,
+      "tree": "git:f4d11d534074f47149fe421d2e32057643bf49c8",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "52dd2eb8f0616cabedbab2a41b6ac0ec8ad45da62827835727a21af894eab757",
+        "playwright-report.json": "61b7560e995dbc8c8085e91229daad0d87ed539ba9e6fbb83e1083dd6438d87b",
+        "sidecar-verified.png": "372504b2e5b4efcd00520f9ab88eb39f2dd4a9fceb2a470f5c5029993866716c",
+        "ntp-verified.png": "5685c94ae13f2e453baf637330675199bff97a1a83721f5952e86f028376f26e"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "52dd2eb8f0616cabedbab2a41b6ac0ec8ad45da62827835727a21af894eab757",
+    "sidecar-verified.png": "372504b2e5b4efcd00520f9ab88eb39f2dd4a9fceb2a470f5c5029993866716c",
+    "ntp-verified.png": "5685c94ae13f2e453baf637330675199bff97a1a83721f5952e86f028376f26e",
+    "playwright-report.json": "61b7560e995dbc8c8085e91229daad0d87ed539ba9e6fbb83e1083dd6438d87b"
+  }
+}

@@ -1,0 +1,7 @@
+# 016 site-scoped-skills — Execution Log
+
+1. Implemented `ROVAI/src/shared/skills/match.ts` (`compilePattern`, `matchesUrl`, `isHiddenOffSite`, `siteRank`, `siteSkills`, `hostOfUrl`), added `matches`, `excludeMatches`, `siteOnly`, `suggest` to `ROVAI/src/shared/skills/schema.ts` and `builtins.ts`, and validated patterns in `ROVAI/src/shared/skills/registry.ts` (`SkillValidationError` on `'matches'`).
+2. Updated `ROVAI/src/shared/skills/catalog.ts`, `ROVAI/src/sidecar/components/SlashMenu.tsx`, `ROVAI/src/sidecar/components/MessageInput.tsx`, and `ROVAI/src/sidecar/App.tsx` to rank matching site skills first ("This site"), hide `siteOnly` skills off-site, show up to 2 site suggestions above the empty composer (`SkillSuggestions.tsx`), launch with `Alt+1`/`Alt+2`, and mute per-origin (`muted.ts`).
+3. Added `usePageContext.ts` + `App.tsx` target tab resolution (`?tabId=` + active webpage fallback when sidecar runs outside the Chrome side panel).
+4. Built `ROVAI/src/options/sections/skills/SkillSites.tsx` inside `SkillDetail.tsx` and unmute controls in `SkillsPage.tsx` (fixing `matchesUrl().match` in `SkillSites.tsx` after TDD caught `.match` bug).
+5. Verified all checks: `npm run typecheck`, `npm run lint`, `npm run build`, Vitest unit tests (`skills-match`, `skills`, `skills-catalog`, `skill-suggestions`, `skills-settings`), Playwright Chromium MV3 E2E (`tests/integration/skills-site.test.ts` + regression `skills-agent-picks.test.ts`), and `evidence.py verify --fresh`.

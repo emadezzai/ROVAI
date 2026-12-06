@@ -1,0 +1,73 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/005-llm-gateway-in-background/verification/00-security"
+      ],
+      "started": "2026-11-24T06:47:57Z",
+      "finished": "2026-11-24T06:48:18Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "1a62d30f26e915e6a92489cf96919d8dd70535eb462a554821c41608f6446851",
+        "security-report.json": "f83a0568e30343f99efdf4e9d3d1bf8201292d938d683b1b5521f273875cc104",
+        "security-report.md": "e3d7317121cdea9fee2ff9d777021b4d34b5ffd501b6d96422bb19b789ec64c5"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/005-llm-gateway-in-background/verification/00-security"
+      ],
+      "started": "2026-11-24T06:52:05Z",
+      "finished": "2026-11-24T06:52:25Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "3650ae77f03c75ede0209599a181c8577f2c74b61e473a64e3511596869ade11",
+        "security-report.json": "afc5074611e1a15f5515ead00b9e77dd2eb67f5bd0d60e891a6b4bd914b553f7",
+        "security-report.md": "6d1bdffd5e038900711d8b9b03dfabe85dc036a54fe53cdf3307c898278500e3"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/005-llm-gateway-in-background/verification/00-security"
+      ],
+      "started": "2026-11-24T07:00:58Z",
+      "finished": "2026-11-24T07:01:18Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "1eba938f62175a9dad9f5aee2db0fac1f64f4420f0bb8814302467a8c83f753d",
+        "security-report.json": "06ad2c5343275bc8251c93ebf1436131585c883307c8accacd0b76200979b8f3",
+        "security-report.md": "4d6be821ba869c2a58fedc8efba3590143eab2dbf39d8445efaa6b73fbd23d7a"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "1eba938f62175a9dad9f5aee2db0fac1f64f4420f0bb8814302467a8c83f753d",
+    "security-report.json": "06ad2c5343275bc8251c93ebf1436131585c883307c8accacd0b76200979b8f3",
+    "security-report.md": "4d6be821ba869c2a58fedc8efba3590143eab2dbf39d8445efaa6b73fbd23d7a"
+  }
+}

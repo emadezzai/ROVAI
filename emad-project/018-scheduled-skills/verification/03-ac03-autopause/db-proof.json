@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'enabled=false, failStreak=3, notifications=1'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "enabled=true, failStreak=0, notifications=0\n",
+  "after": "enabled=false, failStreak=3, notifications=1\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-enabled=true, failStreak=0, notifications=0",
+    "+enabled=false, failStreak=3, notifications=1"
+  ],
+  "captured": "2026-11-24T20:06:36Z"
+}

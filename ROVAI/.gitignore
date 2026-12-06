@@ -1,0 +1,55 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# build output
+dist/
+build/
+*.crx
+*.zip
+*.xpi
+releases/
+keys/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# coverage / cache
+coverage/
+.nyc_output/
+.cache/
+.turbo/
+
+# vite
+.vite/
+*.local
+
+# playwright
+playwright-report/
+test-results/
+.playwright/
+
+# bun
+bun.lockb
+
+# verification runs & test reports
+verification-evidence/
+tests/results/

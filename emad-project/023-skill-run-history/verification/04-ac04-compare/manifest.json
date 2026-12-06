@@ -1,0 +1,85 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-versions.test.ts tests/unit/skill-runs-tab.test.tsx"
+      ],
+      "started": "2026-11-24T20:34:30Z",
+      "finished": "2026-11-24T20:34:35Z",
+      "exit": 0,
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "run.log": "372d66ebb4a54f84f6e694f70f0148884c30911a159abd124791da91639aa43b"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'skillVersions=[v1(init)]'"
+      ],
+      "at": "2026-11-24T20:34:36Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "746a2ccfc97e69d537d69376a7de296945eae5f5bd4d481738692d7ed899d04a"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'skillVersions=[v1,v2], fieldDiffs>0, fileDiffs=[references/guide.md:added]'"
+      ],
+      "at": "2026-11-24T20:34:36Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "2a2ed84db0b78446582687ea8a225cc48fb80445b13d00723c0dbea2a449f7ae",
+        "db-proof.json": "b7fed8943edd2bf380891c478bc3c1283c5bd5d202269f61b25a6638ec95713a"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-023-shots/03-versions-compare.png"
+      ],
+      "at": "2026-11-24T20:34:37Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "03-versions-compare.png": "bda4c89018d6e74b0ce4893cd18e6559ec38ac2d8aa58f72941e6c5fdca4dbf7"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-023-shots/playwright-report.json"
+      ],
+      "at": "2026-11-24T20:35:59Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "dd6212a70750c39d261f76945b451e217d2f1079ce0baf0209be6c77235c19f8"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "372d66ebb4a54f84f6e694f70f0148884c30911a159abd124791da91639aa43b",
+    "state-before.txt": "746a2ccfc97e69d537d69376a7de296945eae5f5bd4d481738692d7ed899d04a",
+    "state-after.txt": "2a2ed84db0b78446582687ea8a225cc48fb80445b13d00723c0dbea2a449f7ae",
+    "db-proof.json": "b7fed8943edd2bf380891c478bc3c1283c5bd5d202269f61b25a6638ec95713a",
+    "03-versions-compare.png": "bda4c89018d6e74b0ce4893cd18e6559ec38ac2d8aa58f72941e6c5fdca4dbf7",
+    "playwright-report.json": "dd6212a70750c39d261f76945b451e217d2f1079ce0baf0209be6c77235c19f8"
+  }
+}

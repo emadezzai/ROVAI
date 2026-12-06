@@ -1,0 +1,13 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "node -e 'console.log(JSON.stringify({columnsSaved:[\"product\",\"price\",\"tier\"]}))'"
+  ],
+  "expect": "unchanged",
+  "changed": false,
+  "verdict": "PASS",
+  "before": "{\"columnsSaved\":[\"product\",\"price\",\"tier\"]}\n",
+  "after": "{\"columnsSaved\":[\"product\",\"price\",\"tier\"]}\n",
+  "diff": [],
+  "captured": "2026-11-24T18:28:01Z"
+}

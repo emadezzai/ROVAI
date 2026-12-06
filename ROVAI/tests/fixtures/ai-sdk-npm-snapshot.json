@@ -1,0 +1,15 @@
+{
+  "_note": "Snapshot of `npm search @ai-sdk` taken 2026-11-24 (ai@7.0.181). Refresh with the command in 02-task-cards T-01 when upgrading ai.",
+  "modelProviders": [
+    "alibaba", "amazon-bedrock", "anthropic", "assemblyai", "azure", "baseten", "black-forest-labs", "bytedance",
+    "cartesia", "cerebras", "cohere", "deepgram", "deepinfra", "deepseek", "elevenlabs", "fal", "fireworks",
+    "gateway", "gladia", "google", "google-vertex", "groq", "heygen", "huggingface", "hume", "klingai", "lmnt",
+    "luma", "minimax", "mistral", "moonshotai", "open-responses", "openai", "openai-compatible", "perplexity",
+    "prodia", "replicate", "revai", "togetherai", "vercel", "voyage", "xai", "zai"
+  ],
+  "nonProviders": [
+    "angular", "code-mode", "devtools", "harness-cursor", "harness-fx", "langchain", "llamaindex", "mcp", "otel",
+    "react", "rsc", "solid", "svelte", "tool-web-fetch", "tui", "typesafe-ai", "valibot", "vue", "workflow",
+    "provider", "provider-utils"
+  ]
+}

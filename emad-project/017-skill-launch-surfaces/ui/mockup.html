@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>017 · Skill launch surfaces — ROVAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../skills-design-kit/kit.css">
+<style>
+  .omni { width: 640px; background: #fff; border: 1px solid #D6D1C4; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; color: #1B1D21; }
+  .omni-in { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border-bottom: 1px solid #EDE9DF; font-size: 14px; }
+  .omni-kw { padding: 1px 8px; border-radius: 4px; background: #EBF0FE; color: #173BB0; font-size: 12px; font-weight: 500; }
+  .omni-row { display: flex; align-items: center; gap: 10px; padding: 8px 14px; font-size: 13px; }
+  .omni-row.on { background: #F2EFE7; }
+  .omni-row .d { color: #7A8089; }
+  .inline-pop { display: inline-flex; align-items: center; gap: 2px; padding: 3px; background: #1B1D21; color: #EDE9DF; border-radius: 8px; box-shadow: var(--shadow-lg); font-size: 12px; }
+  .inline-pop span { padding: 4px 9px; border-radius: 5px; }
+  .inline-pop span.on { background: rgba(255,255,255,.12); }
+  .inline-pop .sep { width: 1px; height: 16px; background: rgba(255,255,255,.18); padding: 0; margin: 0 2px; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Feature 017</p>
+      <h1 class="page-title">Skill launch surfaces</h1>
+      <p class="page-lede">Skills run from where the user already is: right-click menu, address bar, the selection toolbar, the new tab page, and a keyboard shortcut. Each skill opts in per surface.</p>
+      <nav class="page-nav"><a href="../../skills-design-kit/index.html">All skill features</a><a href="../017-skill-launch-surfaces-design.md">Design spec</a><a href="../01-interview-decisions.md">Decisions</a></nav>
+    </div>
+    <dl class="page-meta"><dt>Status</dt><dd>DRAFT</dd><dt>Surfaces</dt><dd>Context menu · Omnibox · Inline · NTP · Options</dd><dt>Mode</dt><dd>Operate</dd><dt>Depends on</dt><dd>014</dd></dl>
+  </header>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">01</span><h2 class="screen-title">Right-click and selection toolbar</h2>
+      <p class="screen-desc">The context menu gets a ROVAI submenu listing skills enabled for "Right-click", grouped by what is clicked: selection, link, image, page. The selection toolbar shows up to four skills as text labels.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · text selected</span>
+        <div class="browser" style="width:880px">
+          <div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url"><i class="i i-xs i-lock"></i><span class="host">www.ft.com</span>/content/energy-markets-2026</div></div>
+          <div class="browser-body full" style="height:420px">
+            <div class="site" style="position:relative">
+              <h1>Europe's grid buyers turn to long-term storage contracts</h1>
+              <p style="margin-top:48px">Utilities across the region signed <span class="sel">capacity-market agreements covering 14 GW of battery storage, a threefold increase on last year</span>, as regulators pushed for firm supply during winter peaks.</p>
+              <p>Analysts expect contract prices to fall as cell costs decline, though grid-connection queues remain the binding constraint for most developers.</p>
+              <div style="position:absolute;left:236px;top:76px" class="inline-pop"><span class="on">Explain</span><span>Translate</span><span>Fact-check</span><span>Add to notes</span><span class="sep"></span><span>More</span></div>
+              <div style="position:absolute;left:300px;top:150px;display:flex;align-items:flex-start;gap:2px">
+                <div class="ctxmenu">
+                  <div class="ci">Copy<span class="r">⌘C</span></div>
+                  <div class="ci">Search Google for "capacity-market…"</div>
+                  <div class="sep"></div>
+                  <div class="ci on">ROVAI<span class="r">›</span></div>
+                  <div class="sep"></div>
+                  <div class="ci">Inspect</div>
+                </div>
+                <div class="ctxmenu" style="margin-top:40px">
+                  <div class="ci">Ask about selection…</div>
+                  <div class="sep"></div>
+                  <div class="ci on">Explain</div>
+                  <div class="ci">Translate to Arabic</div>
+                  <div class="ci">Fact-check</div>
+                  <div class="ci">Add to notes</div>
+                  <div class="sep"></div>
+                  <div class="ci" style="color:#7A8089">Manage skills…</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <ul class="notes"><li>Chrome renders the native menu; ROVAI only controls labels and order. Labels are skill names, no icons (Chrome context menus cannot show custom icons reliably).</li><li>Running from either surface opens the side panel with the skill already attributed and the selection quoted.</li></ul>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">02</span><h2 class="screen-title">Address bar</h2>
+      <p class="screen-desc">Typing <code>rovai</code> then space enters keyword mode. A leading slash completes skill names; anything else is a plain request.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · keyword + "/tr"</span>
+        <div class="omni">
+          <div class="omni-in"><span class="omni-kw">ROVAI</span><span>/tr<span class="caret"></span></span></div>
+          <div class="omni-row on"><i class="i i-slash muted"></i><span>/translate</span><span class="d">— Translate this page into your language</span></div>
+          <div class="omni-row"><i class="i i-slash muted"></i><span>/triage</span><span class="d">— Severity, owner and next step from the ticket</span></div>
+          <div class="omni-row"><i class="i i-search muted"></i><span>Ask ROVAI: "/tr"</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">03</span><h2 class="screen-title">New tab page and shortcuts</h2>
+      <p class="screen-desc">Pinned skills appear as a single quiet row under the search box. Three global shortcut slots can be bound to skills; Chrome owns the key combination.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>NTP</b> · pinned skills row</span>
+        <div class="card" style="width:640px;padding:40px 48px;background:var(--bg-primary)">
+          <div class="input" style="height:44px;border-radius:10px;font-size:14px"><i class="i i-search faint"></i><span class="faint">Ask anything, or type / for a skill</span></div>
+          <div class="hstack" style="margin-top:14px;gap:6px;flex-wrap:wrap">
+            <span class="faint" style="font-size:12px;margin-right:4px">Pinned</span>
+            <button class="btn btn-sm"><i class="i i-xs i-doc-text"></i>Morning brief</button>
+            <button class="btn btn-sm"><i class="i i-xs i-steps"></i>Weekly invoice export</button>
+            <button class="btn btn-sm"><i class="i i-xs i-search"></i>Research</button>
+            <button class="btn btn-sm btn-ghost">Edit</button>
+          </div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Options</b> · Details › Launch from</span>
+        <div class="card w-520" style="padding:20px 24px">
+          <h3 style="margin:0 0 14px;font-size:14px">Launch from</h3>
+          <div class="stack" style="gap:0">
+            <div class="hstack" style="padding:9px 0;border-bottom:1px solid var(--border-subtle)"><span class="grow">Slash menu</span><span class="faint" style="font-size:12px;margin-right:10px">always on</span><span class="toggle on" style="opacity:.5"></span></div>
+            <div class="hstack" style="padding:9px 0;border-bottom:1px solid var(--border-subtle)"><span class="grow">Right-click menu</span><div class="seg" style="margin-right:10px"><span class="on">Selection</span><span>Link</span><span>Image</span><span>Page</span></div><span class="toggle on"></span></div>
+            <div class="hstack" style="padding:9px 0;border-bottom:1px solid var(--border-subtle)"><span class="grow">Selection toolbar</span><span class="faint mono" style="font-size:11px;margin-right:10px">3 of 4 used</span><span class="toggle on"></span></div>
+            <div class="hstack" style="padding:9px 0;border-bottom:1px solid var(--border-subtle)"><span class="grow">Address bar</span><span class="toggle on"></span></div>
+            <div class="hstack" style="padding:9px 0;border-bottom:1px solid var(--border-subtle)"><span class="grow">New tab page (pinned)</span><span class="toggle"></span></div>
+            <div class="hstack" style="padding:9px 0"><span class="grow">Keyboard shortcut</span><div class="input" style="width:170px;height:28px;font-size:12px">Slot 1 · <span class="kbd">⌥</span><span class="kbd">⇧</span><span class="kbd">E</span></div></div>
+          </div>
+          <p class="field-help" style="margin:8px 0 0">Change the keys in chrome://extensions/shortcuts. Inside the side panel, every skill can also have a local shortcut.</p>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Validation / locked</b></span>
+        <div class="stack w-420">
+          <div class="banner warn"><i class="i i-alert"></i><div><b>Selection toolbar is full.</b> It shows 4 skills. Turn one off to add Fact-check, or reach it from More.</div><span></span></div>
+          <div class="banner"><i class="i i-lock"></i><div><b>Slot 1 has no keys.</b> Chrome removed the shortcut because another extension uses it. Set new keys in chrome://extensions/shortcuts.</div><span></span></div>
+          <div class="banner err"><i class="i i-alert"></i><div><b>Couldn't open the side panel.</b> Chrome blocks extensions on this page (chrome://). Run the skill from a normal web page.</div><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

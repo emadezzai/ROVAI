@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-01-design for this stage of the Emad project workflow."
+  display_name: "01 · Emad Design"
+  short_description: "Product Discovery, UI Craft & Feature Design"

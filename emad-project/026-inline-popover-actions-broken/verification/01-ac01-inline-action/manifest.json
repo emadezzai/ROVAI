@@ -1,0 +1,77 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npx playwright test tests/integration/inline-action.test.ts tests/integration/inline-hide.test.ts --reporter=list,json"
+      ],
+      "started": "2026-11-28T01:04:33Z",
+      "finished": "2026-11-28T01:04:51Z",
+      "exit": 1,
+      "tree": "git:d4207caeebd1bde8abce6ee41fc93f793172c574",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "e53c70af376dbdab9ff22480c2ef8826e5762ed0cc1c712a5d6cb654b87e109e",
+        "popover-visible.png": "66d3f753657a4a010de046c76c9bbd14e73288d160f9f16d463d1acf785fb818",
+        "playwright.json": "1e6bdc47f389c9079944989c0f807a03f9b03e12fea53a7ddd2dd54d070d0b52",
+        "popover-hidden.png": "d215c5009ce96e55fb5d04f3a4048744d4e2d7b24e1faf5b221bffb4f00163de"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npx playwright test tests/integration/inline-action.test.ts tests/integration/inline-hide.test.ts --reporter=list,json"
+      ],
+      "started": "2026-11-28T01:06:39Z",
+      "finished": "2026-11-28T01:06:54Z",
+      "exit": 0,
+      "tree": "git:87c495fe2edfc7b62928bb1cff2abd823407067e",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "2dd96313f8b56b2b16d930f72c42be2de5e530e61afe88ac9ab6f816d5537d45",
+        "popover-visible.png": "66d3f753657a4a010de046c76c9bbd14e73288d160f9f16d463d1acf785fb818",
+        "action-sidecar.png": "0b69393c0ad3facc31e06d7b2f3b79284fffb5f9bf4198fa52322baca05cd59e",
+        "playwright.json": "88a60fe28aae97579ac7ad5e0b371c5cb5fdab0134136f52cbe925022ef99566",
+        "popover-hidden.png": "d215c5009ce96e55fb5d04f3a4048744d4e2d7b24e1faf5b221bffb4f00163de"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npx playwright test tests/integration/inline-action.test.ts tests/integration/inline-hide.test.ts --reporter=list,json"
+      ],
+      "started": "2026-11-28T01:30:11Z",
+      "finished": "2026-11-28T01:30:22Z",
+      "exit": 0,
+      "tree": "git:fd77337b1df6af9dc436e804424113ebae21b494",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "dd9b9257b9816df67310ab81c6c17803893b5a18a3f3dcb3c64ff52be3d7d512",
+        "popover-visible.png": "66d3f753657a4a010de046c76c9bbd14e73288d160f9f16d463d1acf785fb818",
+        "action-sidecar.png": "784c75e4052b130af9f4288c920a95cf159a4eeec1aeef1f15563a57489d180b",
+        "playwright.json": "ec7ae60d0de2e44be6034dc2d88a5320c30ca59349224b541fc41059aef86ce7",
+        "popover-hidden.png": "d215c5009ce96e55fb5d04f3a4048744d4e2d7b24e1faf5b221bffb4f00163de"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "dd9b9257b9816df67310ab81c6c17803893b5a18a3f3dcb3c64ff52be3d7d512",
+    "popover-visible.png": "66d3f753657a4a010de046c76c9bbd14e73288d160f9f16d463d1acf785fb818",
+    "playwright.json": "ec7ae60d0de2e44be6034dc2d88a5320c30ca59349224b541fc41059aef86ce7",
+    "popover-hidden.png": "d215c5009ce96e55fb5d04f3a4048744d4e2d7b24e1faf5b221bffb4f00163de",
+    "action-sidecar.png": "784c75e4052b130af9f4288c920a95cf159a4eeec1aeef1f15563a57489d180b"
+  }
+}

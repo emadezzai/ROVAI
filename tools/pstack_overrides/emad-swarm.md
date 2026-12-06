@@ -1,0 +1,4 @@
+- Coverage lanes feed `03-verification-report.md` or `03-execution-log.md`: one row per lane with the `PASS`, `ISSUES`, or `BLOCKED` verdict and its evidence path under `verification/`.
+- Workers never write to a production environment. Respect the environment gate in `emad-live-testing`.
+- The worker model resolves from `swarm workers` in `emad-project/PROJECT.md`. Use `emad-caveman` (`cavecrew`) output contracts so worker responses remain compressed and protect the main context window.
+- Load `.agents/skills/emad-principles/references/automatic-delegation.md` only when coordinating helpers. Automatically execute applicable helpers in the same run and return to the current owner.

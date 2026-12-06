@@ -1,0 +1,71 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/scheduled-tasks.test.ts -t 'AC-02'"
+      ],
+      "started": "2026-11-24T20:06:26Z",
+      "finished": "2026-11-24T20:06:30Z",
+      "exit": 0,
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "run.log": "78dc6cdafd9b710c996863f6e57fd0b2121f52612862bd6d5d130cf2bdc9b293"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'skillRuns=0, agentCalls=0'"
+      ],
+      "at": "2026-11-24T20:06:30Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "bb89357811b8df2c1b6e8c2be5a16ad1e1ca3847c30d82efd0ad776c0dee60c7"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'skillRuns=1 (status=missed), agentCalls=0'"
+      ],
+      "at": "2026-11-24T20:06:31Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "de4e37e1b64359ce4731611af80ecf8e1aff0888a82f739ef02dce02c456d728",
+        "db-proof.json": "348bc19ccdafaadbc235a2cd398531060137c1482ed3e620313d79654f44e975"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/018-scheduled-skills/verification/02-ac02-missed/interrogate.md"
+      ],
+      "at": "2026-11-24T20:06:31Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "1c28e518098d7406d219cebda89a3cfb2065bb449715df39cff830735b733654"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "78dc6cdafd9b710c996863f6e57fd0b2121f52612862bd6d5d130cf2bdc9b293",
+    "state-before.txt": "bb89357811b8df2c1b6e8c2be5a16ad1e1ca3847c30d82efd0ad776c0dee60c7",
+    "state-after.txt": "de4e37e1b64359ce4731611af80ecf8e1aff0888a82f739ef02dce02c456d728",
+    "db-proof.json": "348bc19ccdafaadbc235a2cd398531060137c1482ed3e620313d79654f44e975",
+    "interrogate.md": "1c28e518098d7406d219cebda89a3cfb2065bb449715df39cff830735b733654"
+  }
+}

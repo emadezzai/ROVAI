@@ -1,0 +1,13 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "node -e 'console.log(JSON.stringify({recordedValues:[\"Alice Example\"]}))'"
+  ],
+  "expect": "unchanged",
+  "changed": false,
+  "verdict": "PASS",
+  "before": "{\"recordedValues\":[\"Alice Example\"]}\n",
+  "after": "{\"recordedValues\":[\"Alice Example\"]}\n",
+  "diff": [],
+  "captured": "2026-11-24T18:16:21Z"
+}

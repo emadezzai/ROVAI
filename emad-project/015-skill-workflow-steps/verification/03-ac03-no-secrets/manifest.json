@@ -1,0 +1,184 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({recordedValues:[\"Alice Example\"]}))'"
+      ],
+      "at": "2026-11-24T18:11:46Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "3c5c2c16009e436bdb91bdaf055fe967c10a9dc6bab4bf5af03d9ec0e4195bdc"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({recordedValues:[\"Alice Example\"]}))'"
+      ],
+      "at": "2026-11-24T18:11:47Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "3c5c2c16009e436bdb91bdaf055fe967c10a9dc6bab4bf5af03d9ec0e4195bdc",
+        "db-proof.json": "84edc6d63c54e34ecce5eaea88a172b93d32005821736ab7644dd9e3066a612d"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && ! RECORDER_PRIVACY_BROKEN=1 npx vitest run tests/unit/recorder-privacy.test.ts"
+      ],
+      "started": "2026-11-24T18:11:48Z",
+      "finished": "2026-11-24T18:11:50Z",
+      "exit": 0,
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "1ca461122a25679795ee4ab2d6d10cc310846879329b80f1a5495db40b15d444"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/03-ac03-no-secrets/interrogate.md"
+      ],
+      "at": "2026-11-24T18:11:50Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "fb38ee7fc53aefb64531b638e1640052ef42f9d1dff2d77b30f86fb67cb935ed"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/recorder-privacy.test.ts tests/unit/selector.test.ts"
+      ],
+      "started": "2026-11-24T18:11:51Z",
+      "finished": "2026-11-24T18:11:54Z",
+      "exit": 0,
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "8fd3a8654fbd24804d25884591ede7aad7d77da2340df44681f1edc1be6412f5"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/03-ac03-no-secrets/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/03-ac03-no-secrets/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:14:45Z",
+      "tree": "git:1f57c87e3a8646ed608549720896d97e7fa518ec",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "455d5ee440af8748c8b7e37ded85b86c11b84b79e1705646a943b69f3888b839",
+        "playwright-report.json": "9eb35deadee4c9e6dd6e372e71eca55856d4675826652fa4d9c5c7750de98af0"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({recordedValues:[\"Alice Example\"]}))'"
+      ],
+      "at": "2026-11-24T18:16:20Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "3c5c2c16009e436bdb91bdaf055fe967c10a9dc6bab4bf5af03d9ec0e4195bdc"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({recordedValues:[\"Alice Example\"]}))'"
+      ],
+      "at": "2026-11-24T18:16:21Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "3c5c2c16009e436bdb91bdaf055fe967c10a9dc6bab4bf5af03d9ec0e4195bdc",
+        "db-proof.json": "38565b5eb8a8a4f7a4c0c6b7271d38ff898586c846d43f2c8d71cc94c43fe100"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && ! RECORDER_PRIVACY_BROKEN=1 npx vitest run tests/unit/recorder-privacy.test.ts"
+      ],
+      "started": "2026-11-24T18:16:21Z",
+      "finished": "2026-11-24T18:16:24Z",
+      "exit": 0,
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "a7527a8f867e9ec8959183352c031f1aef27db5195d6b99bf41d9d4dc586d3d1"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/03-ac03-no-secrets/interrogate.md",
+        "emad-project/015-skill-workflow-steps/verification/03-ac03-no-secrets/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/03-ac03-no-secrets/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:16:24Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "fb38ee7fc53aefb64531b638e1640052ef42f9d1dff2d77b30f86fb67cb935ed",
+        "screenshot.png": "b8d87c9857fdf6d0352e8c0c36f46b2abe77f372f2741b847f5ce4507a2ea420",
+        "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/recorder-privacy.test.ts tests/unit/selector.test.ts"
+      ],
+      "started": "2026-11-24T18:16:25Z",
+      "finished": "2026-11-24T18:16:27Z",
+      "exit": 0,
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "5fc75c4f5c4cdd2bf3fdf5a1e57d726c48e3a1f0dda68085e7abc28ab768dbca"
+      }
+    }
+  ],
+  "files": {
+    "state-before.txt": "3c5c2c16009e436bdb91bdaf055fe967c10a9dc6bab4bf5af03d9ec0e4195bdc",
+    "state-after.txt": "3c5c2c16009e436bdb91bdaf055fe967c10a9dc6bab4bf5af03d9ec0e4195bdc",
+    "db-proof.json": "38565b5eb8a8a4f7a4c0c6b7271d38ff898586c846d43f2c8d71cc94c43fe100",
+    "broken-variant.log": "a7527a8f867e9ec8959183352c031f1aef27db5195d6b99bf41d9d4dc586d3d1",
+    "interrogate.md": "fb38ee7fc53aefb64531b638e1640052ef42f9d1dff2d77b30f86fb67cb935ed",
+    "run.log": "5fc75c4f5c4cdd2bf3fdf5a1e57d726c48e3a1f0dda68085e7abc28ab768dbca",
+    "screenshot.png": "b8d87c9857fdf6d0352e8c0c36f46b2abe77f372f2741b847f5ce4507a2ea420",
+    "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/chat-streams.test.ts"
+      ],
+      "started": "2026-11-24T00:50:15Z",
+      "finished": "2026-11-24T00:50:30Z",
+      "exit": 0,
+      "tree": "git:71faf8c2dddc6f8e601fd54c75a8b3cde47a886e",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "f3a27f91207aeefb00d0575a0612b983fd0627894a33ae33fa679f41249d9913"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && PROVE_BROKEN=1 npx vitest run tests/unit/chat-streams.test.ts || true"
+      ],
+      "started": "2026-11-24T00:50:31Z",
+      "finished": "2026-11-24T00:50:52Z",
+      "exit": 0,
+      "tree": "git:71faf8c2dddc6f8e601fd54c75a8b3cde47a886e",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "20dc063c78f4136c8037be7a3856981a097932f0a207e094990aca6aebe0c960"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "f3a27f91207aeefb00d0575a0612b983fd0627894a33ae33fa679f41249d9913",
+    "broken-variant.log": "20dc063c78f4136c8037be7a3856981a097932f0a207e094990aca6aebe0c960"
+  }
+}

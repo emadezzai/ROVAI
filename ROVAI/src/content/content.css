@@ -1,0 +1,10 @@
+/* ROVAI content-script styles. Minimal — never interfere with the host page.
+ * Note: Chrome MV3 content_scripts CSS files are copied verbatim by @crxjs/vite-plugin
+ * and relative @import resolves against the host page origin, so popover.css and
+ * overlay.css are declared directly in manifest.json content_scripts[].css.
+ */
+
+#rovai-shot-overlay {
+  cursor: crosshair !important;
+  user-select: none !important;
+}

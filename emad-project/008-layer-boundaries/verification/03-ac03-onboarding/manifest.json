@@ -1,0 +1,102 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/onboarding-full.test.ts tests/integration/yt-chapters.test.ts tests/integration/voice-tts.test.ts --reporter=json > /tmp/pw-008-ac03.json"
+      ],
+      "started": "2026-11-24T00:34:47Z",
+      "finished": "2026-11-24T00:35:17Z",
+      "exit": 1,
+      "tree": "git:6dac40a5a9f866bb3479432218216dbe9273744b",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "b9934376bfe4281d33cae7431a87c37d0a8ee3259ae6b8b6a4c5ec8c938a79b0"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/onboarding-full.test.ts tests/integration/yt-chapters.test.ts tests/integration/voice-tts.test.ts --reporter=json > /tmp/pw-008-ac03.json"
+      ],
+      "started": "2026-11-24T00:35:25Z",
+      "finished": "2026-11-24T00:35:53Z",
+      "exit": 1,
+      "tree": "git:d408f6fb40d686a00f014fce2087ec92a61c420f",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "d48827cb0ab5cf6c1b6b8f2805dc362e859368066cc44b5710aaf981367b6afa"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/onboarding-full.test.ts tests/integration/voice-tts.test.ts --reporter=json > /tmp/pw-008-ac03.json"
+      ],
+      "started": "2026-11-24T00:36:32Z",
+      "finished": "2026-11-24T00:36:43Z",
+      "exit": 1,
+      "tree": "git:d408f6fb40d686a00f014fce2087ec92a61c420f",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "d4f1435ddcf76350c3f2b43caac81b3aef10e26f6be807b41b6c96ddea5209b8"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/008-layer-boundaries/verification/03-ac03-onboarding/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:37:03Z",
+      "tree": "git:a6f21163a48f6f73e52e83a412e10c2102f77875",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "7d0efdf658dbb17e89dc1a0d42009dbcb472d92fe2b5aae71e03d5176e1f8fc5"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/onboarding-full.test.ts tests/integration/voice-tts.test.ts --reporter=json > /tmp/pw-008-ac03.json"
+      ],
+      "started": "2026-11-24T00:38:04Z",
+      "finished": "2026-11-24T00:38:24Z",
+      "exit": 0,
+      "tree": "git:668cfa932b4b6b178a77eac0e545cbb8cf4f657f",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "d096a2e9e862a4fe9f3126f2acc312f11d5bd16b29ef1f317b86df8fa373b816"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/008-layer-boundaries/verification/03-ac03-onboarding/screenshot.png",
+        "emad-project/008-layer-boundaries/verification/03-ac03-onboarding/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:38:25Z",
+      "tree": "git:668cfa932b4b6b178a77eac0e545cbb8cf4f657f",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "6b2574e90bf65a44714edd718c1bf16ee04b7ce5b12ffc25d32ff46e7b56db23",
+        "playwright-report.json": "3fa33de4612c89e16eac74347123464ebf9caa13998ffd3372916173710a41b3"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "d096a2e9e862a4fe9f3126f2acc312f11d5bd16b29ef1f317b86df8fa373b816",
+    "playwright-report.json": "3fa33de4612c89e16eac74347123464ebf9caa13998ffd3372916173710a41b3",
+    "screenshot.png": "6b2574e90bf65a44714edd718c1bf16ee04b7ce5b12ffc25d32ff46e7b56db23"
+  }
+}

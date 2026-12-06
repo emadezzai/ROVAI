@@ -1,0 +1,20 @@
+{
+  "kind": "generic",
+  "command": null,
+  "cwd": ".",
+  "env": {},
+  "ready": {
+    "type": "log-url"
+  },
+  "cdp_port": null,
+  "startup_timeout": 240,
+  "reload": {},
+  "never_for_verification": [
+    "packaging (dmg/exe/AppImage)",
+    "installer builds",
+    "copying the app bundle"
+  ],
+  "notes": [
+    "no dev command detected: set \"command\" in emad-project/devloop.json by hand"
+  ]
+}

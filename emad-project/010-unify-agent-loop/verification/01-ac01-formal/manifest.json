@@ -1,0 +1,42 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/agent-loop-formal.test.ts"
+      ],
+      "started": "2026-11-24T01:38:52Z",
+      "finished": "2026-11-24T01:38:56Z",
+      "exit": 0,
+      "tree": "git:1cdb7aa4f62e6ffc1f65919078b24b1db43873fb",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "976a1e240301ca28b695b599d627c1e516dd1ee055df2a13bc1a7075d936d89d"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/agent-loop-formal.test.ts"
+      ],
+      "started": "2026-11-24T09:16:25Z",
+      "finished": "2026-11-24T09:16:28Z",
+      "exit": 0,
+      "tree": "git:22ec72bd163ea99e48c28fa77b4ceb491f019070",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "run.log": "921c2c67bd6fc3c8bc4ea047b52a1ad78569c3843cefa0c0c9dc0e5751548202"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "921c2c67bd6fc3c8bc4ea047b52a1ad78569c3843cefa0c0c9dc0e5751548202"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-slots.test.ts tests/unit/provider-media.test.ts tests/unit/generate-image.test.ts tests/unit/voice-handler.test.ts tests/unit/providers-ui.test.tsx"
+      ],
+      "started": "2026-11-24T11:44:12Z",
+      "finished": "2026-11-24T11:44:17Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "1f109848586eb648f2728265742dc4d7b6c2356b2ddb37381768498cafd9092c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "live",
+      "command": [
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/013-multi-provider-ai-sdk/verification/03-ac03-capability PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/013-multi-provider-ai-sdk/verification/03-ac03-capability/playwright-report.json npx playwright test tests/integration/providers-switch.test.ts -g 'AC-03' --reporter=json,list"
+      ],
+      "started": "2026-11-24T11:46:17Z",
+      "finished": "2026-11-24T11:46:23Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "live.log": "df147ccc97351573913f0777184863fec09f57df439f646add46f19539434d31",
+        "playwright-report.json": "9c49c74a25fec3049a335a0a8f49b63f57097f776a615a3c73fe18addcb45f1d",
+        "screenshot.png": "58c6decff6fb15c457e7c7dff4c0cda948605e42bc781e048a1bc3eb964c915c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-slots.test.ts tests/unit/provider-media.test.ts tests/unit/generate-image.test.ts tests/unit/voice-handler.test.ts tests/unit/providers-ui.test.tsx"
+      ],
+      "started": "2026-11-24T12:17:50Z",
+      "finished": "2026-11-24T12:17:57Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "run.log": "949effa70d89c41f64a0a82fb25deaf88a45ae8c2d56213c35d3d4895195d798"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "live",
+      "command": [
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/013-multi-provider-ai-sdk/verification/03-ac03-capability PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/013-multi-provider-ai-sdk/verification/03-ac03-capability/playwright-report.json npx playwright test tests/integration/providers-switch.test.ts -g 'AC-03' --reporter=json,list"
+      ],
+      "started": "2026-11-24T12:20:59Z",
+      "finished": "2026-11-24T12:21:07Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "live.log": "9751b0c0a9f333c400bc5d5d5f42ce36a0cf9166bd98826cc62b0609bf4624da",
+        "playwright-report.json": "6a2ed93c74f4a3ae190a224d482b6ecec8eae48ae6234e41599040b0dbca0806",
+        "screenshot.png": "1d5ee407fa072be7a616e9dfca125aae2810166ec9cc141225808f9efa4b3f11"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "949effa70d89c41f64a0a82fb25deaf88a45ae8c2d56213c35d3d4895195d798",
+    "live.log": "9751b0c0a9f333c400bc5d5d5f42ce36a0cf9166bd98826cc62b0609bf4624da",
+    "playwright-report.json": "6a2ed93c74f4a3ae190a224d482b6ecec8eae48ae6234e41599040b0dbca0806",
+    "screenshot.png": "1d5ee407fa072be7a616e9dfca125aae2810166ec9cc141225808f9efa4b3f11"
+  }
+}

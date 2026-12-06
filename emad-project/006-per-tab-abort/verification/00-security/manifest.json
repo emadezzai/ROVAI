@@ -1,0 +1,73 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/006-per-tab-abort/verification/00-security"
+      ],
+      "started": "2026-11-24T06:48:18Z",
+      "finished": "2026-11-24T06:48:36Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "eee092a95260022e5b01b253392bbad6c7d20031d974146e65bea5fc4489e150",
+        "security-report.json": "d0210c0eb9980c5288c2f29f254f60a5950282737856625d64dd03e7229e95d6",
+        "security-report.md": "ed437530d1d69fde6a70101cdcadd25790550c0c24276554a33f775b758a8c0b"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/006-per-tab-abort/verification/00-security"
+      ],
+      "started": "2026-11-24T06:51:10Z",
+      "finished": "2026-11-24T06:51:32Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "eeddd130346039a1c16d2dcd57eac10a0d465c75f3ca1e2cfdce93b9e1ddb328",
+        "security-report.json": "9e78146aa0e1ae5ea55f8eb507f993e9cd2acb857c7ce0e1d824f282babe4360",
+        "security-report.md": "846ec42c98a554c75f5d745f72e3874bb3817e52d95e985f85242689f91e2cbb"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/006-per-tab-abort/verification/00-security"
+      ],
+      "started": "2026-11-24T06:52:27Z",
+      "finished": "2026-11-24T06:52:52Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "35384e355396b326b920c9102eea7f68b436babee2baf6b49ebd9748a6e7f0fd",
+        "security-report.json": "bfe1b6a81bb9527b0e591a0e050548c1b4466f7a8e07926b0409d74d2d19a5ed",
+        "security-report.md": "6165a317ffe8c5a0dff7e870fee53b86c66d51f8bd8e0ae5a243be560395aeac"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "35384e355396b326b920c9102eea7f68b436babee2baf6b49ebd9748a6e7f0fd",
+    "security-report.json": "bfe1b6a81bb9527b0e591a0e050548c1b4466f7a8e07926b0409d74d2d19a5ed",
+    "security-report.md": "6165a317ffe8c5a0dff7e870fee53b86c66d51f8bd8e0ae5a243be560395aeac"
+  }
+}

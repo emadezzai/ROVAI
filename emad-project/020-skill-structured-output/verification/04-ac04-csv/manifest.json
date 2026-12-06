@@ -1,0 +1,70 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/020-skill-structured-output/verification/04-ac04-csv/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:26:01Z",
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "3c0bbcc78e2372d10c3e571a71c687a8dec2400f096155f44ad2c2e27b5ac831"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-output.test.ts"
+      ],
+      "started": "2026-11-24T18:26:02Z",
+      "finished": "2026-11-24T18:26:04Z",
+      "exit": 0,
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "77fb5d99a8eb8553e76bde70abaf05ac7dd0c0050a8ad1e2e794c09cf9b6e4a8"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/020-skill-structured-output/verification/04-ac04-csv/screenshot.png",
+        "emad-project/020-skill-structured-output/verification/04-ac04-csv/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:27:51Z",
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "987e284c69091919a0a0d13cea4dd5ed2943ba21239e5bc14288ccc047d5424b",
+        "playwright-report.json": "239d1507773d55c204957bb24036136ebbb96c183fce0674544949f19cb80788"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-output.test.ts"
+      ],
+      "started": "2026-11-24T18:27:52Z",
+      "finished": "2026-11-24T18:27:55Z",
+      "exit": 0,
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "dd7e579197dc15351eaeca97e12731c78e49eb9e57b758478a936f9b2456bbf9"
+      }
+    }
+  ],
+  "files": {
+    "playwright-report.json": "239d1507773d55c204957bb24036136ebbb96c183fce0674544949f19cb80788",
+    "run.log": "dd7e579197dc15351eaeca97e12731c78e49eb9e57b758478a936f9b2456bbf9",
+    "screenshot.png": "987e284c69091919a0a0d13cea4dd5ed2943ba21239e5bc14288ccc047d5424b"
+  }
+}

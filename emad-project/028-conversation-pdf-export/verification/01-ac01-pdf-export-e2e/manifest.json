@@ -1,0 +1,70 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/028-conversation-pdf-export/verification/01-ac01-pdf-export-e2e/playwright-report.json npx playwright test tests/integration/conversation-pdf-export.test.ts --reporter=json"
+      ],
+      "started": "2026-12-02T09:41:02Z",
+      "finished": "2026-12-02T09:41:55Z",
+      "exit": 0,
+      "tree": "git:61e9df1e0e4ff40e0b2007ea732385862182ae83",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "e3e7552eda2b77d83a21c82593682342fce14566f7919a1e69180a655489405d",
+        "pdf-preview-screen.png": "27e4bbe919174a432e632256ac2aa09c587e8ebbff37ad263b5b482e500a4c55",
+        "playwright-report.json": "8f53c5d3258358d315e655e1c9bdeb1f44beb51f4f70510f06d11bad75ee208c",
+        "pdf-preview-print.png": "69b36f2e8f4ace207f01114b6c6d8fa138c28f6efae9d36d8c2875d848684c63"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run build && PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/028-conversation-pdf-export/verification/01-ac01-pdf-export-e2e/playwright-report.json npx playwright test tests/integration/conversation-pdf-export.test.ts --reporter=json"
+      ],
+      "started": "2026-12-02T09:42:35Z",
+      "finished": "2026-12-02T09:43:12Z",
+      "exit": 0,
+      "tree": "git:e3a18d78acadfe216b9ea4bf8f63c2482fb13e1b",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "358cf5be4f626e4d1c25ab6fc41ba2de7e45bc631a14e802aaa477a0bbfbee1b",
+        "pdf-preview-screen.png": "d79bd0260477ea535179e960b0c180bffe96ef47feac797c226ee8aaf563dde5",
+        "playwright-report.json": "a98592f3e5ec83288573782e826d02748c137018ebc8a370efcad9c89f19e272",
+        "pdf-preview-print.png": "f0fbb7049c4e82aa8b317740727d3f35b16cf6e5782d11672e99af1138916f25"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/028-conversation-pdf-export/verification/01-ac01-pdf-export-e2e/playwright-report.json npx playwright test tests/integration/conversation-pdf-export.test.ts --reporter=json"
+      ],
+      "started": "2026-12-02T09:54:02Z",
+      "finished": "2026-12-02T09:54:51Z",
+      "exit": 0,
+      "tree": "git:461e86c262e42bcee080f0be1de8e1426f301a62",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "d260676e898009a30ee8f5b6ab51fca2093b901c60790ed58078e1a0f11a4154",
+        "pdf-preview-screen.png": "cfe1f29aab9c4400e446ee2aa9617e388ac573afc6c0defa76661aba6ba72b29",
+        "playwright-report.json": "3751b3086d5c8c23278ddde3b4c0c4467b83840e38a01f6bffeea68a4f1482ce",
+        "exported-conversation.pdf": "c4a7dec7c10b444a53e93d726233c3ac18bb47d445fa5c2d36f8896633c25faf",
+        "pdf-preview-print.png": "f210435c3e43b12a85d4e71da4e48cfc7241f8cc31e8964353b2e1761e67f0b2"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "d260676e898009a30ee8f5b6ab51fca2093b901c60790ed58078e1a0f11a4154",
+    "pdf-preview-screen.png": "cfe1f29aab9c4400e446ee2aa9617e388ac573afc6c0defa76661aba6ba72b29",
+    "playwright-report.json": "3751b3086d5c8c23278ddde3b4c0c4467b83840e38a01f6bffeea68a4f1482ce",
+    "pdf-preview-print.png": "f210435c3e43b12a85d4e71da4e48cfc7241f8cc31e8964353b2e1761e67f0b2",
+    "exported-conversation.pdf": "c4a7dec7c10b444a53e93d726233c3ac18bb47d445fa5c2d36f8896633c25faf"
+  }
+}

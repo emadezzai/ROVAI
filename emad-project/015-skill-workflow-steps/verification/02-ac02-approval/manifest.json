@@ -1,0 +1,77 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/02-ac02-approval/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/02-ac02-approval/playwright-report.json",
+        "emad-project/015-skill-workflow-steps/verification/02-ac02-approval/interrogate.md"
+      ],
+      "at": "2026-11-24T18:11:41Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "bd813b1f02af39e9ad53f16f075efb84f0dd72a1b379732ed1519eca62fd089e",
+        "playwright-report.json": "c0547779a1c234550e94882d122df4f977318f7f57ab2aaf0e423def317c9ab9",
+        "interrogate.md": "5f570e4619f9ca512b79139b9dadfb234ddc4be93d505e775fb1f97f2acd270e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-workflow-runner.test.ts"
+      ],
+      "started": "2026-11-24T18:11:41Z",
+      "finished": "2026-11-24T18:11:45Z",
+      "exit": 0,
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "98f2d80ed4ddcb1c71685c98da57890b99366d3087111a1152a24ecfdc513b44"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/02-ac02-approval/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/02-ac02-approval/playwright-report.json",
+        "emad-project/015-skill-workflow-steps/verification/02-ac02-approval/interrogate.md"
+      ],
+      "at": "2026-11-24T18:16:15Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "d1451ff90d901b0207f75ce026fd6e30d640bcdf31cfe33d311f7a63dbf8afa1",
+        "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26",
+        "interrogate.md": "5f570e4619f9ca512b79139b9dadfb234ddc4be93d505e775fb1f97f2acd270e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-workflow-runner.test.ts"
+      ],
+      "started": "2026-11-24T18:16:15Z",
+      "finished": "2026-11-24T18:16:20Z",
+      "exit": 0,
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "1a3ebab9815db710c24dafdcbb3024acc9ff355f11e5a5683d091f849bb65129"
+      }
+    }
+  ],
+  "files": {
+    "screenshot.png": "d1451ff90d901b0207f75ce026fd6e30d640bcdf31cfe33d311f7a63dbf8afa1",
+    "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26",
+    "interrogate.md": "5f570e4619f9ca512b79139b9dadfb234ddc4be93d505e775fb1f97f2acd270e",
+    "run.log": "1a3ebab9815db710c24dafdcbb3024acc9ff355f11e5a5683d091f849bb65129"
+  }
+}

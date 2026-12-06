@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-domain-modeling for this stage of the Emad project workflow."
+  display_name: "Emad Domain Modeling"
+  short_description: "Build and sharpen a domain model"

@@ -1,0 +1,20 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo",
+    "skill record saved with missing ref references/missing-guide.md flagged"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "skill record saved: no broken refs\n",
+  "after": "skill record saved with missing ref references/missing-guide.md flagged\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-skill record saved: no broken refs",
+    "+skill record saved with missing ref references/missing-guide.md flagged"
+  ],
+  "captured": "2026-11-24T17:40:19Z"
+}

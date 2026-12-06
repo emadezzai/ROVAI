@@ -1,0 +1,321 @@
+{
+  "generated_by": "tools/project_scan.py",
+  "scanned": "2026-11-24",
+  "files_scanned": 764,
+  "surfaces": [
+    "web-ui",
+    "cli"
+  ],
+  "ui_surface": true,
+  "stack_profiles": [
+    "nextjs-react"
+  ],
+  "components": [
+    {
+      "id": "react",
+      "name": "React",
+      "category": "frontend",
+      "plain": "Library that builds the interactive screens users click on.",
+      "evidence": [
+        "dep:react (ROVAI/package.json)"
+      ]
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "category": "build",
+      "plain": "Tool that bundles the website code for the browser.",
+      "evidence": [
+        "dep:vite (ROVAI/package.json)",
+        "file:ROVAI/vite.config.ts"
+      ]
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions CI",
+      "category": "ci",
+      "plain": "Automatic checks that run on every push or pull request.",
+      "evidence": [
+        "file:.github/workflows/ci.yml"
+      ]
+    },
+    {
+      "id": "ai-sdk",
+      "name": "AI / LLM SDK",
+      "category": "ai",
+      "plain": "Calls AI models (Claude, OpenAI, etc.).",
+      "evidence": [
+        "dep:@anthropic-ai/sdk (ROVAI/package.json)"
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "language",
+      "plain": "JavaScript with type checks that catch mistakes before running.",
+      "evidence": [
+        "dep:typescript (ROVAI/package.json)",
+        "file:ROVAI/tsconfig.json"
+      ]
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "category": "testing",
+      "plain": "Robot browser that clicks through the app and takes screenshots.",
+      "evidence": [
+        "dep:@playwright/test (ROVAI/package.json)",
+        "dep:playwright (ROVAI/package.json)",
+        "file:ROVAI/playwright.config.ts"
+      ]
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest",
+      "category": "testing",
+      "plain": "Runs automated code tests.",
+      "evidence": [
+        "dep:vitest (ROVAI/package.json)",
+        "file:ROVAI/vitest.config.ts"
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "language",
+      "plain": "Python source code.",
+      "evidence": [
+        "36 .py files"
+      ]
+    }
+  ],
+  "env": {
+    "declared": [
+      "ANALYTICS_ENDPOINT",
+      "ANTHROPIC_API_KEY",
+      "MINIMAX_API_KEY",
+      "MINIMAX_BASE_URL",
+      "MINIMAX_MODEL",
+      "SENTRY_DSN"
+    ],
+    "used": [
+      "API_KEY",
+      "EMAD_CDP_PORT",
+      "EMAD_REVERSE_APPROVAL_FILE",
+      "EVIDENCE",
+      "MINIMAX_API_KEY",
+      "MY_PORT",
+      "NEXT_PUBLIC_SUPABASE_URL",
+      "PLAYWRIGHT_MODULE",
+      "PYTHON",
+      "SITE_URL",
+      "SUPABASE_SERVICE_ROLE_KEY",
+      "UPDATE_SCRIPT"
+    ],
+    "used_not_declared": [
+      "API_KEY",
+      "EMAD_CDP_PORT",
+      "EMAD_REVERSE_APPROVAL_FILE",
+      "EVIDENCE",
+      "MY_PORT",
+      "NEXT_PUBLIC_SUPABASE_URL",
+      "PLAYWRIGHT_MODULE",
+      "PYTHON",
+      "SITE_URL",
+      "SUPABASE_SERVICE_ROLE_KEY",
+      "UPDATE_SCRIPT"
+    ],
+    "public_secret_names": []
+  },
+  "testing": {
+    "test_files": 268,
+    "convention": "mirror-tests-dir",
+    "missing_types": [
+      "api"
+    ],
+    "suites": {},
+    "types": {
+      "component": {
+        "count": 25,
+        "framework": "vitest",
+        "top_dirs": [
+          "ROVAI/tests/unit",
+          "ROVAI/tests/llm"
+        ],
+        "naming": "*.test.tsx",
+        "exemplar": "ROVAI/tests/unit/onboarding-nav.test.tsx",
+        "run_one": "npx vitest run ROVAI/tests/unit/onboarding-nav.test.tsx"
+      },
+      "db": {
+        "count": 2,
+        "framework": "pytest",
+        "top_dirs": [
+          "tools"
+        ],
+        "naming": "test_*.py",
+        "exemplar": "tools/test_web_explainer.py",
+        "run_one": "python -m pytest tools/test_web_explainer.py -q"
+      },
+      "e2e": {
+        "count": 82,
+        "framework": "playwright",
+        "top_dirs": [
+          "ROVAI/tests/integration"
+        ],
+        "naming": "*.test.ts",
+        "exemplar": "ROVAI/tests/integration/onboarding-full.test.ts",
+        "run_one": "npx playwright test ROVAI/tests/integration/onboarding-full.test.ts"
+      },
+      "unit": {
+        "count": 159,
+        "framework": "vitest",
+        "top_dirs": [
+          "ROVAI/tests/unit",
+          "ROVAI/tests/llm"
+        ],
+        "naming": "*.test.ts",
+        "exemplar": "ROVAI/tests/unit/cdp-wrapper.test.ts",
+        "run_one": "npx vitest run ROVAI/tests/unit/cdp-wrapper.test.ts"
+      }
+    }
+  },
+  "health": [
+    {
+      "id": "vcs",
+      "title": "Version control",
+      "status": "PASS",
+      "why": "Every change must be reversible.",
+      "detail": ".git present",
+      "fix": "git init"
+    },
+    {
+      "id": "ci",
+      "title": "Automatic checks on every push (CI)",
+      "status": "PASS",
+      "why": "Catches broken code before it reaches users.",
+      "detail": "CI config found",
+      "fix": "Add .github/workflows/ci.yml running lint, typecheck, test, build."
+    },
+    {
+      "id": "tests",
+      "title": "Automated tests",
+      "status": "PASS",
+      "why": "Proves behavior without clicking by hand.",
+      "detail": "test files found",
+      "fix": "Add tests at the main seams (emad-tdd)."
+    },
+    {
+      "id": "e2e",
+      "title": "Browser tests with screenshots",
+      "status": "PASS",
+      "why": "Screenshots prove the screen really works.",
+      "detail": "browser test tool found",
+      "fix": "npm i -D @playwright/test && npx playwright install chromium"
+    },
+    {
+      "id": "lint",
+      "title": "Linting / static checks",
+      "status": "PASS",
+      "why": "Catches common mistakes automatically.",
+      "detail": "lint config found",
+      "fix": "Add eslint/biome (JS/TS) or ruff (Python)."
+    },
+    {
+      "id": "lockfile",
+      "title": "Pinned dependency versions (lockfile)",
+      "status": "PASS",
+      "why": "Same versions on every machine; blocks surprise upgrades.",
+      "detail": "lockfile found",
+      "fix": "Commit the lockfile your package manager generates."
+    },
+    {
+      "id": "env-committed",
+      "title": "Secrets file kept out of git",
+      "status": "PASS",
+      "why": "A committed .env leaks passwords to anyone with the repo.",
+      "detail": "no .env tracked",
+      "fix": "git rm --cached <file>; rotate every secret in it; add to .gitignore."
+    },
+    {
+      "id": "env-example",
+      "title": "Documented environment variables",
+      "status": "PASS",
+      "why": "New machines/servers need to know which settings exist.",
+      "detail": "12 used, 6 documented; undocumented: API_KEY, EMAD_CDP_PORT, EMAD_REVERSE_APPROVAL_FILE, EVIDENCE, MY_PORT, NEXT_PUBLIC_SUPABASE_URL",
+      "fix": "Create .env.example with names only (no values)."
+    },
+    {
+      "id": "auth",
+      "title": "User login / access control",
+      "status": "UNKNOWN",
+      "why": "Decides who can see or change what.",
+      "detail": "no auth library detected (may be intentional)",
+      "fix": "Confirm whether the app needs login; record decision."
+    },
+    {
+      "id": "rate-limit",
+      "title": "Rate limiting (abuse protection)",
+      "status": "WARN",
+      "why": "Stops brute-force logins and API abuse.",
+      "detail": "no rate limiting found",
+      "fix": "Add a rate limiter on login and write APIs (or nginx limit_req)."
+    },
+    {
+      "id": "security-headers",
+      "title": "Browser security headers",
+      "status": "WARN",
+      "why": "Blocks click-jacking, sniffing and downgrade attacks.",
+      "detail": "no security headers found",
+      "fix": "Add HSTS, CSP, X-Content-Type-Options, X-Frame-Options/frame-ancestors."
+    },
+    {
+      "id": "error-tracking",
+      "title": "Error tracking in production",
+      "status": "WARN",
+      "why": "You learn about crashes before users complain.",
+      "detail": "no error tracker",
+      "fix": "Add Sentry (or similar) with source maps."
+    },
+    {
+      "id": "observability",
+      "title": "Structured logs / metrics",
+      "status": "WARN",
+      "why": "Lets you answer \"what happened at 3am?\".",
+      "detail": "only ad-hoc console/print logging found",
+      "fix": "Add structured logging with request IDs."
+    },
+    {
+      "id": "dep-updates",
+      "title": "Automatic dependency security updates",
+      "status": "PASS",
+      "why": "Known-vulnerable packages get patched automatically.",
+      "detail": "Dependabot/Renovate configured",
+      "fix": "Add .github/dependabot.yml."
+    },
+    {
+      "id": "staging",
+      "title": "Staging / preview environment",
+      "status": "WARN",
+      "why": "Test real changes somewhere that is not production.",
+      "detail": "no staging environment signal",
+      "fix": "Create a staging project/database; verification writes go there."
+    },
+    {
+      "id": "readme",
+      "title": "README / run instructions",
+      "status": "PASS",
+      "why": "Anyone (or any agent) can start the project.",
+      "detail": "README found",
+      "fix": "Add README with install, run and test commands."
+    },
+    {
+      "id": "test-types",
+      "title": "Test types that match the app",
+      "status": "PASS",
+      "why": "Each layer (API, database, end-to-end) needs its own kind of test.",
+      "detail": "component, db, e2e, unit present (mirror-tests-dir)",
+      "fix": "Add the missing type at the location TEST-MAP.md suggests."
+    }
+  ],
+  "diagram": "flowchart LR\n  user([\"User\"])\n  ui[\"UI: React\"]\n  user --> ui\n  ext[\"External services: AI / LLM SDK\"]\n  ui --> ext"
+}

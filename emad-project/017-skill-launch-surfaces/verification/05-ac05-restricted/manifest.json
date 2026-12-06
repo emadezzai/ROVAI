@@ -1,0 +1,26 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-launch.test.ts"
+      ],
+      "started": "2026-11-24T17:30:20Z",
+      "finished": "2026-11-24T17:30:22Z",
+      "exit": 0,
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "run.log": "2701f7e9aea35127729105154ee5eb92463c84fb5c6fdb074c368512eff786c9"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "2701f7e9aea35127729105154ee5eb92463c84fb5c6fdb074c368512eff786c9"
+  }
+}

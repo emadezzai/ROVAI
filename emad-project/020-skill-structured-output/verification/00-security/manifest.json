@@ -1,0 +1,32 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/020-skill-structured-output/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T18:28:27Z",
+      "finished": "2026-11-24T18:28:31Z",
+      "exit": 0,
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "security.log": "1bbb65cf06d747c72623a7fb08f3990708c5ecdee4d0e9495656028ad24f55e8",
+        "security-report.json": "cea290e9afa02d46f8b4bce59854bb5ed40b7b438e956f9a02e3ba5770d0acd3",
+        "security-report.md": "b8f7fbd0bc0b0b2bc081550c6b9a7466a9524600b875ec0a3475b74bec6d6c99"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "1bbb65cf06d747c72623a7fb08f3990708c5ecdee4d0e9495656028ad24f55e8",
+    "security-report.json": "cea290e9afa02d46f8b4bce59854bb5ed40b7b438e956f9a02e3ba5770d0acd3",
+    "security-report.md": "b8f7fbd0bc0b0b2bc081550c6b9a7466a9524600b875ec0a3475b74bec6d6c99"
+  }
+}

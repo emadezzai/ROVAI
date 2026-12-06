@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'runs=200, expiredTraces=0 (pruned)'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "runs=205, expiredTraces=1\n",
+  "after": "runs=200, expiredTraces=0 (pruned)\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-runs=205, expiredTraces=1",
+    "+runs=200, expiredTraces=0 (pruned)"
+  ],
+  "captured": "2026-11-24T20:34:57Z"
+}

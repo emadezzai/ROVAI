@@ -1,0 +1,83 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/skills-schedule.test.ts --reporter=list"
+      ],
+      "started": "2026-11-24T20:06:36Z",
+      "finished": "2026-11-24T20:06:47Z",
+      "exit": 0,
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "run.log": "45ed78e1d50b7a798f14731d624f4bd2a7cc10ae0c4d573500c839f44d113862"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'runStatus=waiting, postGateClicked=0'"
+      ],
+      "at": "2026-11-24T20:06:47Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "76362f5570d20cdd9b0966c733ed178123df01ab79893bcc66e025a32bd29024"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'runStatus=done (after user Approve)'"
+      ],
+      "at": "2026-11-24T20:06:48Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "8421f1ac424798fc6b71eff5c17f34aa23959699550b9b848e0aa2404989954b",
+        "db-proof.json": "fa5b1984172490b0e3aec00bead985f6acf50a4f0f4f4e181d97cbdb63645b35"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-018-shots/02-results-waiting.png",
+        "/tmp/rovai-018-shots/03-approval-card.png",
+        "/tmp/rovai-018-shots/04-results-done.png",
+        "/tmp/rovai-018-shots/playwright-report.json",
+        "emad-project/018-scheduled-skills/verification/04-ac04-gate/interrogate.md"
+      ],
+      "at": "2026-11-24T20:06:48Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "02-results-waiting.png": "99be6ad229f9f32cce1eca1bf6650f46e055cef9b098dfb559c784df365f2fba",
+        "03-approval-card.png": "41e610e983076fedba8e8d0e14d75650a8d75fb2f2447315997d882a4f15368f",
+        "04-results-done.png": "a51b779374f54a0a757fb713850d42089ceb76404665d5e9eaed9e36d8004909",
+        "playwright-report.json": "ed3b81ba2b5014f4d83729bdcdec6e768ea04bf1d6f0601767f093b706da5609",
+        "interrogate.md": "af0d261121112efa749babbab751f2c5b83bc572107308d2a448a8345b0081b3"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "45ed78e1d50b7a798f14731d624f4bd2a7cc10ae0c4d573500c839f44d113862",
+    "state-before.txt": "76362f5570d20cdd9b0966c733ed178123df01ab79893bcc66e025a32bd29024",
+    "state-after.txt": "8421f1ac424798fc6b71eff5c17f34aa23959699550b9b848e0aa2404989954b",
+    "db-proof.json": "fa5b1984172490b0e3aec00bead985f6acf50a4f0f4f4e181d97cbdb63645b35",
+    "02-results-waiting.png": "99be6ad229f9f32cce1eca1bf6650f46e055cef9b098dfb559c784df365f2fba",
+    "03-approval-card.png": "41e610e983076fedba8e8d0e14d75650a8d75fb2f2447315997d882a4f15368f",
+    "04-results-done.png": "a51b779374f54a0a757fb713850d42089ceb76404665d5e9eaed9e36d8004909",
+    "playwright-report.json": "ed3b81ba2b5014f4d83729bdcdec6e768ea04bf1d6f0601767f093b706da5609",
+    "interrogate.md": "af0d261121112efa749babbab751f2c5b83bc572107308d2a448a8345b0081b3"
+  }
+}

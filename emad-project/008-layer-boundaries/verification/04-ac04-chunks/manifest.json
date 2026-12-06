@@ -1,0 +1,24 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/onboarding-chunks.test.ts"
+      ],
+      "started": "2026-11-24T00:36:29Z",
+      "finished": "2026-11-24T00:36:32Z",
+      "exit": 0,
+      "tree": "git:d408f6fb40d686a00f014fce2087ec92a61c420f",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "2105d494c54c534354b1a93500f04693b174ee49ca82919484d077d46b73e8a5"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "2105d494c54c534354b1a93500f04693b174ee49ca82919484d077d46b73e8a5"
+  }
+}

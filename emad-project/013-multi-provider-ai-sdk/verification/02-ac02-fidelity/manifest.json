@@ -1,0 +1,118 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-registry.test.ts tests/unit/provider-slots.test.ts"
+      ],
+      "started": "2026-11-24T09:39:06Z",
+      "finished": "2026-11-24T09:39:09Z",
+      "exit": 0,
+      "tree": "git:663d05adff4e91f3d2aa44e8dade210da1e9cd08",
+      "head": "588dd80708b544ad401d62bee95909c5054f0688",
+      "dirty": true,
+      "files": {
+        "run.log": "c93469d1d4021ee324f2f4d374a0cdbffe64e09bea63234b1ad908f56c5c3d7e"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/013-multi-provider-ai-sdk/verification/02-ac02-fidelity/interrogate.md"
+      ],
+      "at": "2026-11-24T11:27:52Z",
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "ea2fc0f02a4df88fa2900bd28dd7ec252d5e68977897654101926809b7fa9a36"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-registry.test.ts tests/unit/provider-slots.test.ts tests/unit/provider-resolver.test.ts tests/unit/provider-models.test.ts"
+      ],
+      "started": "2026-11-24T11:29:11Z",
+      "finished": "2026-11-24T11:29:15Z",
+      "exit": 0,
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "dcf435a7d411568eb2794e2dd012345f7fb7b58d23f82657e318aa10584b9eab"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-registry.test.ts tests/unit/provider-slots.test.ts tests/unit/provider-resolver.test.ts tests/unit/provider-models.test.ts"
+      ],
+      "started": "2026-11-24T11:31:28Z",
+      "finished": "2026-11-24T11:31:32Z",
+      "exit": 0,
+      "tree": "git:fc54d2aff8816dd3f293d4ff13eb764f1ee4a00e",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "1bd640fbdf2611c948be053cfb88a01e111b848a16a5d59a194cea57e636866e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-registry.test.ts tests/unit/provider-slots.test.ts tests/unit/provider-resolver.test.ts tests/unit/provider-models.test.ts"
+      ],
+      "started": "2026-11-24T11:40:14Z",
+      "finished": "2026-11-24T11:40:20Z",
+      "exit": 0,
+      "tree": "git:f80eb7f64e548b76a2024fc487e8581e8c2f2001",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "b4f72917e436e0f758d6824f99da30e8e03cb59d2ac43958beae02d5ebae9445"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-registry.test.ts tests/unit/provider-slots.test.ts tests/unit/provider-resolver.test.ts tests/unit/provider-models.test.ts"
+      ],
+      "started": "2026-11-24T11:44:07Z",
+      "finished": "2026-11-24T11:44:11Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "efa1d9c1b67f49d69c68b1a6b1e1ccb2f7379ec81b5e901438ca62a1828be8d9"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-registry.test.ts tests/unit/provider-slots.test.ts tests/unit/provider-resolver.test.ts tests/unit/provider-models.test.ts"
+      ],
+      "started": "2026-11-24T12:17:45Z",
+      "finished": "2026-11-24T12:17:50Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "run.log": "b09388656cff8c12f044d5885e5f716add8a90b92f64e6e3afc5b2ef4b5fb37c"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "b09388656cff8c12f044d5885e5f716add8a90b92f64e6e3afc5b2ef4b5fb37c",
+    "interrogate.md": "ea2fc0f02a4df88fa2900bd28dd7ec252d5e68977897654101926809b7fa9a36"
+  }
+}

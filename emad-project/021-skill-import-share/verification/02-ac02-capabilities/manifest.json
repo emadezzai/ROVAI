@@ -1,0 +1,38 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-capabilities.test.ts"
+      ],
+      "started": "2026-11-24T19:50:49Z",
+      "finished": "2026-11-24T19:50:51Z",
+      "exit": 0,
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "run.log": "dffd8374084bf3c049726ba8dc977d606c708b100ddd891a4cbbc427df577a82"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/021-skill-import-share/verification/02-ac02-capabilities/interrogate.md"
+      ],
+      "at": "2026-11-24T19:50:51Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "b4ac94a43a0323559a02894ecfb8757cb14bcddc6f2338e859c377d3351697e5"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "dffd8374084bf3c049726ba8dc977d606c708b100ddd891a4cbbc427df577a82",
+    "interrogate.md": "b4ac94a43a0323559a02894ecfb8757cb14bcddc6f2338e859c377d3351697e5"
+  }
+}

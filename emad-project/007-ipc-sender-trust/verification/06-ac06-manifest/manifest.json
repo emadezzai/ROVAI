@@ -1,0 +1,115 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/manifest.test.ts && npx playwright test tests/integration/overlay-show.test.ts --reporter=json > /tmp/pw-007-ac06.json"
+      ],
+      "started": "2026-11-24T00:27:05Z",
+      "finished": "2026-11-24T00:27:13Z",
+      "exit": 1,
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "bb61786328bf8fd48c4b280b0d09589cffc8ae7272a5ec3367454c1dc1d8c1a3"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/007-ipc-sender-trust/verification/06-ac06-manifest/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:27:21Z",
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "6322ba90c5ef7d90d0c12bf3b9cdaf35199cc37b1020f0f13c769df3751a87cd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/manifest.test.ts && npx playwright test tests/integration/overlay-show.test.ts --reporter=json > /tmp/pw-007-ac06.json"
+      ],
+      "started": "2026-11-24T00:28:07Z",
+      "finished": "2026-11-24T00:28:17Z",
+      "exit": 1,
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "677ad2510148c0c28d773567c4a8d801c28ac1d4b186a11df2759121b9a8a09f"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/manifest.test.ts && npx playwright test tests/integration/overlay-show.test.ts --reporter=json > /tmp/pw-007-ac06.json"
+      ],
+      "started": "2026-11-24T00:29:05Z",
+      "finished": "2026-11-24T00:29:17Z",
+      "exit": 1,
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "1bc5d2c6c7ba0b0380be0ee4e25eec06bc734f9cdbcf26e5a828eb5456034c5a"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/manifest.test.ts && npx playwright test tests/integration/overlay-show.test.ts --reporter=json > /tmp/pw-007-ac06.json"
+      ],
+      "started": "2026-11-24T00:29:46Z",
+      "finished": "2026-11-24T00:29:55Z",
+      "exit": 1,
+      "tree": "git:8d817633c2630b7eb8592e298a83e516ef1c44c5",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "15953ed1afee94ca8ccbb4587335eedc2f5329cfd2b455df2d68e14c12d0689e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/manifest.test.ts && npx playwright test tests/integration/overlay-show.test.ts --reporter=json > /tmp/pw-007-ac06.json"
+      ],
+      "started": "2026-11-24T00:30:53Z",
+      "finished": "2026-11-24T00:31:25Z",
+      "exit": 0,
+      "tree": "git:5ab6549c96d29bd9137518f83fcf1159cb8c4910",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "994d91d2916120591545cd7e5f82671def0797bff929c6189dc36f20654917a9"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/007-ipc-sender-trust/verification/06-ac06-manifest/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:31:25Z",
+      "tree": "git:5ab6549c96d29bd9137518f83fcf1159cb8c4910",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "20658f54450b4f64270ba1078a58651d01ad849456abbfebd4e0d3fa57cfff82"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "994d91d2916120591545cd7e5f82671def0797bff929c6189dc36f20654917a9",
+    "playwright-report.json": "20658f54450b4f64270ba1078a58651d01ad849456abbfebd4e0d3fa57cfff82"
+  }
+}

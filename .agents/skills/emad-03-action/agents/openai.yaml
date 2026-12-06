@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-03-action for this stage of the Emad project workflow."
+  display_name: "03 · Emad Action"
+  short_description: "End-to-End Implementation, Guards, Auto-Verification, Audit & Human-Gated Push"

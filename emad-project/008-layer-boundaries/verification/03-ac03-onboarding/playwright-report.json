@@ -1,0 +1,157 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/Cellar/node/26.7.0/bin/node",
+      "/Users/emadezz/Documents/comet-app/ROVAI/node_modules/.bin/playwright",
+      "test",
+      "tests/integration/onboarding-full.test.ts",
+      "tests/integration/voice-tts.test.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/emadezz/Documents/comet-app/ROVAI/playwright.config.ts",
+    "rootDir": "/Users/emadezz/Documents/comet-app/ROVAI/tests/integration",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/emadezz/Documents/comet-app/ROVAI/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/emadezz/Documents/comet-app/ROVAI/tests/integration",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "onboarding-full.test.ts",
+      "file": "onboarding-full.test.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "20.T5: Integration test — Full onboarding walk-through sets completion in storage",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10385,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T00:38:08.416Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6242af6ae2142fe8e57c-c3fc8e3227f595db21a4",
+          "file": "onboarding-full.test.ts",
+          "line": 16,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "voice-tts.test.ts",
+      "file": "voice-tts.test.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "16.T6: Integration test — TTS audio synthesis and Web Audio decoding",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5948,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T00:38:18.890Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "0a21ce5ad6c250575ba9-565a6b250b5f016544b2",
+          "file": "voice-tts.test.ts",
+          "line": 16,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-24T00:38:06.807Z",
+    "duration": 18098.307,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

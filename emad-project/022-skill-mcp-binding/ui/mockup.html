@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>022 · Skill connections (MCP) — ROVAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../skills-design-kit/kit.css">
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Feature 022</p>
+      <h1 class="page-title">Skill connections</h1>
+      <p class="page-lede">A skill names the MCP servers and tools it needs, such as Linear, Slack or GitHub. ROVAI checks they are connected before running, scopes the agent to exactly those tools, and asks before any tool that writes.</p>
+      <nav class="page-nav"><a href="../../skills-design-kit/index.html">All skill features</a><a href="../022-skill-mcp-binding-design.md">Design spec</a><a href="../01-interview-decisions.md">Decisions</a></nav>
+    </div>
+    <dl class="page-meta"><dt>Status</dt><dd>DRAFT</dd><dt>Surfaces</dt><dd>Options · Sidecar</dd><dt>Mode</dt><dd>Operate</dd><dt>Depends on</dt><dd>014</dd></dl>
+  </header>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">01</span><h2 class="screen-title">Declare connections</h2>
+      <p class="screen-desc">One row per server with live status. Tools are picked per server and marked Read or Write; write tools always confirm at run time.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · Details › Connections</span>
+        <div class="card" style="width:760px;padding:20px 24px">
+          <div class="hstack" style="margin-bottom:14px"><h3 style="margin:0;font-size:14px">Connections</h3><span class="grow"></span><button class="btn btn-sm"><i class="i i-xs i-plus"></i>Add connection</button></div>
+          <table class="table">
+            <thead><tr><th>Server</th><th>Status</th><th>Tools this skill may use</th><th style="width:40px"></th></tr></thead>
+            <tbody>
+              <tr><td><div style="font-weight:500">Linear</div><div class="faint mono" style="font-size:11px">mcp.linear.app/sse</div></td><td><span class="status ok">Connected</span></td><td><span class="hstack" style="flex-wrap:wrap;gap:4px"><span class="tag mono">search_issues · read</span><span class="tag mono">get_issue · read</span><span class="tag mono" style="border-color:rgba(181,126,16,.5)">create_issue · write</span></span></td><td><button class="icon-btn"><i class="i i-more"></i></button></td></tr>
+              <tr><td><div style="font-weight:500">Slack</div><div class="faint mono" style="font-size:11px">mcp.slack.com</div></td><td><span class="status warn">Needs sign-in</span></td><td><span class="tag mono" style="border-color:rgba(181,126,16,.5)">post_message · write</span></td><td><button class="icon-btn"><i class="i i-more"></i></button></td></tr>
+            </tbody>
+          </table>
+          <label class="hstack" style="margin-top:14px"><span class="check on"></span>If a connection is missing, run without it and say what was skipped</label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">02</span><h2 class="screen-title">At run time</h2>
+      <p class="screen-desc">Missing connections are caught before the run, not halfway. Write calls show the exact payload in plain fields.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Locked</b> · server not connected</span>
+        <div class="sidecar" style="height:440px">
+          <div class="sc-head"><div class="sc-ctx"><span class="favicon gh"></span><span class="ellipsis">Checkout times out under load · Issue #918</span></div></div>
+          <div class="sc-body">
+            <div class="msg-user">/file-bug</div>
+            <div class="card pad stack" style="gap:10px">
+              <div class="hstack"><i class="i i-plug muted"></i><b style="font-weight:600">File bug needs Linear</b></div>
+              <div class="muted" style="font-size:12.5px">This skill creates issues in Linear. Connect it once; ROVAI keeps the sign-in in this browser only.</div>
+              <div class="hstack"><button class="btn btn-primary btn-sm">Connect Linear</button><button class="btn btn-sm btn-ghost">Run without it</button></div>
+            </div>
+          </div>
+          <div class="sc-foot"><div class="composer"><div class="composer-input"><span class="ph">Ask about this page, or type / for skills</span></div><div class="composer-tools"><button class="icon-btn"><i class="i i-slash"></i></button><span class="spacer"></span><button class="send off"><i class="i i-sm i-send"></i></button></div></div></div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Pending</b> · write confirmation</span>
+        <div class="sidecar" style="height:560px">
+          <div class="sc-head"><div class="sc-ctx"><span class="favicon gh"></span><span class="ellipsis">Checkout times out under load · Issue #918</span></div><button class="icon-btn"><i class="i i-stop"></i></button></div>
+          <div class="sc-body">
+            <div class="attrib" style="margin:0"><i class="i i-xs i-slash"></i>Using skill <span class="name">File bug</span></div>
+            <div class="activity">
+              <div class="act done"><i class="i i-sm i-check"></i>Read GitHub issue<span class="t">1.2s</span></div>
+              <div class="act done"><i class="i i-sm i-plug"></i>Linear · <span class="mono">search_issues</span><span class="t">0.6s</span></div>
+              <div class="act run"><i class="i i-sm i-plug"></i>Linear · <span class="mono">create_issue</span><span class="t">waiting</span></div>
+            </div>
+            <div class="card pad stack" style="gap:10px">
+              <div style="font-weight:600">Create this issue in Linear?</div>
+              <dl class="kv" style="grid-template-columns:80px 1fr"><dt>Team</dt><dd>Platform</dd><dt>Title</dt><dd>Checkout times out under load</dd><dt>Priority</dt><dd>High</dd><dt>Labels</dt><dd>bug, checkout</dd><dt>Links</dt><dd class="mono" style="font-size:11.5px">github.com/acme/web/issues/918</dd></dl>
+              <div class="faint" style="font-size:12px">No duplicate found (searched 3 similar titles).</div>
+              <div class="hstack"><button class="btn btn-primary btn-sm">Create issue</button><button class="btn btn-sm">Edit fields</button><span class="grow"></span><button class="btn btn-ghost btn-sm btn-danger">Cancel</button></div>
+              <label class="hstack faint" style="font-size:12px"><span class="check"></span>Don't ask again for create_issue in this skill</label>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Failure</b> · tool removed by server</span>
+        <div class="card pad w-420"><div class="banner err"><i class="i i-alert"></i><div><b>Linear no longer offers create_issue.</b> The server changed its tools. Pick a replacement in the skill's Connections.</div><button class="btn btn-sm">Open</button></div></div>
+        <span class="frame-cap" style="margin-top:18px"><b>Validation</b> · tool not on server</span>
+        <div class="card pad w-420"><div class="field" style="margin:0"><span class="label">Tools</span><div class="input mono err">linear.delete_project</div><span class="field-err"><i class="i i-sm i-alert"></i>Linear doesn't list this tool. Available: search_issues, get_issue, create_issue, update_issue.</span></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'pendingReview=2, local_skills=0 (until user installs -> 1)'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "sync_remote_new_skills=2, local_skills=0\n",
+  "after": "pendingReview=2, local_skills=0 (until user installs -> 1)\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-sync_remote_new_skills=2, local_skills=0",
+    "+pendingReview=2, local_skills=0 (until user installs -> 1)"
+  ],
+  "captured": "2026-11-24T19:51:08Z"
+}

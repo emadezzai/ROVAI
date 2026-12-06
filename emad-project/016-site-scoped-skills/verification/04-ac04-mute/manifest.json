@@ -1,0 +1,75 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skill-suggestions.test.tsx"
+      ],
+      "started": "2026-11-24T17:12:48Z",
+      "finished": "2026-11-24T17:12:51Z",
+      "exit": 0,
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "run.log": "2704a3293dd07f85ec207232daf28db00454f561c21a61f68086ee8cf9723969"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo",
+        "chrome.storage.local[\"skills.mutedOrigins\"] = []"
+      ],
+      "at": "2026-11-24T17:12:52Z",
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "3f1b72d7b47f0f22e4e420a881857d7b5ccedcfaa10d0094d328308a0f0f014a"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo",
+        "chrome.storage.local[\"skills.mutedOrigins\"] = [\"http://127.0.0.1\"]"
+      ],
+      "at": "2026-11-24T17:12:52Z",
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "0d1002f7866d3e687e613e2a3afc9c4fa9b536c0ea39a99898e2ca77bb1c3c36",
+        "db-proof.json": "ece2139ef8dcbb413a1214308ba99288abcdfb3b342b725667349ab2306788c0"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/016-site-scoped-skills/verification/04-ac04-mute/screenshot.png"
+      ],
+      "at": "2026-11-24T17:12:52Z",
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "96107692ea459e4ce052748b0631ff4dacd28e935b1ef9e0cd699143579f0d88"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "2704a3293dd07f85ec207232daf28db00454f561c21a61f68086ee8cf9723969",
+    "state-before.txt": "3f1b72d7b47f0f22e4e420a881857d7b5ccedcfaa10d0094d328308a0f0f014a",
+    "state-after.txt": "0d1002f7866d3e687e613e2a3afc9c4fa9b536c0ea39a99898e2ca77bb1c3c36",
+    "db-proof.json": "ece2139ef8dcbb413a1214308ba99288abcdfb3b342b725667349ab2306788c0",
+    "screenshot.png": "96107692ea459e4ce052748b0631ff4dacd28e935b1ef9e0cd699143579f0d88"
+  }
+}

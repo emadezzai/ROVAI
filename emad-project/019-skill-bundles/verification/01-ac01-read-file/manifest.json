@@ -1,0 +1,43 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && SCREENSHOT_DIR=/tmp/rovai-019-shots PLAYWRIGHT_JSON_OUTPUT_NAME=/tmp/rovai-019-shots/report.json npx playwright test tests/integration/skills-bundle.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T17:39:59Z",
+      "finished": "2026-11-24T17:40:05Z",
+      "exit": 0,
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "run.log": "2b2087b8b96721c46b8a3552c50eb37e3fd30fc685c873890043db09b3c9251f"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/019-skill-bundles/verification/01-ac01-read-file/screenshot.png",
+        "emad-project/019-skill-bundles/verification/01-ac01-read-file/playwright-report.json"
+      ],
+      "at": "2026-11-24T17:40:05Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "f27460e30ea6d6be54ac6770e1738d676ce2b5af14374061278572a8190c88bd",
+        "playwright-report.json": "9820baab5dd1a4a325b8cc3df3571d72d2aa8765a9c6a1be61566c9523cc93dd"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "2b2087b8b96721c46b8a3552c50eb37e3fd30fc685c873890043db09b3c9251f",
+    "screenshot.png": "f27460e30ea6d6be54ac6770e1738d676ce2b5af14374061278572a8190c88bd",
+    "playwright-report.json": "9820baab5dd1a4a325b8cc3df3571d72d2aa8765a9c6a1be61566c9523cc93dd"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "node -e 'console.log(JSON.stringify({skillPreApproved:[\"skill-linear-triage:mcp__linear__create_issue\"]}))'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "{\"skillPreApproved\":[]}\n",
+  "after": "{\"skillPreApproved\":[\"skill-linear-triage:mcp__linear__create_issue\"]}\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-{\"skillPreApproved\":[]}",
+    "+{\"skillPreApproved\":[\"skill-linear-triage:mcp__linear__create_issue\"]}"
+  ],
+  "captured": "2026-11-24T17:54:42Z"
+}

@@ -1,0 +1,74 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/schedule-recurrence.test.ts tests/unit/schedules-settings.test.tsx && npx playwright test tests/integration/skills-schedule.test.ts --reporter=list"
+      ],
+      "started": "2026-11-24T20:06:09Z",
+      "finished": "2026-11-24T20:06:25Z",
+      "exit": 0,
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "run.log": "8541c5935104d58525b16066548e36f97d62c221e09b6fb6d9b26ab30c0a762f"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'scheduledTasks=[], alarms=[]'"
+      ],
+      "at": "2026-11-24T20:06:25Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "0f016789d10bdf9ef1d091a801710cc5b35107da182e6476260bf63cb5a78c78"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'scheduledTasks=1 (weekdays 08:30), chrome.alarms.scheduledTime>now'"
+      ],
+      "at": "2026-11-24T20:06:25Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "b5e03f2761b2d126edbb624426370a0070261fc03b651d81575341d816bb31aa",
+        "db-proof.json": "71466a558b901f2d1121ab1d7c6cc99760e19514c5822215c24f978bfbaabb2f"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-018-shots/screenshot.png",
+        "/tmp/rovai-018-shots/playwright-report.json"
+      ],
+      "at": "2026-11-24T20:06:26Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "1e7a55cbd912e4ec74b09e915e7419a6ae145da97e82e36564eebe587df8f1b2",
+        "playwright-report.json": "ed3b81ba2b5014f4d83729bdcdec6e768ea04bf1d6f0601767f093b706da5609"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "8541c5935104d58525b16066548e36f97d62c221e09b6fb6d9b26ab30c0a762f",
+    "state-before.txt": "0f016789d10bdf9ef1d091a801710cc5b35107da182e6476260bf63cb5a78c78",
+    "state-after.txt": "b5e03f2761b2d126edbb624426370a0070261fc03b651d81575341d816bb31aa",
+    "db-proof.json": "71466a558b901f2d1121ab1d7c6cc99760e19514c5822215c24f978bfbaabb2f",
+    "screenshot.png": "1e7a55cbd912e4ec74b09e915e7419a6ae145da97e82e36564eebe587df8f1b2",
+    "playwright-report.json": "ed3b81ba2b5014f4d83729bdcdec6e768ea04bf1d6f0601767f093b706da5609"
+  }
+}

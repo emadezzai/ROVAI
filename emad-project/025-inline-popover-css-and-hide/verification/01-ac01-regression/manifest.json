@@ -1,0 +1,72 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npx playwright test tests/integration/inline-hide.test.ts tests/integration/inline-show.test.ts"
+      ],
+      "started": "2026-11-28T00:54:18Z",
+      "finished": "2026-11-28T00:54:37Z",
+      "exit": 1,
+      "tree": "git:3cb5b7a6369dc18961a3090ca8ee923e4c672363",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "3cd3f468d4e01c635d69f78fdef446d77d435259d008c0b0797b230ad44e9dae",
+        "popover-visible.png": "c5e3b65f7350343d077de727c8f51f00ce673a152029d7000c64c7ea80e4a862",
+        "popover-hidden.png": "d215c5009ce96e55fb5d04f3a4048744d4e2d7b24e1faf5b221bffb4f00163de"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npx playwright test tests/integration/inline-hide.test.ts"
+      ],
+      "started": "2026-11-28T00:55:50Z",
+      "finished": "2026-11-28T00:55:56Z",
+      "exit": 0,
+      "tree": "git:0ce9b047b9e330954aed73f99c5808004b16a177",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "21dbb3fcdb9564380fb7ba5a2f05c1a05de26cc77ae18d70f41284c295a1d939",
+        "popover-visible.png": "66d3f753657a4a010de046c76c9bbd14e73288d160f9f16d463d1acf785fb818",
+        "popover-hidden.png": "d215c5009ce96e55fb5d04f3a4048744d4e2d7b24e1faf5b221bffb4f00163de"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-lc",
+        "cd ROVAI && npx playwright test tests/integration/inline-hide.test.ts --reporter=list,json"
+      ],
+      "started": "2026-11-28T00:57:30Z",
+      "finished": "2026-11-28T00:57:36Z",
+      "exit": 0,
+      "tree": "git:0ce9b047b9e330954aed73f99c5808004b16a177",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "82fe5557439f163d333829f61e21ae6ebbd577f26502b3a6b35dcb60748886b0",
+        "popover-visible.png": "66d3f753657a4a010de046c76c9bbd14e73288d160f9f16d463d1acf785fb818",
+        "playwright.json": "c79159e74bd34c492762eb29c6c7cf52c3889105bf67164fb4e53f430804897b",
+        "popover-hidden.png": "d215c5009ce96e55fb5d04f3a4048744d4e2d7b24e1faf5b221bffb4f00163de"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "82fe5557439f163d333829f61e21ae6ebbd577f26502b3a6b35dcb60748886b0",
+    "popover-visible.png": "66d3f753657a4a010de046c76c9bbd14e73288d160f9f16d463d1acf785fb818",
+    "popover-hidden.png": "d215c5009ce96e55fb5d04f3a4048744d4e2d7b24e1faf5b221bffb4f00163de",
+    "playwright.json": "c79159e74bd34c492762eb29c6c7cf52c3889105bf67164fb4e53f430804897b"
+  }
+}

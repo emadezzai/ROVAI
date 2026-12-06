@@ -1,0 +1,26 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/context-menu.test.ts"
+      ],
+      "started": "2026-11-24T17:30:22Z",
+      "finished": "2026-11-24T17:30:24Z",
+      "exit": 0,
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "run.log": "e8b74a32e99a7fd7fc61cafde9e7a92e461800bf87b6ad2325a1c0095dc80906"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "e8b74a32e99a7fd7fc61cafde9e7a92e461800bf87b6ad2325a1c0095dc80906"
+  }
+}

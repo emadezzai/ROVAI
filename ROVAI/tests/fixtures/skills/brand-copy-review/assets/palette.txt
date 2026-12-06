@@ -1,0 +1,2 @@
+primary=#2563eb
+accent=#15803d

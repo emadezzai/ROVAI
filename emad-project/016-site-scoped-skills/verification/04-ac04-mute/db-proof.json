@@ -1,0 +1,20 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo",
+    "chrome.storage.local[\"skills.mutedOrigins\"] = [\"http://127.0.0.1\"]"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "chrome.storage.local[\"skills.mutedOrigins\"] = []\n",
+  "after": "chrome.storage.local[\"skills.mutedOrigins\"] = [\"http://127.0.0.1\"]\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-chrome.storage.local[\"skills.mutedOrigins\"] = []",
+    "+chrome.storage.local[\"skills.mutedOrigins\"] = [\"http://127.0.0.1\"]"
+  ],
+  "captured": "2026-11-24T17:12:52Z"
+}

@@ -1,0 +1,88 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-runs-store.test.ts -t 'AC-06'"
+      ],
+      "started": "2026-11-24T20:34:45Z",
+      "finished": "2026-11-24T20:34:49Z",
+      "exit": 0,
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "run.log": "fee0f418e330578a4f35eea2f24582bcba3e186c0b7e934988b134a615bb492b"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'runHistory=true'"
+      ],
+      "at": "2026-11-24T20:34:50Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "cca0c2dfbcf1efcb919ffc7ce030124482b055b07e94aa54b2879aff92bd2d71"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'runHistory=false, inputs=undefined, outputPreview=undefined, taskIds=undefined'"
+      ],
+      "at": "2026-11-24T20:34:51Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "53b49652378199626c070b55e8357e9b69f2cc0ea7fd7db936c58b400ab8a8a2",
+        "db-proof.json": "f197d003a16b8ef2f125d8e54acbe9fc93e391d9ace6ba3c3dfc5baa2cbda14e"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-023-shots/05-privacy-toggle-off.png",
+        "emad-project/023-skill-run-history/verification/06-ac06-privacy/interrogate.md"
+      ],
+      "at": "2026-11-24T20:34:51Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "05-privacy-toggle-off.png": "25048841509cf87e261850d1a2a0831ccd1ec037394271fe70a6d84c626b28f2",
+        "interrogate.md": "248cc69e6f58a3d9edfecc80187a530645a181feb53c5f7f574c4247bf7088b1"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-023-shots/playwright-report.json"
+      ],
+      "at": "2026-11-24T20:36:00Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "dd6212a70750c39d261f76945b451e217d2f1079ce0baf0209be6c77235c19f8"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "fee0f418e330578a4f35eea2f24582bcba3e186c0b7e934988b134a615bb492b",
+    "state-before.txt": "cca0c2dfbcf1efcb919ffc7ce030124482b055b07e94aa54b2879aff92bd2d71",
+    "state-after.txt": "53b49652378199626c070b55e8357e9b69f2cc0ea7fd7db936c58b400ab8a8a2",
+    "db-proof.json": "f197d003a16b8ef2f125d8e54acbe9fc93e391d9ace6ba3c3dfc5baa2cbda14e",
+    "05-privacy-toggle-off.png": "25048841509cf87e261850d1a2a0831ccd1ec037394271fe70a6d84c626b28f2",
+    "interrogate.md": "248cc69e6f58a3d9edfecc80187a530645a181feb53c5f7f574c4247bf7088b1",
+    "playwright-report.json": "dd6212a70750c39d261f76945b451e217d2f1079ce0baf0209be6c77235c19f8"
+  }
+}

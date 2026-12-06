@@ -1,0 +1,3 @@
+- Emad skill conventions: `SKILL.md` frontmatter with `name` equal to the folder name and a `description`; `agents/openai.yaml`; and the footer generated from `tools/workflow_catalog.py`. Run `python3 tools/validate_kit.py` after every change.
+- Skills this kit generates from `vendor/` are never edited by hand. Change `tools/pstack_overrides/`, `tools/pstack_catalog.py` or `tools/assemble_upstream.py`, then run `python3 tools/assemble_upstream.py`.
+- Personal skills belong in `~/.agents/skills/`, not in this repository.

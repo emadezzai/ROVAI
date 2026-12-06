@@ -1,0 +1,225 @@
+{
+  "status": "FAIL",
+  "scope": "working tree",
+  "files_scanned": 1054,
+  "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 18,
+    "low": 1
+  },
+  "findings": [
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/integration/api-key-store.test.ts",
+      "line": 104,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-l***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/agent-handler-key.test.ts",
+      "line": 9,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-s***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/agent-handler-key.test.ts",
+      "line": 33,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "evil***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/api-key.test.ts",
+      "line": 90,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "lega***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/chat-characterization.test.ts",
+      "line": 92,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-c***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/fake-llm.test.ts",
+      "line": 22,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-f***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/fake-llm.test.ts",
+      "line": 40,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-f***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/llm-gateway.test.ts",
+      "line": 25,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-g***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/llm-gateway.test.ts",
+      "line": 86,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-s***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/migrate-key.test.ts",
+      "line": 53,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-s***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/migrate-key.test.ts",
+      "line": 112,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-s***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/integration/analytics-privacy.test.ts",
+      "line": 44,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "test***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/storage-encryption.test.ts",
+      "line": 11,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-m***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/storage-schemas.test.ts",
+      "line": 31,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-l***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/tts.test.ts",
+      "line": 23,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "test***",
+      "allowed": false
+    },
+    {
+      "rule": "nginx-server-tokens",
+      "severity": "low",
+      "file": ".agents/skills/emad-book-to-site/templates/docker/nginx.conf",
+      "line": 0,
+      "title": "Nginx version exposed (server_tokens not off)",
+      "fix": "server_tokens off;",
+      "snippet": "",
+      "allowed": false
+    },
+    {
+      "rule": "nginx-header-x-content-type-options",
+      "severity": "medium",
+      "file": ".agents/skills/emad-book-to-site/templates/docker/nginx.conf",
+      "line": 0,
+      "title": "Missing X-Content-Type-Options header",
+      "fix": "add_header X-Content-Type-Options ... always;",
+      "snippet": "",
+      "allowed": false
+    },
+    {
+      "rule": "nginx-header-content-security-policy",
+      "severity": "medium",
+      "file": ".agents/skills/emad-book-to-site/templates/docker/nginx.conf",
+      "line": 0,
+      "title": "Missing Content-Security-Policy header",
+      "fix": "add_header Content-Security-Policy ... always;",
+      "snippet": "",
+      "allowed": false
+    },
+    {
+      "rule": "nginx-clickjacking",
+      "severity": "medium",
+      "file": ".agents/skills/emad-book-to-site/templates/docker/nginx.conf",
+      "line": 0,
+      "title": "No click-jacking protection (X-Frame-Options / frame-ancestors)",
+      "fix": "add_header X-Frame-Options DENY always;",
+      "snippet": "",
+      "allowed": false
+    }
+  ],
+  "external": [
+    {
+      "tool": "gitleaks",
+      "status": "FINDINGS",
+      "exit": 1,
+      "detail": "9:01AM INF 127 commits scanned. | 9:01AM INF scanned ~29034226 bytes (29.03 MB) in 17.2s | 9:01AM WRN leaks found: 58"
+    },
+    {
+      "tool": "semgrep",
+      "status": "NOT_INSTALLED",
+      "detail": "install semgrep to enable"
+    },
+    {
+      "tool": "osv-scanner",
+      "status": "NOT_INSTALLED",
+      "detail": "install osv-scanner to enable"
+    }
+  ],
+  "not_run": [
+    "semgrep",
+    "osv-scanner"
+  ]
+}

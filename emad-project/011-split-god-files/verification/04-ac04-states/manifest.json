@@ -1,0 +1,56 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/011-split-god-files/verification/04-ac04-states PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/011-split-god-files/verification/04-ac04-states/playwright-report.json npx playwright test tests/integration/sidecar-states.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T01:41:20Z",
+      "finished": "2026-11-24T01:41:26Z",
+      "exit": 0,
+      "tree": "git:120d12dfeb9753b068113b0c6463b738eea01d6d",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "c5a3a22936b9a72f92ca04f8ab0db6d490c1472344c6bd3999ff5f38e91c4aea",
+        "state-answer.png": "a88b88696be3f9f00a8cb01edcc78144c84bc8c979083b633c1dad9363f7ab09",
+        "playwright-report.json": "e0b1bb13efc4ac455e06bc295d4fb53202224fc1c861c4ca8207db970a7503ce",
+        "state-empty.png": "5545b837ecdca0bcacd39fb8ac84154f4c40ff65b768d87c6a41f736c3e41302",
+        "state-history.png": "7f42a4fc07aea296612e9b24e873cc8c85cfeef66505ce253babab2df7db0707"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/011-split-god-files/verification/04-ac04-states PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/011-split-god-files/verification/04-ac04-states/playwright-report.json npx playwright test tests/integration/sidecar-states.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T01:46:29Z",
+      "finished": "2026-11-24T01:46:36Z",
+      "exit": 0,
+      "tree": "git:a07a18b96b608d1a3d98ea102068cb110f152172",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "230febb3364df5971c0591432fe8ad5e12acdb0e3fdbbbe4bde076b9b2cacb9d",
+        "state-answer.png": "8472c28531f6639b75ef6e0093729e36883beb2ef8aac43150370447a4198277",
+        "playwright-report.json": "453b2a841920164327f646f79aa4b9e4151739a488dd89d269754f4985c074e1",
+        "state-empty.png": "dd0c1fe045457b1e7000d1a52b2254b7d0d4959276f8570bf8472740e07fbe0e",
+        "state-history.png": "588488549b3738856bf845bf0169916ec7805c6bba143390cb57281ffba1bb9c"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "230febb3364df5971c0591432fe8ad5e12acdb0e3fdbbbe4bde076b9b2cacb9d",
+    "state-answer.png": "8472c28531f6639b75ef6e0093729e36883beb2ef8aac43150370447a4198277",
+    "playwright-report.json": "453b2a841920164327f646f79aa4b9e4151739a488dd89d269754f4985c074e1",
+    "state-empty.png": "dd0c1fe045457b1e7000d1a52b2254b7d0d4959276f8570bf8472740e07fbe0e",
+    "state-history.png": "588488549b3738856bf845bf0169916ec7805c6bba143390cb57281ffba1bb9c"
+  }
+}

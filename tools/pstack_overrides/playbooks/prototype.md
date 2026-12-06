@@ -1,0 +1,1 @@
+- Prototype code is scratch work: keep it outside the product tree or on a throwaway branch and say which. `emad-01-design` uses this playbook to answer an empirical fork instead of asking the user a fact question.

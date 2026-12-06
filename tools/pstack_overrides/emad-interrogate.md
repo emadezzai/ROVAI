@@ -1,0 +1,4 @@
+- Runs automatically inside `emad-03-action` (via `emad-verification`) as the V4 driver for every R3 and R4 acceptance criterion, and runs the merged **Blast-Radius Proof** for small diffs touching shared code.
+- Reviewer models resolve from `interrogate reviewers` in `emad-project/PROJECT.md`. When only a single agent or single model family is available, record `single-agent` or `single-family` in `03-verification-report.md`.
+- Only run-proven findings survive. Save reproduction logs under `emad-project/<NNN-slug>/verification/` and record results in `03-verification-report.md` in concise English.
+- Load `.agents/skills/emad-principles/references/automatic-delegation.md` only when coordinating helpers. Automatically execute applicable helpers in the same run and return to the current owner.

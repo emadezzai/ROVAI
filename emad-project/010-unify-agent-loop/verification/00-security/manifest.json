@@ -1,0 +1,115 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/010-unify-agent-loop/verification/00-security"
+      ],
+      "started": "2026-11-24T06:49:35Z",
+      "finished": "2026-11-24T06:49:56Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "abbadca15b2fa2382a6e1343f486b4b67f6e893cb3462da092c15b0c648650b1",
+        "security-report.json": "7e1547a5ff3c8f145cf6257e970c9c6751613596f05cb705380d57865d986a3b",
+        "security-report.md": "532b71f56708805f686f3fa8a13f24b47b7b738ceb6cae36f53208da159b6252"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/010-unify-agent-loop/verification/00-security"
+      ],
+      "started": "2026-11-24T06:53:57Z",
+      "finished": "2026-11-24T06:54:18Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "7c43911e3640d3823e6eb830cb2c935ae2099ea80bd544257d418396aee30bf5",
+        "security-report.json": "3c7113bc19dbf052d04420cf95c616cd1fd6f88966db94091a76dc909dfbea8b",
+        "security-report.md": "687a6604d8b4e94a51f928b58c95ac6a4df0273d08e064327585cac53cccf3af"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/010-unify-agent-loop/verification/00-security"
+      ],
+      "started": "2026-11-24T09:16:05Z",
+      "finished": "2026-11-24T09:16:08Z",
+      "exit": 0,
+      "tree": "git:22ec72bd163ea99e48c28fa77b4ceb491f019070",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "security.log": "d7b90d0c1d963126396e223d911d1e3c42265475984a81c9f14e46b5f4984b7f",
+        "security-report.json": "bc792fc7ca3efd2fed2eb45f8f9fbc7075a2067bfce596e1752aeeac0acec7c1",
+        "security-report.md": "33537b1f5620848bacfbf1ee15d7451953d0702aac8659c07fc081b2e998f124"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/010-unify-agent-loop/verification/00-security"
+      ],
+      "started": "2026-11-24T09:16:12Z",
+      "finished": "2026-11-24T09:16:15Z",
+      "exit": 0,
+      "tree": "git:22ec72bd163ea99e48c28fa77b4ceb491f019070",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "security.log": "080c87741acaef7f47a325cc30f4790aeb6ec3424ec60560b073eec2f448b1e8",
+        "security-report.json": "b4f0801fd4d8e9001dfb5da744a625708149b765d251102c3af1c0dc8cb6fc70",
+        "security-report.md": "11382883c8fab94731222ea8fc70765532e9f097dab2eca283346386f5faa592"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/010-unify-agent-loop/verification/00-security"
+      ],
+      "started": "2026-11-24T09:17:13Z",
+      "finished": "2026-11-24T09:17:16Z",
+      "exit": 0,
+      "tree": "git:22ec72bd163ea99e48c28fa77b4ceb491f019070",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "security.log": "053ef591832c8d5e40321ad4e7ab36d4d3b49275e2222c3eac8117c6809fb89c",
+        "security-report.json": "f5b8ac65c8fe9ac252e1bdd05a767f22e7d219b8adb44db61c8b9f9cc189302a",
+        "security-report.md": "2eeb5776f79d06a4148a4348a0857f242505d3a1082ac28769df08679dae5a32"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "053ef591832c8d5e40321ad4e7ab36d4d3b49275e2222c3eac8117c6809fb89c",
+    "security-report.json": "f5b8ac65c8fe9ac252e1bdd05a767f22e7d219b8adb44db61c8b9f9cc189302a",
+    "security-report.md": "2eeb5776f79d06a4148a4348a0857f242505d3a1082ac28769df08679dae5a32"
+  }
+}

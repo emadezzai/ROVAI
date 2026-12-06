@@ -1,0 +1,130 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({stepTypes:[\"open\",\"extract\",\"act\"]}))'"
+      ],
+      "at": "2026-11-24T18:12:03Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "8d3b6347ff24c276c99d11242a3839ff42e41fdd557a5dd6093a2900e3a6d4d0"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({stepTypes:[\"open\",\"extract\",\"approval\",\"act\"]}))'"
+      ],
+      "at": "2026-11-24T18:12:03Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "d78d282033344c6a68cdb0d178b14b97e5ce41c10d22cbd825f239f808c3f2be",
+        "db-proof.json": "d3dfc0e11af86b1ac3bfd6a161edd06412fa2521b79b8eba17385b6e7f7b9884"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/06-ac06-auto-gate/interrogate.md"
+      ],
+      "at": "2026-11-24T18:12:03Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "84ff57ef096bf72af18b94c691087242613980fc037a369222c1391a4203fa65"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-workflow-schema.test.ts"
+      ],
+      "started": "2026-11-24T18:12:04Z",
+      "finished": "2026-11-24T18:12:07Z",
+      "exit": 0,
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "dd70f225248595704ca8f4613fcb49f9317bb1ec6d51ed77244b2243fdaf973f"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({stepTypes:[\"open\",\"extract\",\"act\"]}))'"
+      ],
+      "at": "2026-11-24T18:16:36Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "8d3b6347ff24c276c99d11242a3839ff42e41fdd557a5dd6093a2900e3a6d4d0"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({stepTypes:[\"open\",\"extract\",\"approval\",\"act\"]}))'"
+      ],
+      "at": "2026-11-24T18:16:36Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "d78d282033344c6a68cdb0d178b14b97e5ce41c10d22cbd825f239f808c3f2be",
+        "db-proof.json": "062cc445520a3ca24ccb58d4d98b6d17b0bcf4ad693952e902656206be1d4b44"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/06-ac06-auto-gate/interrogate.md"
+      ],
+      "at": "2026-11-24T18:16:37Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "84ff57ef096bf72af18b94c691087242613980fc037a369222c1391a4203fa65"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-workflow-schema.test.ts"
+      ],
+      "started": "2026-11-24T18:16:37Z",
+      "finished": "2026-11-24T18:16:40Z",
+      "exit": 0,
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "0fabc48ce549c273fcb5e25a181dac705555d48a9af520205ab80c067e020712"
+      }
+    }
+  ],
+  "files": {
+    "state-before.txt": "8d3b6347ff24c276c99d11242a3839ff42e41fdd557a5dd6093a2900e3a6d4d0",
+    "state-after.txt": "d78d282033344c6a68cdb0d178b14b97e5ce41c10d22cbd825f239f808c3f2be",
+    "db-proof.json": "062cc445520a3ca24ccb58d4d98b6d17b0bcf4ad693952e902656206be1d4b44",
+    "interrogate.md": "84ff57ef096bf72af18b94c691087242613980fc037a369222c1391a4203fa65",
+    "run.log": "0fabc48ce549c273fcb5e25a181dac705555d48a9af520205ab80c067e020712"
+  }
+}

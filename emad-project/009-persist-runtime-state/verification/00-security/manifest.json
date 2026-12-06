@@ -1,0 +1,52 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/009-persist-runtime-state/verification/00-security"
+      ],
+      "started": "2026-11-24T06:49:13Z",
+      "finished": "2026-11-24T06:49:34Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "e2d5430cf5d22fed59ba3010a1fde70a6f15922c619015fe5b4450e16e5bc5d6",
+        "security-report.json": "b98d37a94c3c66ea7bd2cfd5395701197528c0f1041ce323c9cfa299defd6297",
+        "security-report.md": "4dd8eb455481884acc30ce492cfdea46b695b6525eff213caf3ff23b8446b3f5"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/009-persist-runtime-state/verification/00-security"
+      ],
+      "started": "2026-11-24T06:53:37Z",
+      "finished": "2026-11-24T06:53:57Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "5b9d0204ed0a67624441d324f9a954269b2482bed7ace8f8238ebeb4812847e0",
+        "security-report.json": "5803fbb63c2c4e13a7f60dae8fc44bcfbe9ec8e96327879810c50315574c3c7d",
+        "security-report.md": "ce07a8df194412e8f44283b0ecf4c87d892fc6e8ecbf146123e5db2494bec990"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "5b9d0204ed0a67624441d324f9a954269b2482bed7ace8f8238ebeb4812847e0",
+    "security-report.json": "5803fbb63c2c4e13a7f60dae8fc44bcfbe9ec8e96327879810c50315574c3c7d",
+    "security-report.md": "ce07a8df194412e8f44283b0ecf4c87d892fc6e8ecbf146123e5db2494bec990"
+  }
+}

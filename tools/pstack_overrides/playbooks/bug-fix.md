@@ -1,0 +1,10 @@
+- Create a numbered bug-fix folder via `python3 tools/new_feature.py bug-<slug>` and record the repro, root-cause hypothesis, regression test seam, and verification evidence in `03-execution-log.md` and `03-verification-report.md`.
+- **Video Bug Repro (`emad-watch`):** When the bug report includes a video URL, screen recording, or Loom, automatically invoke `emad-watch` to extract visual keyframes and transcript, present the detailed breakdown to the user, and obtain human confirmation before proceeding to Phase 1.
+- **Mandatory 6-Phase Tight Red-Loop Diagnosis (Merged `diagnosing-bugs`):**
+  1. **Redact Secrets First:** Replace every credential, token, or auth header in logs/outputs with `<REDACTED>`.
+  2. **Phase 1 — Build a Tight Red-Capable Feedback Loop:** Before guessing theories, construct a single fast, deterministic, agent-runnable command (failing test, curl/CLI invocation, headless Playwright script, or trace replay) that reproduces the exact user symptom and goes red.
+  3. **Phase 2 — Reproduce & Minimise:** Shrink inputs, config, and steps one at a time, re-running the loop after each cut until every remaining element is load-bearing.
+  4. **Phase 3 — Hypothesise (3–5 Ranked Falsifiable Predictions):** State `"If <X> is the cause, changing <Y> will make the bug disappear."`
+  5. **Phase 4 — Instrument One Variable at a Time:** Tag every temporary debug log with `[DEBUG-xxxx]` so cleanup is a single grep; for perf regressions, measure baseline timings before bisecting.
+  6. **Phase 5 — Failing Regression Test at the True Seam (`emad-tdd`) + Fix:** Turn the minimal repro into a failing test at the real call-site seam, observe it fail (Red), apply the root-cause fix (`fix-root-causes`), and observe both the seam test and the Phase 1 loop pass (Green).
+  7. **Phase 6 — Cleanup & Post-Mortem:** Remove all `[DEBUG-xxxx]` probes, state the confirmed hypothesis in the commit message, and run the automated `emad-03-action` gate chain (pausing for explicit human **"Okay, push"** confirmation before `git push`).

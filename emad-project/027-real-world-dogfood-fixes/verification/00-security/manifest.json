@@ -1,0 +1,115 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/027-real-world-dogfood-fixes/verification/00-security"
+      ],
+      "started": "2026-12-02T09:25:10Z",
+      "finished": "2026-12-02T09:25:14Z",
+      "exit": 0,
+      "tree": "git:f4d11d534074f47149fe421d2e32057643bf49c8",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "376a1fdc8857b78227ff58f40ec1c6f16e0347ecc6c3fdca4d0164253deb6cae",
+        "security-report.json": "fbe6b0bb3c1def6babd7515ee7b59e76498cb611f3b8261b3fab0aa995b9044a",
+        "security-report.md": "3e813c69be7d255a37e52a3e5e2d583dc1a2e10b8afff825f5a80e904ff18368"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/027-real-world-dogfood-fixes/verification/00-security"
+      ],
+      "started": "2026-12-02T09:25:31Z",
+      "finished": "2026-12-02T09:25:35Z",
+      "exit": 0,
+      "tree": "git:f4d11d534074f47149fe421d2e32057643bf49c8",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "041bcf289ece450cf601809e9c61d404014008265a241262b0bcb554ebc6965a",
+        "security-report.json": "cc9f5307186d4a889511f2b24c8e0fe3c79291fd8fd70c6fbb6f26e4f9848eae",
+        "security-report.md": "1fcc1f15ecdea8ac0a8275cfbc7330791fe852ddfc6127a277652fde93b955fc"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/027-real-world-dogfood-fixes/verification/00-security"
+      ],
+      "started": "2026-12-02T09:26:58Z",
+      "finished": "2026-12-02T09:27:02Z",
+      "exit": 0,
+      "tree": "git:f4d11d534074f47149fe421d2e32057643bf49c8",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "0fdfb0381d6598f503736402178eb74fa6b03029372bde82903af6caa8ff3d64",
+        "security-report.json": "a924a1ea77de028a36004b8fdffc79827589a3b34c0e8aa466f5f869240313de",
+        "security-report.md": "9be42def46ee2458c0c28540460404f766a6cdc50e8203c10148983a6b89b644"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/027-real-world-dogfood-fixes/verification/00-security"
+      ],
+      "started": "2026-12-02T09:27:35Z",
+      "finished": "2026-12-02T09:27:40Z",
+      "exit": 0,
+      "tree": "git:f4d11d534074f47149fe421d2e32057643bf49c8",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "2f2337140b76a7adc0d87c9b40008a446dfe9bea95dc42046392e27cc4beada3",
+        "security-report.json": "75a7b0867ecf181610c10f9e9285732660fd8ae922871e911fc9f46aa2b5e1d2",
+        "security-report.md": "a6eebe3894eb6453fb4dc4356c4ba44859d905af0950e8887753585dfdcfaf6c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/027-real-world-dogfood-fixes/verification/00-security"
+      ],
+      "started": "2026-12-02T09:28:04Z",
+      "finished": "2026-12-02T09:28:07Z",
+      "exit": 0,
+      "tree": "git:f4d11d534074f47149fe421d2e32057643bf49c8",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "85ca5ab037bcfbcb7573103b534927896642bec034a00ecb3e90396baf4c24a6",
+        "security-report.json": "351bbebaf22b5675bfb1a70fc2ce9a1d96aa407296a79b41c6140ceac99cfef6",
+        "security-report.md": "aadc352a873b9e24d6e609487a3f9a3249a0fd25f7748f8c4c5e763af82a86d4"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "85ca5ab037bcfbcb7573103b534927896642bec034a00ecb3e90396baf4c24a6",
+    "security-report.json": "351bbebaf22b5675bfb1a70fc2ce9a1d96aa407296a79b41c6140ceac99cfef6",
+    "security-report.md": "aadc352a873b9e24d6e609487a3f9a3249a0fd25f7748f8c4c5e763af82a86d4"
+  }
+}

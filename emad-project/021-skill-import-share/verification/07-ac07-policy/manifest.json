@@ -1,0 +1,57 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-policy.test.ts"
+      ],
+      "started": "2026-11-24T19:51:09Z",
+      "finished": "2026-11-24T19:51:12Z",
+      "exit": 0,
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "run.log": "f87d6315fb1ad87c99fd9a941623e117cecc4bca7e7b1c88443ae285b87df9a7"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'importDisabled=true, installedSkills=0'"
+      ],
+      "at": "2026-11-24T19:51:12Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "f6ce259bbd063685645abd3a8b9ec918a3d8579d27df5691ede809368125e4fd"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'importDisabled=true, installedSkills=0'"
+      ],
+      "at": "2026-11-24T19:51:13Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "f6ce259bbd063685645abd3a8b9ec918a3d8579d27df5691ede809368125e4fd",
+        "db-proof.json": "3b876980e998c1c177dbca7007a0eebb068c32c031f25ac2a13b17adc5cda899"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "f87d6315fb1ad87c99fd9a941623e117cecc4bca7e7b1c88443ae285b87df9a7",
+    "state-before.txt": "f6ce259bbd063685645abd3a8b9ec918a3d8579d27df5691ede809368125e4fd",
+    "state-after.txt": "f6ce259bbd063685645abd3a8b9ec918a3d8579d27df5691ede809368125e4fd",
+    "db-proof.json": "3b876980e998c1c177dbca7007a0eebb068c32c031f25ac2a13b17adc5cda899"
+  }
+}

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>021 · Skill import and sharing — ROVAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../skills-design-kit/kit.css">
+<style>
+  .drop { border: 1px dashed #C9C3B5; border-radius: 10px; padding: 26px; text-align: center; color: var(--fg-secondary); background: var(--bg-primary); }
+  .perm { display: grid; grid-template-columns: 18px 1fr; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border-subtle); }
+  .perm:last-child { border-bottom: 0; }
+  .perm .i { margin-top: 2px; color: var(--fg-secondary); }
+  .perm.risk .i { color: var(--warning); }
+  .diff { font-family: var(--font-mono); font-size: 11.5px; line-height: 1.7; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--bg-secondary); }
+  .diff div { padding: 0 12px; white-space: pre; }
+  .diff .add { background: var(--success-light); }
+  .diff .del { background: var(--error-light); }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Feature 021</p>
+      <h1 class="page-title">Skill import and sharing</h1>
+      <p class="page-lede">Skills move between people as standard SKILL.md folders. Every import goes through a review screen that states, in plain words, what the skill will be able to do, before it can run.</p>
+      <nav class="page-nav"><a href="../../skills-design-kit/index.html">All skill features</a><a href="../021-skill-import-share-design.md">Design spec</a><a href="../01-interview-decisions.md">Decisions</a></nav>
+    </div>
+    <dl class="page-meta"><dt>Status</dt><dd>DRAFT</dd><dt>Surfaces</dt><dd>Options</dd><dt>Mode</dt><dd>Operate</dd><dt>Depends on</dt><dd>014, 019</dd></dl>
+  </header>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">01</span><h2 class="screen-title">Import</h2>
+      <p class="screen-desc">Three sources, one dialog: a file or folder, a URL to a SKILL.md or .zip, or pasted text.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Empty</b> · choose a source</span>
+        <div class="dialog">
+          <div class="dialog-head"><h3 class="dialog-title">Import skill</h3></div>
+          <div class="dialog-body">
+            <div class="drop"><i class="i i-upload" style="width:20px;height:20px"></i><div style="margin-top:8px;color:var(--fg-primary);font-weight:500">Drop a skill folder, .zip or SKILL.md</div><div style="font-size:12px;margin-top:2px">or <a href="#" style="color:var(--accent-text)">choose files</a></div></div>
+            <div class="hstack" style="margin:16px 0 10px"><div class="divider grow" style="margin:0"></div><span class="faint" style="font-size:11px">or from a link</span><div class="divider grow" style="margin:0"></div></div>
+            <div class="hstack"><div class="input mono grow">https://github.com/acme/skills/tree/main/brand-copy-review</div><button class="btn">Fetch</button></div>
+            <p class="field-help" style="margin:8px 0 0">GitHub folders, raw SKILL.md links and .zip files are supported.</p>
+          </div>
+          <div class="dialog-foot"><button class="btn">Cancel</button><button class="btn btn-primary is-disabled">Review</button></div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Failure / validation</b></span>
+        <div class="stack w-420">
+          <div class="banner err"><i class="i i-alert"></i><div><b>No SKILL.md found.</b> The folder must contain a SKILL.md at its top level.</div><span></span></div>
+          <div class="banner err"><i class="i i-alert"></i><div><b>Couldn't fetch the link (404).</b> Check the URL or download the folder and drop it here.</div><button class="btn btn-sm">Retry</button></div>
+          <div class="banner warn"><i class="i i-alert"></i><div><b>A skill named /brand-copy-review exists.</b> Import as a copy (/brand-copy-review-2) or replace yours.</div><span></span></div>
+          <div class="banner"><i class="i i-lock"></i><div><b>Imports are turned off by your organization.</b> Ask your admin to allow skill imports.</div><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">02</span><h2 class="screen-title">Review before install</h2>
+      <p class="screen-desc">Capabilities are listed from what the skill declares and what its text references. Anything that acts on pages or sends data out is marked and stated as a consequence, not a permission code.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · imported from GitHub</span>
+        <div class="dialog" style="width:580px">
+          <div class="dialog-head"><h3 class="dialog-title">Review "Brand copy review"</h3><p class="muted" style="margin:4px 0 0;font-size:12.5px">Review marketing copy on the page against Acme's voice, banned terms and logo rules.</p></div>
+          <div class="dialog-body">
+            <dl class="kv" style="margin-bottom:14px"><dt>Source</dt><dd class="mono" style="font-size:11.5px">github.com/acme/skills · brand-copy-review @ 3f9c2e1</dd><dt>Files</dt><dd>5 files · 245 KB · no scripts</dd><dt>Runs</dt><dd>When you or the agent choose it</dd></dl>
+            <p class="section-label">This skill will be able to</p>
+            <div class="perm"><i class="i i-doc-text"></i><div><div style="font-weight:500">Read the page you're on</div><div class="muted" style="font-size:12px">Page text and images, only when it runs.</div></div></div>
+            <div class="perm risk"><i class="i i-cursor"></i><div><div style="font-weight:500">Click and type on acme.com pages</div><div class="muted" style="font-size:12px">Uses browser actions. Actions that submit forms ask you first.</div></div></div>
+            <div class="perm risk"><i class="i i-plug"></i><div><div style="font-weight:500">Send data to the Slack MCP server</div><div class="muted" style="font-size:12px">Posts the review to a channel. You don't have this server yet; the step will be skipped until you add it.</div></div></div>
+            <div class="hstack" style="margin-top:12px"><a href="#" class="muted" style="font-size:12px;text-decoration:underline">View SKILL.md and files</a></div>
+          </div>
+          <div class="dialog-foot"><span class="faint grow" style="font-size:12px;align-self:center">Installed skills start disabled for the agent until you run them once.</span><button class="btn">Cancel</button><button class="btn btn-primary">Install</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">03</span><h2 class="screen-title">Share and update</h2>
+      <p class="screen-desc">Sharing writes a standard folder or .zip; nothing is uploaded by ROVAI. Skills imported from a link can check for updates and show a diff before applying.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Share</b> · row menu</span>
+        <div class="menu w-280">
+          <div class="menu-item"><i class="i i-download"></i><div><div class="nm">Export as .zip</div></div><span class="r"></span></div>
+          <div class="menu-item on"><i class="i i-copy"></i><div><div class="nm">Copy SKILL.md</div><div class="ds">Text only, no extra files</div></div><span class="r"></span></div>
+          <div class="menu-item"><i class="i i-folder"></i><div><div class="nm">Save to team folder</div><div class="ds">~/Acme Drive/ROVAI skills</div></div><span class="r"></span></div>
+        </div>
+        <div class="toast" style="margin-top:14px"><i class="i i-sm i-check"></i>SKILL.md copied</div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Update available</b> · diff</span>
+        <div class="card pad w-520 stack">
+          <div class="hstack"><div><div style="font-weight:600">Update for Brand copy review</div><div class="faint mono" style="font-size:11px">3f9c2e1 → a81d07b · 2 files changed</div></div><span class="grow"></span><button class="btn btn-sm">Skip</button><button class="btn btn-sm btn-primary">Apply update</button></div>
+          <div class="diff">
+            <div class="faint">SKILL.md</div>
+            <div>  3. Flag every term listed in references/banned-terms.csv.</div>
+            <div class="del">- 4. Post the review to #marketing.</div>
+            <div class="add">+ 4. Post the review to #brand-review.</div>
+            <div class="add">+ 5. Mention the page owner if a blocking issue exists.</div>
+          </div>
+          <div class="banner warn"><i class="i i-alert"></i><div>This update adds a new capability: <b>mention people in Slack</b>.</div><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

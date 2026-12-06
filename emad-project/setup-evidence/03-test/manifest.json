@@ -1,0 +1,24 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm test"
+      ],
+      "started": "2026-11-23T23:10:57Z",
+      "finished": "2026-11-23T23:12:50Z",
+      "exit": 1,
+      "tree": "git:149e05294ec108c0cfae93dde5fe22ae8088cbea",
+      "head": "6a7f6f62b0f09b9968764e9cbc5ee38d17c33707",
+      "dirty": true,
+      "files": {
+        "run.log": "5eafbab62bdf365f43e4ad8a20372c6cecdb3c660ffeac2947167389c2aace6e"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "5eafbab62bdf365f43e4ad8a20372c6cecdb3c660ffeac2947167389c2aace6e"
+  }
+}

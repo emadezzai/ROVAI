@@ -1,0 +1,72 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/lint-boundaries.test.ts"
+      ],
+      "started": "2026-11-24T00:30:05Z",
+      "finished": "2026-11-24T00:30:09Z",
+      "exit": 1,
+      "tree": "git:8d817633c2630b7eb8592e298a83e516ef1c44c5",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "713693a4ce2d77ed02e2cef88e89d05f591c8c5b763f8e93d30a6329d3062de6"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/lint-boundaries.test.ts"
+      ],
+      "started": "2026-11-24T00:30:31Z",
+      "finished": "2026-11-24T00:30:35Z",
+      "exit": 0,
+      "tree": "git:5ab6549c96d29bd9137518f83fcf1159cb8c4910",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "2fc692d542fb81c2ab645dc99737a772ad127542f7b7e7f8e156af50aa128bc5"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/lint-boundaries.test.ts"
+      ],
+      "started": "2026-11-24T00:36:06Z",
+      "finished": "2026-11-24T00:36:12Z",
+      "exit": 1,
+      "tree": "git:d408f6fb40d686a00f014fce2087ec92a61c420f",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "3ae679a41f55e1a279794ca25fc5b8162f521223ffba0994313272a1d65a274d"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/lint-boundaries.test.ts"
+      ],
+      "started": "2026-11-24T00:36:58Z",
+      "finished": "2026-11-24T00:37:03Z",
+      "exit": 0,
+      "tree": "git:a6f21163a48f6f73e52e83a412e10c2102f77875",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "a864be2ae72e9cfabc0b9025ca3d26c61a822c072e48d8fcc009beb7f88eedf9"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "a864be2ae72e9cfabc0b9025ca3d26c61a822c072e48d8fcc009beb7f88eedf9"
+  }
+}

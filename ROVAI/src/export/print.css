@@ -1,0 +1,484 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900');
+
+/* Print view: a plain document, styled for paper first and the screen second. */
+
+:root {
+  color-scheme: light;
+  --ink: #201515;
+  --muted: #5C4B47;
+  --rule: #EFE5DC;
+  --accent: #FF4F01;
+  --code-bg: #FEF6EC;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #eceef2;
+  color: var(--ink);
+  font-family: 'Cairo', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Naskh Arabic',
+    'Times New Roman', serif;
+  font-size: 12pt;
+  line-height: 1.7;
+}
+
+.print-root {
+  max-width: 190mm;
+  margin: 24px auto;
+  padding: 18mm 16mm;
+  background: #fff;
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.12);
+}
+
+.print-hint {
+  max-width: 190mm;
+  margin: 20px auto 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 10.5pt;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.print-hint button {
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  border: 0;
+  border-radius: 8px;
+  padding: 7px 14px;
+  cursor: pointer;
+}
+
+.doc-title {
+  margin: 0 0 2px;
+  font-size: 21pt;
+  line-height: 1.3;
+}
+
+.doc-meta {
+  color: var(--muted);
+  font-size: 10pt;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rule);
+  word-break: break-all;
+}
+
+.doc h1 { font-size: 18pt; margin: 22px 0 8px; }
+.doc h2 { font-size: 15pt; margin: 20px 0 6px; }
+.doc h3 { font-size: 13pt; margin: 16px 0 6px; }
+.doc p { margin: 0 0 10px; }
+.doc ul, .doc ol { margin: 0 0 12px; padding-inline-start: 22px; }
+.doc li { margin-bottom: 4px; }
+.doc blockquote {
+  margin: 0 0 12px;
+  padding-inline-start: 12px;
+  border-inline-start: 1px solid var(--rule);
+  color: var(--muted);
+}
+.doc code {
+  background: var(--code-bg);
+  border-radius: 4px;
+  padding: 1px 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.9em;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.doc pre {
+  background: var(--code-bg);
+  border: 1px solid #dce0e8;
+  padding: 10px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  direction: ltr;
+  text-align: left;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.doc pre code { background: none; padding: 0; }
+.doc img { max-width: 100%; }
+.doc table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 14px;
+  font-size: 11pt;
+}
+.doc th, .doc td {
+  border: 1px solid #cfd3da;
+  padding: 6px 9px;
+  text-align: start;
+  vertical-align: top;
+}
+.doc th { background: #f3f4f7; font-weight: 700; }
+.doc hr { border: 0; border-top: 1px solid var(--rule); margin: 18px 0; }
+
+.lesson-section {
+  margin: 18px 0;
+  padding: 0 14px 14px;
+  border: 1px solid #d9dde5;
+  border-radius: 10px;
+  background: #fff;
+}
+.lesson-section > h2:first-child {
+  margin: 0 -14px 14px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #d9dde5;
+  border-radius: 9px 9px 0 0;
+  background: #f7f8fa;
+}
+
+.print-frame {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.print-frame-spacer,
+.print-frame-cell {
+  border: 0;
+  padding: 0;
+  vertical-align: top;
+}
+
+.print-frame-spacer {
+  height: 0;
+}
+
+.doc-error { color: #b42318; }
+
+@media print {
+  @page { size: A4; margin: 8mm; }
+  body {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+  }
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    border: 0.45mm solid #cfd4dc;
+    border-radius: 2mm;
+    pointer-events: none;
+    z-index: 9999;
+  }
+  .print-root { margin: 0; padding: 0; max-width: none; box-shadow: none; }
+  .print-hint { display: none; }
+  .print-frame > thead { display: table-header-group; }
+  .print-frame > tfoot { display: table-footer-group; }
+  .print-frame-spacer { height: 7mm; }
+  .print-frame-cell { padding: 0 7mm; }
+  .doc,
+  .conv-export,
+  .turn-card,
+  .turn-card-body {
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+  .doc pre {
+    max-width: 100%;
+    overflow-x: hidden;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .doc h1, .doc h2, .doc h3 { break-after: avoid; }
+  .doc pre, .doc table, .doc blockquote, .mermaid-diagram { break-inside: avoid; }
+  .lesson-section {
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+}
+
+/* ── Rich blocks parity with the sidecar (feature 005 course docs) ── */
+
+/* Exact sidecar parity: Markdown **bold** is the student's yellow marker. */
+.doc strong,
+.doc mark {
+  color: var(--ink);
+  font-weight: 700;
+  background: linear-gradient(to top, rgba(250, 204, 21, 0.45) 0%, rgba(250, 204, 21, 0.45) 38%, transparent 38%);
+  padding: 0 1px;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Quiz cards — question + options, correct answer marked (print: static). */
+.quiz-block {
+  margin: 12px 0;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: #fafbfd;
+  overflow: hidden;
+  break-inside: avoid;
+}
+.quiz-item {
+  padding: 6px 14px 14px;
+}
+.quiz-item + .quiz-item {
+  border-top: 1px solid var(--rule);
+}
+.quiz-q {
+  font-weight: 700;
+  font-size: 11.5pt;
+  margin: 10px 0 8px;
+}
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.quiz-opt {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: #fff;
+  font-size: 10.5pt;
+}
+.quiz-opt.correct {
+  border-color: #16a34a;
+  background: rgba(22, 163, 74, 0.08);
+}
+.quiz-letter {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #eef0f4;
+  font-size: 9pt;
+  font-weight: 700;
+}
+.quiz-opt.correct .quiz-letter {
+  background: #16a34a;
+  color: #fff;
+}
+.quiz-exp {
+  margin-top: 8px;
+  font-size: 9.5pt;
+  color: var(--muted);
+}
+
+/* Mermaid flowcharts are rendered to SVG before the print dialog opens. */
+.mermaid-diagram {
+  direction: ltr;
+  margin: 14px 0 18px;
+  padding: 12px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  overflow: hidden;
+  break-inside: avoid;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.mermaid-diagram svg {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+.mermaid-fallback {
+  direction: ltr;
+  text-align: left;
+  border: 1px dashed #c7cbd3;
+}
+
+/* ── Structured Conversation PDF Export (028) ── */
+
+.conv-export {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.conv-header {
+  border: 1.5px solid #cfd5e2;
+  border-top: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 14px 18px;
+  background: #f8f9fc;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.conv-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.conv-brand-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 9pt;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.conv-count-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #eef0f6;
+  border: 1px solid #d5dae5;
+  color: #374151;
+  font-size: 9pt;
+  font-weight: 600;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.conv-title {
+  margin: 0 0 6px;
+  font-size: 18pt;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.conv-meta-row {
+  font-size: 9.5pt;
+  color: var(--muted);
+}
+
+.conv-meta-url {
+  margin-top: 4px;
+  font-size: 8.5pt;
+  color: var(--muted);
+  word-break: break-all;
+}
+
+.conv-turns {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.turn-card {
+  border: 1px solid #d5d9e2;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.turn-card--user {
+  border-color: #d6ccff;
+  border-inline-start: 4px solid var(--accent);
+}
+
+.turn-card--assistant {
+  border-color: #d5d9e2;
+  border-inline-start: 4px solid #64748b;
+}
+
+.turn-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 14px;
+  border-bottom: 1px solid #e5e8ef;
+  background: #f6f7fa;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.turn-card--user .turn-card-head {
+  background: #f4f1ff;
+  border-bottom-color: #e4dcff;
+}
+
+.turn-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 10px;
+  border-radius: 999px;
+  font-size: 9pt;
+  font-weight: 700;
+}
+
+.turn-badge--user {
+  background: #ede9fe;
+  color: #4c1d95;
+}
+
+.turn-badge--assistant {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.turn-meta-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 8.5pt;
+  color: var(--muted);
+}
+
+.turn-index {
+  font-weight: 600;
+}
+
+.turn-card-body {
+  padding: 12px 16px;
+}
+
+.turn-card-body > :first-child {
+  margin-top: 0;
+}
+
+.turn-card-body > :last-child {
+  margin-bottom: 0;
+}
+
+.conv-footer {
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+  text-align: center;
+  font-size: 9pt;
+  color: var(--muted);
+}
+
+@media print {
+  .conv-header {
+    break-inside: avoid;
+  }
+  .turn-card {
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .turn-card-head {
+    break-after: avoid;
+  }
+}

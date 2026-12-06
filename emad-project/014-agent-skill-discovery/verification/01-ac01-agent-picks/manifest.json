@@ -1,0 +1,79 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && SCREENSHOT_DIR=/tmp/rovai-014-shots PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/014-agent-skill-discovery/verification/01-ac01-agent-picks/playwright-report.json npx playwright test --reporter=json tests/integration/skills-agent-picks.test.ts"
+      ],
+      "started": "2026-11-24T16:53:11Z",
+      "finished": "2026-11-24T16:53:26Z",
+      "exit": 0,
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "495f15ac13baff80eca46ba5583b350995a08fcb0830de5053f1f726fa776b37",
+        "playwright-report.json": "9febb44f2a2f6720ed400bffa8c9cab4f035318c7514e3c2256e158a7cf2b73e"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/01-ac01-agent-picks/screenshot.png",
+        "emad-project/014-agent-skill-discovery/verification/01-ac01-agent-picks/playwright-report.json",
+        "emad-project/014-agent-skill-discovery/verification/01-ac01-agent-picks/interrogate.md"
+      ],
+      "at": "2026-11-24T16:53:26Z",
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "86e7a51128bc013a4496829e85a16f937f46d87927c73d95bb904282e40c6577",
+        "playwright-report.json": "9febb44f2a2f6720ed400bffa8c9cab4f035318c7514e3c2256e158a7cf2b73e",
+        "interrogate.md": "087b5f72034607b8eae203d661b511d51c8c338ca1e5cb7544befc18a900872b"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && SCREENSHOT_DIR=/tmp/rovai-014-shots PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/014-agent-skill-discovery/verification/01-ac01-agent-picks/playwright-report.json npx playwright test --reporter=json tests/integration/skills-agent-picks.test.ts"
+      ],
+      "started": "2026-11-24T16:55:53Z",
+      "finished": "2026-11-24T16:56:09Z",
+      "exit": 0,
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "ba56b3341e747b528beca6852a7fa204cf875fc4389d7f5ecab4cdf666d002ba",
+        "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/01-ac01-agent-picks/screenshot.png",
+        "emad-project/014-agent-skill-discovery/verification/01-ac01-agent-picks/playwright-report.json",
+        "emad-project/014-agent-skill-discovery/verification/01-ac01-agent-picks/interrogate.md"
+      ],
+      "at": "2026-11-24T16:56:10Z",
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "41bf51c08b23778aa59d3ae5add735b73f71500dcfe10b2dadd309be70c9cf7c",
+        "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087",
+        "interrogate.md": "087b5f72034607b8eae203d661b511d51c8c338ca1e5cb7544befc18a900872b"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "ba56b3341e747b528beca6852a7fa204cf875fc4389d7f5ecab4cdf666d002ba",
+    "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087",
+    "screenshot.png": "41bf51c08b23778aa59d3ae5add735b73f71500dcfe10b2dadd309be70c9cf7c",
+    "interrogate.md": "087b5f72034607b8eae203d661b511d51c8c338ca1e5cb7544befc18a900872b"
+  }
+}

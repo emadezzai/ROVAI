@@ -1,0 +1,70 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/skill-attribution.test.tsx"
+      ],
+      "started": "2026-11-24T16:53:54Z",
+      "finished": "2026-11-24T16:53:57Z",
+      "exit": 0,
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "3f5953cf89a30cf00b487edb65a1047c7b6e1dfc1cc4fc78767b34ad18d5464b"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/06-ac06-removed/screenshot.png"
+      ],
+      "at": "2026-11-24T16:53:57Z",
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "c27cc4bc3b9c93fd00d113fcecbdb6b0ba556aa1f186133fde120e984e9cdce4"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/06-ac06-removed/screenshot.png",
+        "emad-project/014-agent-skill-discovery/verification/06-ac06-removed/playwright-report.json"
+      ],
+      "at": "2026-11-24T16:56:13Z",
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "5244582dbc2ed8eba8eb23c44674b2c28fe6e223494b9c20fdb1d12a62d84bf0",
+        "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/skill-attribution.test.tsx"
+      ],
+      "started": "2026-11-24T16:57:30Z",
+      "finished": "2026-11-24T16:57:32Z",
+      "exit": 0,
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "421cb595efa13ae03ea73fe8cc961369e666f262a4ba8bb8fc722b1f981ac792"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "421cb595efa13ae03ea73fe8cc961369e666f262a4ba8bb8fc722b1f981ac792",
+    "screenshot.png": "5244582dbc2ed8eba8eb23c44674b2c28fe6e223494b9c20fdb1d12a62d84bf0",
+    "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087"
+  }
+}

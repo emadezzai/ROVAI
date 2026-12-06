@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/env-example.test.ts"
+      ],
+      "started": "2026-11-24T00:39:35Z",
+      "finished": "2026-11-24T00:39:38Z",
+      "exit": 1,
+      "tree": "git:17f715f879b254a303f1f1cb0c8890bc984e87fb",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "52dc74a703108eaf8f8281130e4b427cb88613af3209ab49d25dc257f0a425ad"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/env-example.test.ts"
+      ],
+      "started": "2026-11-24T00:40:44Z",
+      "finished": "2026-11-24T00:40:48Z",
+      "exit": 0,
+      "tree": "git:01362cb75be42fd9e6745948eaad0c42cdc11884",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "b88408cc07cd8954c1e2800e1e00b89d0733b036a604504cbb4dbf52a40f5387"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "b88408cc07cd8954c1e2800e1e00b89d0733b036a604504cbb4dbf52a40f5387"
+  }
+}

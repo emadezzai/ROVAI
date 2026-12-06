@@ -1,0 +1,149 @@
+{
+  "manifest_version": 3,
+  "name": "ROVAI",
+  "version": "0.0.1",
+  "description": "ROVAI, an AI-powered web assistant (powered by MiniMax-M3)",
+  "permissions": [
+    "activeTab",
+    "alarms",
+    "bookmarks",
+    "browsingData",
+    "clipboardWrite",
+    "contextMenus",
+    "cookies",
+    "debugger",
+    "downloads",
+    "downloads.ui",
+    "geolocation",
+    "history",
+    "identity",
+    "notifications",
+    "offscreen",
+    "scripting",
+    "sessions",
+    "sidePanel",
+    "storage",
+    "tabGroups",
+    "tabs",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "file://*/*"
+  ],
+  "background": {
+    "service_worker": "src/background/sw.ts",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "src/options/options.html",
+    "open_in_tab": true
+  },
+  "storage": {
+    "managed_schema": "managed_schema.json"
+  },
+  "action": {
+    "default_title": "Ask ROVAI"
+  },
+  "chrome_url_overrides": {
+    "newtab": "src/ntp/index.html"
+  },
+  "omnibox": {
+    "keyword": "rovai"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "exclude_matches": [
+        "http://localhost:*/sidecar*"
+      ],
+      "js": ["src/content/content.ts"],
+      "css": [
+        "src/content/content.css",
+        "src/inline/popover.css",
+        "src/overlay/styles/overlay.css"
+      ],
+      "run_at": "document_start",
+      "world": "ISOLATED"
+    },
+    {
+      "matches": ["<all_urls>"],
+      "exclude_matches": [
+        "http://localhost:*/sidecar*"
+      ],
+      "js": ["src/content/events.ts"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "world": "ISOLATED"
+    },
+    {
+      "matches": ["*://docs.google.com/document/*"],
+      "js": ["src/content/gdocs-main.ts"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["src/overlay/*", "src/inline/*"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "open-sidecar": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Open AI side panel"
+    },
+    "ask-quick": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+U",
+        "mac": "Command+Shift+U"
+      },
+      "description": "Quick ask about current page"
+    },
+    "inline-assistant": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K",
+        "mac": "Command+Shift+K"
+      },
+      "description": "Inline assistant"
+    },
+    "toggle-voice": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+L",
+        "mac": "Command+Shift+L"
+      },
+      "description": "Toggle voice assistant"
+    },
+    "summarize-page": {
+      "description": "Summarize the current page in the side panel"
+    },
+    "screenshot-region": {
+      "description": "Capture a region of the page as a screenshot"
+    },
+    "new-chat": {
+      "description": "Start a new conversation"
+    },
+    "read-page": {
+      "description": "Read the current page aloud"
+    },
+    "skill-slot-1": {
+      "description": "Run pinned skill shortcut slot 1"
+    },
+    "skill-slot-2": {
+      "description": "Run pinned skill shortcut slot 2"
+    },
+    "skill-slot-3": {
+      "description": "Run pinned skill shortcut slot 3"
+    }
+  }
+}

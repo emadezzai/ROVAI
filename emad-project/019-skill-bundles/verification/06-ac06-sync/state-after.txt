@@ -1,0 +1,1 @@
+skills sync folder: [brand-copy-review/SKILL.md, brand-copy-review/references/banned-terms.csv, legacy.json]

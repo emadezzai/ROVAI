@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-02-plan for this stage of the Emad project workflow."
+  display_name: "02 · Emad Plan"
+  short_description: "Architecture, DB Migration Safety, Verification Plan & Task Cards"

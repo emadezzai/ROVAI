@@ -1,0 +1,72 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/020-skill-structured-output/verification/01-ac01-table/screenshot.png",
+        "emad-project/020-skill-structured-output/verification/01-ac01-table/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:25:45Z",
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "309314a3acd6c13e6025af51958195e374aa0339b267f30995fa42d5a1f705b9",
+        "playwright-report.json": "3c0bbcc78e2372d10c3e571a71c687a8dec2400f096155f44ad2c2e27b5ac831"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/skills-output.test.ts --reporter=list"
+      ],
+      "started": "2026-11-24T18:25:46Z",
+      "finished": "2026-11-24T18:25:53Z",
+      "exit": 0,
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "7c03e3774885a81de5b21525ac4252101dfc70d1337ac2581761d3ef746bff40"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/020-skill-structured-output/verification/01-ac01-table/screenshot.png",
+        "emad-project/020-skill-structured-output/verification/01-ac01-table/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:27:33Z",
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "de0cdd1082b95edea543497b456045fb1b1ada531ad42a7b09b6599a27039b7a",
+        "playwright-report.json": "239d1507773d55c204957bb24036136ebbb96c183fce0674544949f19cb80788"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/skills-output.test.ts --reporter=list"
+      ],
+      "started": "2026-11-24T18:27:34Z",
+      "finished": "2026-11-24T18:27:41Z",
+      "exit": 0,
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "f9e71177e14b338467547a803ee9bff3d64583b58300bf22e7dfc2c07612320e"
+      }
+    }
+  ],
+  "files": {
+    "screenshot.png": "de0cdd1082b95edea543497b456045fb1b1ada531ad42a7b09b6599a27039b7a",
+    "playwright-report.json": "239d1507773d55c204957bb24036136ebbb96c183fce0674544949f19cb80788",
+    "run.log": "f9e71177e14b338467547a803ee9bff3d64583b58300bf22e7dfc2c07612320e"
+  }
+}

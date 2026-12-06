@@ -1,0 +1,54 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/023-skill-run-history/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T20:35:18Z",
+      "finished": "2026-11-24T20:35:22Z",
+      "exit": 0,
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "security.log": "c63e963e0e2fe1168650a6ab4e3436dd84680569b5f16545e903a67e90874ac8",
+        "security-report.json": "c6a45b030bfe32075d52ab21d3ee7cd93f1582b5902a8473966e6db2de58449c",
+        "security-report.md": "ea6bbfd4cf9c1243b5e32910a00d4d50d17957b1b81fc6c61a31db41533faade"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/023-skill-run-history/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T20:36:02Z",
+      "finished": "2026-11-24T20:36:10Z",
+      "exit": 0,
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "security.log": "d85e85382e0fb74a041e8d98484640440d013b99cb95aa51b68b0fc84ca28088",
+        "security-report.json": "ad8829cbda9627960ac07a0bd4a42364d6063a75fa956a54873468d47a56ef85",
+        "security-report.md": "ec73b69532c416a02c4232dab034c2a27891244f3f0362e02b0e6a7013eee6f8"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "d85e85382e0fb74a041e8d98484640440d013b99cb95aa51b68b0fc84ca28088",
+    "security-report.json": "ad8829cbda9627960ac07a0bd4a42364d6063a75fa956a54873468d47a56ef85",
+    "security-report.md": "ec73b69532c416a02c4232dab034c2a27891244f3f0362e02b0e6a7013eee6f8"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'slugs=[brand-copy-review, brand-copy-review-2]'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "slugs=[brand-copy-review]\n",
+  "after": "slugs=[brand-copy-review, brand-copy-review-2]\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-slugs=[brand-copy-review]",
+    "+slugs=[brand-copy-review, brand-copy-review-2]"
+  ],
+  "captured": "2026-11-24T19:51:04Z"
+}

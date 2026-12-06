@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-how for this stage of the Emad project workflow."
+  display_name: "Emad How"
+  short_description: "Explain and teach how a subsystem works before changing it"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,24 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/sw-sender.test.ts"
+      ],
+      "started": "2026-11-24T00:26:37Z",
+      "finished": "2026-11-24T00:26:40Z",
+      "exit": 0,
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "561868aef3ed3c1dc957de8d65c6f9badb60a611469618da9030a4f9d7ff1306"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "561868aef3ed3c1dc957de8d65c6f9badb60a611469618da9030a4f9d7ff1306"
+  }
+}

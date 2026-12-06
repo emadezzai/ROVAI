@@ -1,0 +1,76 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/022-skill-mcp-binding/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T17:55:55Z",
+      "finished": "2026-11-24T17:55:58Z",
+      "exit": 0,
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "security.log": "736db48bd6b0868445b9c9e575e36865c3c74178f056919a687f0dba18681036",
+        "security-report.json": "ff809a1d0c0900c89fa1929ff547d35a8a1b85ab688df1cdebe5250e67d1e5f6",
+        "security-report.md": "26428812149e3495d4ee77916534f4da56cab1fd43af8bc18ba878a086da623a"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/022-skill-mcp-binding/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T17:56:09Z",
+      "finished": "2026-11-24T17:56:12Z",
+      "exit": 0,
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "security.log": "6135f305680ca3815e322625a14bcb3f3ebdbf145b5836b3e4cfc9ab49154b9c",
+        "security-report.json": "f1daeafbea54212344f510c7c6ef3b573dc89ca13fd89a42b0f20a6ed9a54c51",
+        "security-report.md": "8ca1ed8c2306aafcb3600678b1c4e41255e3799203d945a47b37cf9e5627646f"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/022-skill-mcp-binding/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T17:56:31Z",
+      "finished": "2026-11-24T17:56:34Z",
+      "exit": 0,
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "security.log": "2b8bd35f46d55810c5519cd06da36a47ea96eaea52e3347c711fc12fb2be4607",
+        "security-report.json": "f1daeafbea54212344f510c7c6ef3b573dc89ca13fd89a42b0f20a6ed9a54c51",
+        "security-report.md": "8ca1ed8c2306aafcb3600678b1c4e41255e3799203d945a47b37cf9e5627646f"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "2b8bd35f46d55810c5519cd06da36a47ea96eaea52e3347c711fc12fb2be4607",
+    "security-report.json": "f1daeafbea54212344f510c7c6ef3b573dc89ca13fd89a42b0f20a6ed9a54c51",
+    "security-report.md": "8ca1ed8c2306aafcb3600678b1c4e41255e3799203d945a47b37cf9e5627646f"
+  }
+}

@@ -1,0 +1,1 @@
+- Transcript access follows the harness mapping. The durable trail in Emad is `emad-project/INDEX.md`, the feature folder and `03-execution-log.md`; read them before any transcript.

@@ -1,0 +1,20 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo",
+    "skills sync folder: [brand-copy-review/SKILL.md, brand-copy-review/references/banned-terms.csv, legacy.json]"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "skills sync folder: []\n",
+  "after": "skills sync folder: [brand-copy-review/SKILL.md, brand-copy-review/references/banned-terms.csv, legacy.json]\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-skills sync folder: []",
+    "+skills sync folder: [brand-copy-review/SKILL.md, brand-copy-review/references/banned-terms.csv, legacy.json]"
+  ],
+  "captured": "2026-11-24T17:40:27Z"
+}

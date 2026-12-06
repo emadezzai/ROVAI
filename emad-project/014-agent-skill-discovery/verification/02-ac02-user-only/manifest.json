@@ -1,0 +1,73 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/skills.test.ts"
+      ],
+      "started": "2026-11-24T16:53:40Z",
+      "finished": "2026-11-24T16:53:43Z",
+      "exit": 0,
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "56edc2390d2bd589fa6bb3a0082769b6330cf26d58cb471fce10202d624b2859"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/02-ac02-user-only/interrogate.md"
+      ],
+      "at": "2026-11-24T16:53:43Z",
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "385f43261458d78e902e8a1fe4fd730f1d373f1701fae30eb5265a28846d2d50"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/02-ac02-user-only/screenshot.png",
+        "emad-project/014-agent-skill-discovery/verification/02-ac02-user-only/playwright-report.json",
+        "emad-project/014-agent-skill-discovery/verification/02-ac02-user-only/interrogate.md"
+      ],
+      "at": "2026-11-24T16:56:10Z",
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "87e9bd05e78dc7b0c1ee1314e3cd70aef898c3b79a92afea4a059bc834348075",
+        "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087",
+        "interrogate.md": "385f43261458d78e902e8a1fe4fd730f1d373f1701fae30eb5265a28846d2d50"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/skills.test.ts"
+      ],
+      "started": "2026-11-24T16:57:19Z",
+      "finished": "2026-11-24T16:57:23Z",
+      "exit": 0,
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "d335dcd2603efa83b42aefbbdd93974ae488e4dff0c4f9011ac6bf3ff551d5ea"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "d335dcd2603efa83b42aefbbdd93974ae488e4dff0c4f9011ac6bf3ff551d5ea",
+    "interrogate.md": "385f43261458d78e902e8a1fe4fd730f1d373f1701fae30eb5265a28846d2d50",
+    "screenshot.png": "87e9bd05e78dc7b0c1ee1314e3cd70aef898c3b79a92afea4a059bc834348075",
+    "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087"
+  }
+}

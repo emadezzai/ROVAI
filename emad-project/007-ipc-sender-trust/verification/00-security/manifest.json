@@ -1,0 +1,73 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/007-ipc-sender-trust/verification/00-security"
+      ],
+      "started": "2026-11-24T06:48:37Z",
+      "finished": "2026-11-24T06:48:55Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "2154f9de110acfd0736c1d4d8bb16a39b480c7cc28bd70ee03c08fe1c97fbeb3",
+        "security-report.json": "076736d4151b280708d0b2f2c8c6abdccfe5267cdd16282c497195b9bfb6beb9",
+        "security-report.md": "af6e88fa3ae339b728775e01ed16f3e6358ad1ced5cda6be8fe09d0d5365eb24"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/007-ipc-sender-trust/verification/00-security"
+      ],
+      "started": "2026-11-24T06:52:53Z",
+      "finished": "2026-11-24T06:53:15Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "5ab331efc4cce41da18170becdab5d395f12641ed8b00f43bc190ecec6130e92",
+        "security-report.json": "89ce6292e47ddd01dcb46630005eadc228eb2764c180af7992180373db2f8f9a",
+        "security-report.md": "dff36238d10d9c05610a6808126d94c9c5a40532f3eca33e786094e970ab8e33"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/007-ipc-sender-trust/verification/00-security"
+      ],
+      "started": "2026-11-24T06:55:37Z",
+      "finished": "2026-11-24T06:55:59Z",
+      "exit": 1,
+      "tree": "git:c28e3016d2265544a46eb2d91c76f65d29f75664",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "security.log": "afb5583a52d750bbd540a580149c943ba362479dd82e58c0bbf8899c736d7add",
+        "security-report.json": "673ed6f79e1674e519bc0fe9b66350e20263500f266f7db76d84ff6a84f1962f",
+        "security-report.md": "4c862f9e983e3e226b57e924c6672767e0f510745975ffaef8783320096d3dae"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "afb5583a52d750bbd540a580149c943ba362479dd82e58c0bbf8899c736d7add",
+    "security-report.json": "673ed6f79e1674e519bc0fe9b66350e20263500f266f7db76d84ff6a84f1962f",
+    "security-report.md": "4c862f9e983e3e226b57e924c6672767e0f510745975ffaef8783320096d3dae"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({columnsSaved:[\"product\",\"price\",\"tier\"]}))'"
+      ],
+      "at": "2026-11-24T18:26:11Z",
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "0b34d2a73fee3fc24ac1f050f4c318d81da87e7d8254a2455ad42d1636c071b0"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({columnsSaved:[\"product\",\"price\",\"tier\"]}))'"
+      ],
+      "at": "2026-11-24T18:26:11Z",
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "0b34d2a73fee3fc24ac1f050f4c318d81da87e7d8254a2455ad42d1636c071b0",
+        "db-proof.json": "e0db4a715d8ffa0bc48cd34330d034a52ab0d6802997d1cbbdfce4dd544f5392"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/020-skill-structured-output/verification/06-ac06-columns/screenshot.png",
+        "emad-project/020-skill-structured-output/verification/06-ac06-columns/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:26:11Z",
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "07164aa115f7df08d5e703d4011bba624a6b9fe9075fcc3a0291845ece20ec3f",
+        "playwright-report.json": "3c0bbcc78e2372d10c3e571a71c687a8dec2400f096155f44ad2c2e27b5ac831"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-settings.test.tsx && npm run typecheck && npm run lint"
+      ],
+      "started": "2026-11-24T18:26:12Z",
+      "finished": "2026-11-24T18:26:41Z",
+      "exit": 0,
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "1961ecb763583dc15494bf7f641ca9af8538b8f5f2d52717910d89618d352931"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "node -e 'console.log(JSON.stringify({columnsSaved:[\"product\",\"price\",\"tier\"]}))'"
+      ],
+      "at": "2026-11-24T18:28:00Z",
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "0b34d2a73fee3fc24ac1f050f4c318d81da87e7d8254a2455ad42d1636c071b0"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "node -e 'console.log(JSON.stringify({columnsSaved:[\"product\",\"price\",\"tier\"]}))'"
+      ],
+      "at": "2026-11-24T18:28:01Z",
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "0b34d2a73fee3fc24ac1f050f4c318d81da87e7d8254a2455ad42d1636c071b0",
+        "db-proof.json": "aaba2f3c57522ab6b7fd7000ee380338461215668bef5f8f61f6a463804f67a3"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/020-skill-structured-output/verification/06-ac06-columns/screenshot.png",
+        "emad-project/020-skill-structured-output/verification/06-ac06-columns/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:28:01Z",
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "07164aa115f7df08d5e703d4011bba624a6b9fe9075fcc3a0291845ece20ec3f",
+        "playwright-report.json": "239d1507773d55c204957bb24036136ebbb96c183fce0674544949f19cb80788"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-settings.test.tsx && npm run typecheck && npm run lint"
+      ],
+      "started": "2026-11-24T18:28:02Z",
+      "finished": "2026-11-24T18:28:26Z",
+      "exit": 0,
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "35e1f2f8cdf727b6deafe3f865d673a5d97bfb964f3fba7f73b9316fc38c2d9b"
+      }
+    }
+  ],
+  "files": {
+    "state-before.txt": "0b34d2a73fee3fc24ac1f050f4c318d81da87e7d8254a2455ad42d1636c071b0",
+    "state-after.txt": "0b34d2a73fee3fc24ac1f050f4c318d81da87e7d8254a2455ad42d1636c071b0",
+    "db-proof.json": "aaba2f3c57522ab6b7fd7000ee380338461215668bef5f8f61f6a463804f67a3",
+    "screenshot.png": "07164aa115f7df08d5e703d4011bba624a6b9fe9075fcc3a0291845ece20ec3f",
+    "playwright-report.json": "239d1507773d55c204957bb24036136ebbb96c183fce0674544949f19cb80788",
+    "run.log": "35e1f2f8cdf727b6deafe3f865d673a5d97bfb964f3fba7f73b9316fc38c2d9b"
+  }
+}

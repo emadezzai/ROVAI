@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+  /* ROVAI Axolotl Light — warm cream canvas, espresso ink, vibrant flame-orange & coral-peach */
+  --bg-primary: #FFFEFB;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #FEF6EC;
+  --fg-primary: #201515;
+  --fg-secondary: #5C4B47;
+  --fg-tertiary: #8E7B76;
+  --border: #EFE5DC;
+  --border-subtle: #F7EFE7;
+  --grid-line: rgba(255, 79, 1, 0.045);
+
+  /* Axolotl Flame Orange & Coral Peach */
+  --accent: #FF4F01;
+  --accent-hover: #E04300;
+  --accent-soft: #FF8A66;
+  --accent-light: #FFF0E8;
+  --accent-glow: rgba(255, 79, 1, 0.18);
+  --accent-text: #D94100;
+  --accent-gradient: linear-gradient(135deg, #FF5F14 0%, #FF4F01 55%, #FF8A66 100%);
+
+  /* Warm highlighter sweep for emphasis */
+  --mark: #FFE2CC;
+
+  --error: #D63B2F;
+  --error-light: #FDEDEB;
+  --success: #168C58;
+  --success-light: #E7F6EE;
+  --warning: #C97A0A;
+  --warning-light: #FEF3DF;
+  --danger: #D63B2F;
+
+  --user-bubble: #FFF7F2;
+  --assistant-bubble: transparent;
+  --code-bg: #201515;
+  --code-fg: #FEF6EC;
+
+  /* Typography — crisp geometric Latin + expressive modern Arabic */
+  --font-sans: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Cairo', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-serif: var(--font-display);
+  --font-mono: 'JetBrains Mono', ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+
+  /* Friendly sculpted corners matching the axolotl personality */
+  --radius-xs: 5px;
+  --radius-sm: 8px;
+  --radius-md: 11px;
+  --radius-lg: 15px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Warm, tactile elevation shadows */
+  --shadow-sm: 0 1px 2px rgba(32, 21, 21, 0.05), 0 1px 1px rgba(255, 79, 1, 0.03);
+  --shadow-md: 0 6px 18px rgba(32, 21, 21, 0.08), 0 2px 6px rgba(255, 79, 1, 0.05);
+  --shadow-lg: 0 16px 38px rgba(32, 21, 21, 0.13), 0 4px 12px rgba(255, 79, 1, 0.07);
+  --shadow-composer: 0 4px 18px rgba(32, 21, 21, 0.06), 0 0 0 1px rgba(255, 79, 1, 0.06);
+}
+
+[data-theme="dark"] {
+  /* ROVAI Axolotl Dark — deep volcanic espresso, warm cream text, glowing ember coral */
+  --bg-primary: #14100F;
+  --bg-secondary: #1D1715;
+  --bg-tertiary: #28201D;
+  --fg-primary: #FEF6EC;
+  --fg-secondary: #B8A9A2;
+  --fg-tertiary: #85766F;
+  --border: #332824;
+  --border-subtle: #241C19;
+  --grid-line: rgba(255, 138, 102, 0.055);
+
+  --accent: #FF6B2B;
+  --accent-hover: #FF8A66;
+  --accent-soft: #FF9E75;
+  --accent-light: rgba(255, 79, 1, 0.18);
+  --accent-glow: rgba(255, 107, 43, 0.28);
+  --accent-text: #FF9E75;
+  --accent-gradient: linear-gradient(135deg, #FF6B2B 0%, #FF4F01 55%, #FF8A66 100%);
+
+  --mark: rgba(255, 138, 102, 0.24);
+
+  --error: #F06D63;
+  --error-light: rgba(240, 109, 99, 0.15);
+  --success: #4CC38A;
+  --success-light: rgba(76, 195, 138, 0.15);
+  --warning: #F0AE43;
+  --warning-light: rgba(240, 174, 67, 0.15);
+  --danger: #F06D63;
+
+  --user-bubble: #28201D;
+  --assistant-bubble: transparent;
+  --code-bg: #0D0A09;
+  --code-fg: #FEF6EC;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.42);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.58);
+  --shadow-composer: 0 4px 20px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 107, 43, 0.14);
+}

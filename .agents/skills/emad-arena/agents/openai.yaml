@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-arena for this stage of the Emad project workflow."
+  display_name: "Emad Arena"
+  short_description: "Parallel attempts, pick a base, graft the best parts"
+policy:
+  allow_implicit_invocation: false

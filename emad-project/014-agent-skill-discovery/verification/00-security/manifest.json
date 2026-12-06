@@ -1,0 +1,76 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/014-agent-skill-discovery/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T16:57:00Z",
+      "finished": "2026-11-24T16:57:04Z",
+      "exit": 0,
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "security.log": "20bb1daae52bbbe58e0f6c96ad56c1c328a416777052d8dca8be9a57d57a98a9",
+        "security-report.json": "52eeb2c604b65699eeeee547d6fd793302516c3354c1654b660023fce77ff297",
+        "security-report.md": "72760f4ef666ebbeb7558057a6d9b56ba75173fecc61ee56cda93043d7c61cfc"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/014-agent-skill-discovery/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T16:58:06Z",
+      "finished": "2026-11-24T16:58:11Z",
+      "exit": 0,
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "security.log": "2ed41624b6dd79dfed87f3ce2e221202e32f6dc75625618c63509bd4f2670979",
+        "security-report.json": "6aa0c0fc33c1750792366bd1798955084c4eb921aaba72f7a7d1c5eb2deecdb9",
+        "security-report.md": "c4fbbb3f37c57a8b4be38ddd276ef486d19dd504efc1b39584ae7ee84a770b89"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/014-agent-skill-discovery/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T16:58:53Z",
+      "finished": "2026-11-24T16:58:56Z",
+      "exit": 0,
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "security.log": "36da44a32380c0b96328ccbfcdc45a10fd80bb90dd2ba26c19af0cd57ec14853",
+        "security-report.json": "b1208d7438e5633cdfb55c1e206205abcf2126bd77af2735390a351d3421ee07",
+        "security-report.md": "92a249cac77c3649adca1d1a9aa7a305641e62933ee657ac09aae2ced9bd99fc"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "36da44a32380c0b96328ccbfcdc45a10fd80bb90dd2ba26c19af0cd57ec14853",
+    "security-report.json": "b1208d7438e5633cdfb55c1e206205abcf2126bd77af2735390a351d3421ee07",
+    "security-report.md": "92a249cac77c3649adca1d1a9aa7a305641e62933ee657ac09aae2ced9bd99fc"
+  }
+}

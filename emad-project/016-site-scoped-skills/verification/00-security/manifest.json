@@ -1,0 +1,98 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/016-site-scoped-skills/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T17:13:06Z",
+      "finished": "2026-11-24T17:13:09Z",
+      "exit": 0,
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "security.log": "ca15539aced79dfc81efd9a3b00da4c818980d4ec70e1ad26047813928ad192f",
+        "security-report.json": "41ffc99395d29a850a132d2e268d2a3abcaf3fe6c855feefe5a9de00dc0a710b",
+        "security-report.md": "a94ef4017f0d5c62c8f7859be9fdadb2bcf45a2dcc8a15189e6a1d503062341b"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/016-site-scoped-skills/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T17:13:17Z",
+      "finished": "2026-11-24T17:13:20Z",
+      "exit": 0,
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "security.log": "c6103a4047b111cbed92d14178d139cec1dc30ce22342d28cfd725f4451a6d2f",
+        "security-report.json": "081140fd15b1d08ad01242121ead047f1cef37f420935b08d4663afa505ac686",
+        "security-report.md": "23333c9b1aaeeef4df8b2de77f51588e4b63475c058f542415b5c5d3e9e18149"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/016-site-scoped-skills/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T17:13:41Z",
+      "finished": "2026-11-24T17:13:43Z",
+      "exit": 0,
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "security.log": "24830cc5a835285607982bc5eb493ef920ec526e993c01c9b13c2e4437bc4660",
+        "security-report.json": "98eefb352e81ae6a409e730959321490b37714cf69fc57528c44ea3ec2da8c92",
+        "security-report.md": "f442abfe927e41fc15d981f52ebefcde0254ab45ff8072f7c48741006781dd91"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/016-site-scoped-skills/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T17:14:21Z",
+      "finished": "2026-11-24T17:14:24Z",
+      "exit": 0,
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "security.log": "21e4e39cc7a332a7f72c8c631007a8621388e6d5b1fe1e592313e55bce394af9",
+        "security-report.json": "032b149eb2701187d84bbd5373bac2ac18639e0423578bdaa06cbb3e2d6b8acd",
+        "security-report.md": "f769f0e24ece81d3ea0626c101bfe1197b2d4ce63b5c5b920f34f1e1ffde0fb5"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "21e4e39cc7a332a7f72c8c631007a8621388e6d5b1fe1e592313e55bce394af9",
+    "security-report.json": "032b149eb2701187d84bbd5373bac2ac18639e0423578bdaa06cbb3e2d6b8acd",
+    "security-report.md": "f769f0e24ece81d3ea0626c101bfe1197b2d4ce63b5c5b920f34f1e1ffde0fb5"
+  }
+}

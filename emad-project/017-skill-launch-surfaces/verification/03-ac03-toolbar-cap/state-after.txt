@@ -1,0 +1,1 @@
+inline pinned skills count: 4 (builtin:explain, builtin:summarize, builtin:translate, jira-triage)

@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-reverse for this stage of the Emad project workflow."
+  display_name: "Emad Reverse"
+  short_description: "Scope-gated reverse engineering, app deconstruction, and security router"

@@ -1,0 +1,74 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-package.test.ts && npx playwright test tests/integration/skills-import.test.ts --reporter=list"
+      ],
+      "started": "2026-11-24T19:50:38Z",
+      "finished": "2026-11-24T19:50:47Z",
+      "exit": 0,
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "run.log": "e2dea64224299a4bbd842c7a0f9af2530476cf7c5caa2290c057db51cb6c6ede"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'skills: 0, files: 0'"
+      ],
+      "at": "2026-11-24T19:50:47Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "dff755d7dd8f90cd0df350c40001259be35f0ecb55cd0668f9edc6ee8728df2b"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'skills: 1 (brand-copy-review, invocation=user, declaredInvocation=both), files: 4'"
+      ],
+      "at": "2026-11-24T19:50:48Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "e5cb010827de1a0057e22b17236bfebce757060d8515bcb5a9ce166f94383f54",
+        "db-proof.json": "64a5a4df80a8ddc83ca1916672895dd8518c31a028e98cc50c2c52705479cf04"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-021-shots/screenshot.png",
+        "/tmp/rovai-021-shots/playwright-report.json"
+      ],
+      "at": "2026-11-24T19:50:48Z",
+      "tree": "git:5953c12203fd45b649dbf1712798166cff143a7a",
+      "head": "026c6bcad8596ad352b28ee6e90c59e577f8e8c2",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "cdae6b90648d9ddbbfe840405ef4714555afec1b0a0bf621ecee641b1f73c512",
+        "playwright-report.json": "e52bd72835fbea2d5d5fa6e11ca19a801e6d4706f5056cb8ed2371cc08582056"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "e2dea64224299a4bbd842c7a0f9af2530476cf7c5caa2290c057db51cb6c6ede",
+    "state-before.txt": "dff755d7dd8f90cd0df350c40001259be35f0ecb55cd0668f9edc6ee8728df2b",
+    "state-after.txt": "e5cb010827de1a0057e22b17236bfebce757060d8515bcb5a9ce166f94383f54",
+    "db-proof.json": "64a5a4df80a8ddc83ca1916672895dd8518c31a028e98cc50c2c52705479cf04",
+    "screenshot.png": "cdae6b90648d9ddbbfe840405ef4714555afec1b0a0bf621ecee641b1f73c512",
+    "playwright-report.json": "e52bd72835fbea2d5d5fa6e11ca19a801e6d4706f5056cb8ed2371cc08582056"
+  }
+}

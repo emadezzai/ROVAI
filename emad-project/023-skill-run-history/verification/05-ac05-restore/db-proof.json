@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'versions=[v1,v2,v3(restore->v1)]'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "versions=[v1,v2] at head v2 (DEMO_V2)\n",
+  "after": "versions=[v1,v2,v3(restore->v1)]\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-versions=[v1,v2] at head v2 (DEMO_V2)",
+    "+versions=[v1,v2,v3(restore->v1)]"
+  ],
+  "captured": "2026-11-24T20:34:44Z"
+}

@@ -1,0 +1,71 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/schedule-migration.test.ts"
+      ],
+      "started": "2026-11-24T20:06:50Z",
+      "finished": "2026-11-24T20:06:57Z",
+      "exit": 0,
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "run.log": "5526dd660bf251b37695612345c2a2fe1b823a357435c0d68b8057ac52988c51"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo '500 random v1 stores (interval=hourly|daily|weekly)'"
+      ],
+      "at": "2026-11-24T20:06:58Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "df091cc79c2b2d1a328711d5e3df68965ed42d56187a2048c34cf21d2dcdc03a"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo '500 v2 stores (migrate x1 == migrate x3, legacy interval & prompt preserved)'"
+      ],
+      "at": "2026-11-24T20:06:58Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "64f0b0d527907c26fb89fefc23e6f34621684c9061943cde5933a0883bc9f3b1",
+        "db-proof.json": "8c86bacdae9f37d512a927136a6f8906e9f5f06d7118fbe7a66a043bde52a014"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/018-scheduled-skills/verification/05-ac05-migration/broken-variant.log"
+      ],
+      "at": "2026-11-24T20:06:59Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "9ecf9cc32611b7e71a866e2dd88cdb8dfe5106d18922ee91f430496bb3a45736"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "5526dd660bf251b37695612345c2a2fe1b823a357435c0d68b8057ac52988c51",
+    "state-before.txt": "df091cc79c2b2d1a328711d5e3df68965ed42d56187a2048c34cf21d2dcdc03a",
+    "state-after.txt": "64f0b0d527907c26fb89fefc23e6f34621684c9061943cde5933a0883bc9f3b1",
+    "db-proof.json": "8c86bacdae9f37d512a927136a6f8906e9f5f06d7118fbe7a66a043bde52a014",
+    "broken-variant.log": "9ecf9cc32611b7e71a866e2dd88cdb8dfe5106d18922ee91f430496bb3a45736"
+  }
+}

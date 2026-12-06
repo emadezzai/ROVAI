@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/pinned-skills.test.tsx tests/unit/skills-launch.test.ts"
+      ],
+      "started": "2026-11-24T17:30:17Z",
+      "finished": "2026-11-24T17:30:19Z",
+      "exit": 0,
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "run.log": "76e0cb776d162b9e48ba62f579e0163460420bbe9215a5f20d4a44ab7e9658d7"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/017-skill-launch-surfaces/verification/04-ac04-slot/screenshot.png"
+      ],
+      "at": "2026-11-24T17:30:19Z",
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "18e81fe62d7abedf8074fb56c0220275b1a29db8a8962edad39df641d1392fc4"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "76e0cb776d162b9e48ba62f579e0163460420bbe9215a5f20d4a44ab7e9658d7",
+    "screenshot.png": "18e81fe62d7abedf8074fb56c0220275b1a29db8a8962edad39df641d1392fc4"
+  }
+}

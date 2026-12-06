@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-review for this stage of the Emad project workflow."
+  display_name: "Emad Review"
+  short_description: "Zero-Trust Adversarial Product & System Integration Audit"
+policy:
+  allow_implicit_invocation: false

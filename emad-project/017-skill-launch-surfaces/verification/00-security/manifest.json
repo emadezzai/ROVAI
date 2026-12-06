@@ -1,0 +1,32 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/017-skill-launch-surfaces/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T17:30:25Z",
+      "finished": "2026-11-24T17:30:28Z",
+      "exit": 0,
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "security.log": "997106afeee838e5e195e83d79687d7a413cca4f9cc1170cd1210cf105032cb6",
+        "security-report.json": "20ea5429b31cf5a4c3acf9d4aeb036a7055c7244a8a7570734f7d1d6091f66fe",
+        "security-report.md": "eb28be101f6ed22b61818bbec140a480289e1ffb2571ec06977f12ac00747a55"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "997106afeee838e5e195e83d79687d7a413cca4f9cc1170cd1210cf105032cb6",
+    "security-report.json": "20ea5429b31cf5a4c3acf9d4aeb036a7055c7244a8a7570734f7d1d6091f66fe",
+    "security-report.md": "eb28be101f6ed22b61818bbec140a480289e1ffb2571ec06977f12ac00747a55"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts"
+      ],
+      "started": "2026-11-24T17:40:06Z",
+      "finished": "2026-11-24T17:40:10Z",
+      "exit": 0,
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "run.log": "2d410c032c50ed29e3d0a88bc36137c2a0608e7c5c1533d02f61dd56a999f4c7"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/019-skill-bundles/verification/02-ac02-tool-scope/interrogate.md"
+      ],
+      "at": "2026-11-24T17:40:10Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "09b28826aa69669ef4ab73282ffdc9d4f9fbc7be8f9e975228a284fb286d766d"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/019-skill-bundles/verification/02-ac02-tool-scope/screenshot.png"
+      ],
+      "at": "2026-11-24T17:40:46Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "f27460e30ea6d6be54ac6770e1738d676ce2b5af14374061278572a8190c88bd"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "2d410c032c50ed29e3d0a88bc36137c2a0608e7c5c1533d02f61dd56a999f4c7",
+    "interrogate.md": "09b28826aa69669ef4ab73282ffdc9d4f9fbc7be8f9e975228a284fb286d766d",
+    "screenshot.png": "f27460e30ea6d6be54ac6770e1738d676ce2b5af14374061278572a8190c88bd"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-verification for this stage of the Emad project workflow."
+  display_name: "Emad Verification"
+  short_description: "V0-V5 Verification Engine, Multi-Stack/Odoo Drivers & Verifier Lifecycle"
+policy:
+  allow_implicit_invocation: false

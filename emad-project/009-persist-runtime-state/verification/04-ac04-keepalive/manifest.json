@@ -1,0 +1,44 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npx vitest run tests/unit/chat-history.test.ts tests/unit/recovery.test.ts tests/unit/keepalive.test.ts tests/unit/chat-tool-loop.test.ts"
+      ],
+      "started": "2026-11-24T01:20:09Z",
+      "finished": "2026-11-24T01:20:18Z",
+      "exit": 2,
+      "tree": "git:5f878c82d29e1186a63768fdcfa47dfa0bd4cfb4",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "ff85b9334cd8b12c5ceb4583d515e42c31fb3e6da37a8f9e0f3eb381ee9f7045"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run typecheck && npm run lint && npm run build && npx vitest run tests/unit/chat-history.test.ts tests/unit/recovery.test.ts tests/unit/keepalive.test.ts tests/unit/chat-tool-loop.test.ts"
+      ],
+      "started": "2026-11-24T01:20:55Z",
+      "finished": "2026-11-24T01:21:39Z",
+      "exit": 0,
+      "tree": "git:dc8382d3b2ff34825de7a9aec17646e169554a31",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "b1d244a844b7b5a38a09f05d97b82461ab9f650682932277556451174606aa67"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "b1d244a844b7b5a38a09f05d97b82461ab9f650682932277556451174606aa67"
+  }
+}

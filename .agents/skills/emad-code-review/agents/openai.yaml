@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-code-review for this stage of the Emad project workflow."
+  display_name: "Emad Code Review"
+  short_description: "Review a diff on standards and spec"

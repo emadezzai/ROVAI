@@ -1,0 +1,88 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/router.test.ts && npm run typecheck"
+      ],
+      "started": "2026-11-24T16:36:56Z",
+      "finished": "2026-11-24T16:37:11Z",
+      "exit": 2,
+      "tree": "git:38e3baa92a49e7514a85f3d84037183426741ee8",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "6406faac5cfb11ae3ee4a9b2cdc939491fbd114deab510d0e92b934c04bcf341"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/router.test.ts tests/unit/agent-loop-formal.test.ts tests/unit/chat-tool-loop.test.ts tests/unit/chat-characterization.test.ts && npm run typecheck"
+      ],
+      "started": "2026-11-24T16:39:21Z",
+      "finished": "2026-11-24T16:39:56Z",
+      "exit": 1,
+      "tree": "git:7b2d82b491d8a27365034bb004dc4499832941e3",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "2af1abcc25b113fe1d2f4bc2c6aa164459871fb5b7f16d424e582bf691d32860"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/router.test.ts tests/unit/agent-loop-formal.test.ts tests/unit/chat-tool-loop.test.ts tests/unit/chat-characterization.test.ts && npm run typecheck"
+      ],
+      "started": "2026-11-24T16:40:23Z",
+      "finished": "2026-11-24T16:40:44Z",
+      "exit": 0,
+      "tree": "git:76090f7c09fc67ddd9fe265c2fdd7380cb0bb14b",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "2615bb7504eafc9a8bf4492b70b33ac0cade4ea345e7c28f6a5607ca99fab458"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/skills-settings.test.tsx"
+      ],
+      "started": "2026-11-24T16:53:47Z",
+      "finished": "2026-11-24T16:53:50Z",
+      "exit": 0,
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "39525423cb3649e6adead946f025201b04dd1fc1cfaec5d8b2c267f020f04182"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-catalog.test.ts tests/unit/skills-settings.test.tsx"
+      ],
+      "started": "2026-11-24T16:57:26Z",
+      "finished": "2026-11-24T16:57:29Z",
+      "exit": 0,
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "6e54d805b3853d6fabf4f032d315b05354b5dd0700e039537de6cb7de640ec7e"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "6e54d805b3853d6fabf4f032d315b05354b5dd0700e039537de6cb7de640ec7e"
+  }
+}

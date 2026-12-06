@@ -1,0 +1,76 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/015-skill-workflow-steps/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T18:13:39Z",
+      "finished": "2026-11-24T18:13:42Z",
+      "exit": 0,
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "security.log": "d160f1a76becfc8af148ca72e83f317f761d2540b8aab65dda170a068760f2ee",
+        "security-report.json": "f87afa472c446eacf5f16672fdc77a54c1bcf4a8252e51e20dbf17fcfa1a7f2d",
+        "security-report.md": "4626b05370ca031a0d7b998e686e37b3b94388c88dd56d5b45ef71469e216d9c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/015-skill-workflow-steps/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T18:14:45Z",
+      "finished": "2026-11-24T18:14:48Z",
+      "exit": 0,
+      "tree": "git:1f57c87e3a8646ed608549720896d97e7fa518ec",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "security.log": "9e8088c3ab61ff06b2e522bca740c4efe7d0a67189e6eac8aa5a8b8fb9be74d2",
+        "security-report.json": "7f9e7aea451140adc3bca3d160e17b10c934796166a48ead936ae4b84f92c294",
+        "security-report.md": "3e191638e7d33c51c1504ea56d174ecf983137901128d0aa2b068ae9f4301d7c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/015-skill-workflow-steps/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T18:17:11Z",
+      "finished": "2026-11-24T18:17:15Z",
+      "exit": 0,
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "security.log": "c42bc4957c7297f2dd0a8fe204823ec34f20c7a3442e8dbee8f59a840224c251",
+        "security-report.json": "113792f707ce38b90528f787b049d1a43a6c544f083df3de814490319ab8e07d",
+        "security-report.md": "63e1e1bd6cfca4aa340e84af7df74fe415dfa3ce154f75c0ffa525ef57407a41"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "c42bc4957c7297f2dd0a8fe204823ec34f20c7a3442e8dbee8f59a840224c251",
+    "security-report.json": "113792f707ce38b90528f787b049d1a43a6c544f083df3de814490319ab8e07d",
+    "security-report.md": "63e1e1bd6cfca4aa340e84af7df74fe415dfa3ce154f75c0ffa525ef57407a41"
+  }
+}

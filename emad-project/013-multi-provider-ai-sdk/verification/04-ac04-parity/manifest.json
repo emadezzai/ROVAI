@@ -1,0 +1,263 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/llm-adapter.test.ts tests/unit/llm-retry.test.ts tests/unit/provider-resolver.test.ts tests/unit/fake-llm.test.ts tests/unit/agent-loop-formal.test.ts"
+      ],
+      "started": "2026-11-24T09:54:57Z",
+      "finished": "2026-11-24T09:55:02Z",
+      "exit": 0,
+      "tree": "git:ffa8371405c631acbb19c970ebca419e67ecc889",
+      "head": "d07e55f2a338ee6e5e274cf42397cf63b5ed5f5b",
+      "dirty": true,
+      "files": {
+        "run.log": "7d39d9031f7076261b824460431dd0a39035bef0e0c88dadfd102ac93dcfe369"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/llm-adapter.test.ts -t 'broken variant'"
+      ],
+      "started": "2026-11-24T09:55:03Z",
+      "finished": "2026-11-24T09:55:06Z",
+      "exit": 0,
+      "tree": "git:ffa8371405c631acbb19c970ebca419e67ecc889",
+      "head": "d07e55f2a338ee6e5e274cf42397cf63b5ed5f5b",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "de187d9157a2839b54b1099d81e45a3805f75e93da76aa1fa11ee75692bdc815"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/013-multi-provider-ai-sdk/verification/04-ac04-parity/interrogate.md"
+      ],
+      "at": "2026-11-24T11:27:52Z",
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "a99a682863b616a57a6373ec781fdced436a35bf598af1b1453117a9160ca9ca"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run"
+      ],
+      "started": "2026-11-24T11:29:21Z",
+      "finished": "2026-11-24T11:29:39Z",
+      "exit": 1,
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "aefd31fab4414ddc00b3f5f3bd84e754c26e764e1e31de48525b9a6ed662510c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/llm-adapter.test.ts -t 'broken variant'"
+      ],
+      "started": "2026-11-24T11:29:40Z",
+      "finished": "2026-11-24T11:29:43Z",
+      "exit": 0,
+      "tree": "git:651eca4adb110ca141e13afa5c8f17dfb958f446",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "71024536d87295b7080c818d7fcc671051f95f07f0e70d2b3fd957a753d1b3c3"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run"
+      ],
+      "started": "2026-11-24T11:31:38Z",
+      "finished": "2026-11-24T11:33:13Z",
+      "exit": 1,
+      "tree": "git:fc54d2aff8816dd3f293d4ff13eb764f1ee4a00e",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "8f7638542bf96e8f8daa79241b4fe95405b013f75d3bcd35a640b4bc51725efb"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/llm-adapter.test.ts -t 'broken variant'"
+      ],
+      "started": "2026-11-24T11:33:14Z",
+      "finished": "2026-11-24T11:33:16Z",
+      "exit": 0,
+      "tree": "git:fc54d2aff8816dd3f293d4ff13eb764f1ee4a00e",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "77ed472ff7d2cdce0f2c3943abfa05aeca342bef02ddddb4e11c4beba9d38dcd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run"
+      ],
+      "started": "2026-11-24T11:33:44Z",
+      "finished": "2026-11-24T11:35:09Z",
+      "exit": 0,
+      "tree": "git:fc54d2aff8816dd3f293d4ff13eb764f1ee4a00e",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "c77d34b52062d1dc4bd87326aaecf2ec89e71f974b742568a911ea17b1a29e18"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run"
+      ],
+      "started": "2026-11-24T11:35:10Z",
+      "finished": "2026-11-24T11:36:33Z",
+      "exit": 0,
+      "tree": "git:fc54d2aff8816dd3f293d4ff13eb764f1ee4a00e",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "c4b1745d93d680df35aa40bf256832f909df5a8296126ac5be9b728b280219dd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run"
+      ],
+      "started": "2026-11-24T11:40:27Z",
+      "finished": "2026-11-24T11:42:00Z",
+      "exit": 0,
+      "tree": "git:f80eb7f64e548b76a2024fc487e8581e8c2f2001",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "2f38b597067143baf318afc62f4e93ff532ac0ee115737d2b2f96d0d24869760"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/llm-adapter.test.ts -t 'broken variant'"
+      ],
+      "started": "2026-11-24T11:42:01Z",
+      "finished": "2026-11-24T11:42:04Z",
+      "exit": 0,
+      "tree": "git:f80eb7f64e548b76a2024fc487e8581e8c2f2001",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "a4b2061596d87eed6c943d76a3fccecc6433444c3f08095b8e27d0dd8c6f6992"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run"
+      ],
+      "started": "2026-11-24T11:44:18Z",
+      "finished": "2026-11-24T11:45:58Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "0e087d69891b5fdda3869beef426457200e34909250a30cddf94a87efccd54d3"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/llm-adapter.test.ts -t 'broken variant'"
+      ],
+      "started": "2026-11-24T11:45:58Z",
+      "finished": "2026-11-24T11:46:02Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "0572962022fabbfeb79315cd83c797f89dab515cc1f6fb5a32680c386f6353c3"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run"
+      ],
+      "started": "2026-11-24T12:17:57Z",
+      "finished": "2026-11-24T12:20:30Z",
+      "exit": 1,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "run.log": "9a5b9deaf414a70a976a2b6519ce523f1fd22e3d521a53565bd742e5f7758f67"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/llm-adapter.test.ts -t 'broken variant'"
+      ],
+      "started": "2026-11-24T12:20:31Z",
+      "finished": "2026-11-24T12:20:35Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "6a986aa8d8648b350733e897f1cd45becbfe8afa8b196ea7a90397656d832c6f"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npm run typecheck && npm run lint && npx vitest run"
+      ],
+      "started": "2026-11-24T12:21:48Z",
+      "finished": "2026-11-24T12:24:05Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "run.log": "5aed8c5ce69778ab7613cec678e790a822726d9a9475992ad525b1e6cb7677c3"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "5aed8c5ce69778ab7613cec678e790a822726d9a9475992ad525b1e6cb7677c3",
+    "broken-variant.log": "6a986aa8d8648b350733e897f1cd45becbfe8afa8b196ea7a90397656d832c6f",
+    "interrogate.md": "a99a682863b616a57a6373ec781fdced436a35bf598af1b1453117a9160ca9ca"
+  }
+}

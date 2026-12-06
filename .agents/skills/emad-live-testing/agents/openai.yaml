@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-live-testing for this stage of the Emad project workflow."
+  display_name: "Emad Live Testing"
+  short_description: "Real Browser E2E Execution, 8-State UI Craft & Visual Inspection"
+policy:
+  allow_implicit_invocation: false

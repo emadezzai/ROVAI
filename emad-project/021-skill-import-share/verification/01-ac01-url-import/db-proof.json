@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'skills: 1 (brand-copy-review, invocation=user, declaredInvocation=both), files: 4'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "skills: 0, files: 0\n",
+  "after": "skills: 1 (brand-copy-review, invocation=user, declaredInvocation=both), files: 4\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-skills: 0, files: 0",
+    "+skills: 1 (brand-copy-review, invocation=user, declaredInvocation=both), files: 4"
+  ],
+  "captured": "2026-11-24T19:50:48Z"
+}

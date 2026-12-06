@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-why for this stage of the Emad project workflow."
+  display_name: "Emad Why"
+  short_description: "Trace why code or a decision is the way it is"
+policy:
+  allow_implicit_invocation: false

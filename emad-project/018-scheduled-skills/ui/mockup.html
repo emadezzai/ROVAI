@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>018 · Scheduled skills — ROVAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../skills-design-kit/kit.css">
+<style>
+  .notif { width: 360px; background: #F6F5F2; border: 1px solid #D6D1C4; border-radius: 12px; box-shadow: var(--shadow-lg); padding: 12px 14px; display: grid; grid-template-columns: 32px 1fr; gap: 10px; color: #1B1D21; }
+  .notif .logo { width: 32px; height: 32px; border-radius: 8px; background: #1B1D21; color: #fff; display: grid; place-items: center; font-weight: 600; font-size: 13px; }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Feature 018</p>
+      <h1 class="page-title">Scheduled skills</h1>
+      <p class="page-lede">Any skill can run on a schedule with fixed inputs. Results land in one inbox and, optionally, a notification. Missed runs and approval gates are explicit, never silent.</p>
+      <nav class="page-nav"><a href="../../skills-design-kit/index.html">All skill features</a><a href="../018-scheduled-skills-design.md">Design spec</a><a href="../01-interview-decisions.md">Decisions</a></nav>
+    </div>
+    <dl class="page-meta"><dt>Status</dt><dd>DRAFT</dd><dt>Surfaces</dt><dd>Options · Sidecar · Notification</dd><dt>Mode</dt><dd>Operate</dd><dt>Depends on</dt><dd>014, 015</dd></dl>
+  </header>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">01</span><h2 class="screen-title">Schedules list</h2>
+      <p class="screen-desc">One table: what runs, when it runs next, how the last run went. The row is the unit of control.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · 4 schedules, one failing</span>
+        <div class="options short" style="height:520px">
+          <nav class="opt-nav"><div class="opt-brand">ROVAI</div><div class="opt-link"><i class="i i-gear"></i>General</div><div class="opt-link"><i class="i i-key"></i>Providers</div><div class="opt-link"><i class="i i-slash"></i>Skills</div><div class="opt-link"><i class="i i-plug"></i>MCP servers</div><div class="opt-link on"><i class="i i-clock"></i>Schedules</div></nav>
+          <div class="opt-main">
+            <div class="opt-head"><div><h1 class="opt-title">Schedules</h1><p class="opt-sub">Skills that run on their own. Chrome must be open; missed runs are listed, not skipped silently.</p></div><span class="spacer"></span><button class="btn btn-primary"><i class="i i-sm i-plus"></i>New schedule</button></div>
+            <div class="opt-body">
+              <table class="table">
+                <thead><tr><th style="width:44px"></th><th>Skill</th><th>Repeats</th><th>Next run</th><th>Last run</th><th class="num">Runs</th><th style="width:40px"></th></tr></thead>
+                <tbody>
+                  <tr><td><span class="toggle on"></span></td><td><div style="font-weight:500">Morning brief</div><div class="faint" style="font-size:12px">sources = ft.com, reuters.com</div></td><td>Weekdays 08:30</td><td class="mono">Tue 25 Nov 08:30</td><td><span class="status ok">Succeeded</span> <span class="faint mono" style="font-size:11px">· 41s</span></td><td class="num">23</td><td><button class="icon-btn"><i class="i i-more"></i></button></td></tr>
+                  <tr class="sel"><td><span class="toggle on"></span></td><td><div style="font-weight:500">Weekly invoice export</div><div class="faint" style="font-size:12px">week = last</div></td><td>Mondays 09:00</td><td class="mono">Mon 1 Dec 09:00</td><td><span class="status warn">Waiting for approval</span></td><td class="num">6</td><td><button class="icon-btn"><i class="i i-more"></i></button></td></tr>
+                  <tr><td><span class="toggle on"></span></td><td><div style="font-weight:500">Competitor price check</div><div class="faint" style="font-size:12px">3 product URLs</div></td><td>Every 6 hours</td><td class="mono">Today 18:00</td><td><span class="status fail">Failed</span> <span class="faint" style="font-size:12px">· sign-in required</span></td><td class="num">112</td><td><button class="icon-btn"><i class="i i-more"></i></button></td></tr>
+                  <tr><td><span class="toggle"></span></td><td><div style="font-weight:500" class="muted">Release notes digest</div><div class="faint" style="font-size:12px">repo = acme/web</div></td><td class="muted">Fridays 16:00</td><td class="faint">Paused</td><td><span class="status">Missed 1</span></td><td class="num">9</td><td><button class="icon-btn"><i class="i i-more"></i></button></td></tr>
+                </tbody>
+              </table>
+              <div class="banner err" style="margin-top:16px"><i class="i i-alert"></i><div><b>Competitor price check failed 3 times in a row.</b> shop.example.com asked for sign-in. Sign in in a normal tab, then run it again.</div><button class="btn btn-sm">Run now</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">02</span><h2 class="screen-title">New schedule</h2>
+      <p class="screen-desc">The form reads as a sentence: run this skill, with these inputs, at this time, here, and tell me this way. Next three run times are shown before saving.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · creating</span>
+        <div class="dialog" style="width:560px">
+          <div class="dialog-head"><h3 class="dialog-title">New schedule</h3></div>
+          <div class="dialog-body">
+            <div class="field"><span class="label">Skill</span><div class="input"><i class="i i-sm i-doc-text muted"></i>Morning brief<span class="grow"></span><i class="i i-sm i-chev-d faint"></i></div></div>
+            <div class="field"><span class="label">Inputs</span><div class="input mono">sources = ft.com, reuters.com</div></div>
+            <div class="row2">
+              <div class="field"><span class="label">Repeats</span><div class="input">Weekdays<span class="grow"></span><i class="i i-sm i-chev-d faint"></i></div></div>
+              <div class="field"><span class="label">At</span><div class="input mono">08:30<span class="grow"></span><span class="faint" style="font-family:var(--font-sans);font-size:12px">Africa/Cairo</span></div></div>
+            </div>
+            <div class="field"><span class="label">Runs in</span><div class="seg"><span class="on">Background tab</span><span>Tab matching the skill's site</span></div></div>
+            <div class="field"><span class="label">When done</span>
+              <div class="stack" style="gap:7px"><label class="hstack"><span class="check on"></span>Add to Results in the side panel</label><label class="hstack"><span class="check on"></span>Show a notification</label><label class="hstack"><span class="check"></span>Only notify when something changed</label></div></div>
+            <div class="field" style="margin:0"><span class="label">Next runs</span><div class="mono muted" style="font-size:12px">Tue 25 Nov 08:30 · Wed 26 Nov 08:30 · Thu 27 Nov 08:30</div></div>
+          </div>
+          <div class="dialog-foot"><button class="btn">Cancel</button><button class="btn btn-primary">Save schedule</button></div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Validation</b> · missing required input</span>
+        <div class="card pad w-420">
+          <div class="field" style="margin:0"><span class="label">Inputs</span><div class="input mono err">week = </div><span class="field-err"><i class="i i-sm i-alert"></i>"week" is required by Weekly invoice export. Use a fixed value or "last".</span></div>
+        </div>
+        <span class="frame-cap" style="margin-top:18px"><b>Locked</b> · skill has approval steps</span>
+        <div class="card pad w-420"><div class="banner info"><i class="i i-hand"></i><div><b>This skill asks for approval at step 5.</b> Scheduled runs stop there and notify you. Nothing after it runs without you.</div><span></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">03</span><h2 class="screen-title">Results inbox and notification</h2>
+      <p class="screen-desc">Results live in the side panel under one entry, newest first. A notification links straight to the result; it never contains the result text.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · Results</span>
+        <div class="sidecar" style="height:560px">
+          <div class="sc-head"><span style="font-weight:600;font-size:13px">Results</span><span class="faint mono" style="font-size:11px;margin-left:6px">2 unread</span><span class="grow"></span><button class="icon-btn"><i class="i i-gear"></i></button></div>
+          <div class="list">
+            <div class="li"><i class="i i-doc-text"></i><div><div class="li-title">Morning brief</div><div class="li-sub">7 stories · 2 about your watchlist</div></div><span class="li-meta">08:31<br><span class="status ok" style="font-size:11px;font-family:var(--font-sans)">New</span></span></div>
+            <div class="li"><i class="i i-steps"></i><div><div class="li-title">Weekly invoice export</div><div class="li-sub">Waiting at step 5 · send 4 reminders?</div></div><span class="li-meta">Mon 09:02<br><button class="btn btn-sm" style="margin-top:4px">Review</button></span></div>
+            <div class="li"><i class="i i-table"></i><div><div class="li-title">Competitor price check</div><div class="li-sub" style="color:var(--error)">Failed · sign-in required</div></div><span class="li-meta">12:00</span></div>
+            <div class="li"><i class="i i-doc-text"></i><div><div class="li-title muted">Release notes digest</div><div class="li-sub">Missed · Chrome was closed Fri 16:00</div></div><span class="li-meta"><button class="btn btn-sm">Run now</button></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Notification</b> · system</span>
+        <div class="notif"><div class="logo">R</div><div><div style="font-weight:600;font-size:13px">Morning brief is ready</div><div style="font-size:12.5px;color:#4C525A">7 stories, 2 on your watchlist · ROVAI</div></div></div>
+        <span class="frame-cap" style="margin-top:18px"><b>Empty</b> · no schedules</span>
+        <div class="card pad w-420"><div class="empty" style="padding:12px 0"><div class="empty-title">Nothing scheduled</div><div class="empty-text">Pick a skill and a time. It runs in the background while Chrome is open.</div><button class="btn btn-primary"><i class="i i-sm i-plus"></i>New schedule</button></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

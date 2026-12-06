@@ -1,0 +1,44 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/results-view.test.tsx tests/unit/scheduled-tasks.test.ts -t 'AC-06|unread'"
+      ],
+      "started": "2026-11-24T20:07:00Z",
+      "finished": "2026-11-24T20:07:04Z",
+      "exit": 0,
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "run.log": "2a0d5dfe09544e364d72adb4850eb2a743cad95796ab50e4c8aa30cba7350868"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-018-shots/02-results-waiting.png",
+        "/tmp/rovai-018-shots/04-results-done.png",
+        "/tmp/rovai-018-shots/playwright-report.json"
+      ],
+      "at": "2026-11-24T20:07:04Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "02-results-waiting.png": "99be6ad229f9f32cce1eca1bf6650f46e055cef9b098dfb559c784df365f2fba",
+        "04-results-done.png": "a51b779374f54a0a757fb713850d42089ceb76404665d5e9eaed9e36d8004909",
+        "playwright-report.json": "ed3b81ba2b5014f4d83729bdcdec6e768ea04bf1d6f0601767f093b706da5609"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "2a0d5dfe09544e364d72adb4850eb2a743cad95796ab50e4c8aa30cba7350868",
+    "02-results-waiting.png": "99be6ad229f9f32cce1eca1bf6650f46e055cef9b098dfb559c784df365f2fba",
+    "04-results-done.png": "a51b779374f54a0a757fb713850d42089ceb76404665d5e9eaed9e36d8004909",
+    "playwright-report.json": "ed3b81ba2b5014f4d83729bdcdec6e768ea04bf1d6f0601767f093b706da5609"
+  }
+}

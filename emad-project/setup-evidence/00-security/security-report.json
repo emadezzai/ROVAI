@@ -1,0 +1,115 @@
+{
+  "status": "FAIL",
+  "scope": "working tree",
+  "files_scanned": 1001,
+  "counts": {
+    "critical": 0,
+    "high": 1,
+    "medium": 6,
+    "low": 1
+  },
+  "findings": [
+    {
+      "rule": "generic-secret",
+      "severity": "high",
+      "file": "ROVAI/src/shared/llm/storage.ts",
+      "line": 7,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "llm.***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/integration/analytics-privacy.test.ts",
+      "line": 44,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "test***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/storage-encryption.test.ts",
+      "line": 11,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "sk-m***",
+      "allowed": false
+    },
+    {
+      "rule": "generic-secret",
+      "severity": "medium",
+      "file": "ROVAI/tests/unit/tts.test.ts",
+      "line": 23,
+      "title": "Hard-coded secret value",
+      "fix": "Move the value to an environment variable / secret manager and rotate it.",
+      "snippet": "test***",
+      "allowed": false
+    },
+    {
+      "rule": "nginx-server-tokens",
+      "severity": "low",
+      "file": ".agents/skills/emad-book-to-site/templates/docker/nginx.conf",
+      "line": 0,
+      "title": "Nginx version exposed (server_tokens not off)",
+      "fix": "server_tokens off;",
+      "snippet": "",
+      "allowed": false
+    },
+    {
+      "rule": "nginx-header-x-content-type-options",
+      "severity": "medium",
+      "file": ".agents/skills/emad-book-to-site/templates/docker/nginx.conf",
+      "line": 0,
+      "title": "Missing X-Content-Type-Options header",
+      "fix": "add_header X-Content-Type-Options ... always;",
+      "snippet": "",
+      "allowed": false
+    },
+    {
+      "rule": "nginx-header-content-security-policy",
+      "severity": "medium",
+      "file": ".agents/skills/emad-book-to-site/templates/docker/nginx.conf",
+      "line": 0,
+      "title": "Missing Content-Security-Policy header",
+      "fix": "add_header Content-Security-Policy ... always;",
+      "snippet": "",
+      "allowed": false
+    },
+    {
+      "rule": "nginx-clickjacking",
+      "severity": "medium",
+      "file": ".agents/skills/emad-book-to-site/templates/docker/nginx.conf",
+      "line": 0,
+      "title": "No click-jacking protection (X-Frame-Options / frame-ancestors)",
+      "fix": "add_header X-Frame-Options DENY always;",
+      "snippet": "",
+      "allowed": false
+    }
+  ],
+  "external": [
+    {
+      "tool": "gitleaks",
+      "status": "FINDINGS",
+      "exit": 1,
+      "detail": "1:11AM INF 126 commits scanned. | 1:11AM INF scanned ~15964340 bytes (15.96 MB) in 19.5s | 1:11AM WRN leaks found: 58"
+    },
+    {
+      "tool": "semgrep",
+      "status": "NOT_INSTALLED",
+      "detail": "install semgrep to enable"
+    },
+    {
+      "tool": "osv-scanner",
+      "status": "NOT_INSTALLED",
+      "detail": "install osv-scanner to enable"
+    }
+  ],
+  "not_run": [
+    "semgrep",
+    "osv-scanner"
+  ]
+}

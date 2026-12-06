@@ -1,0 +1,61 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-sync.test.ts"
+      ],
+      "started": "2026-11-24T17:40:24Z",
+      "finished": "2026-11-24T17:40:26Z",
+      "exit": 0,
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "run.log": "1c9a674aac3869594aa908f737723147cfaf28e7e5c5cba10c8ed23bf16c1c42"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo",
+        "skills sync folder: []"
+      ],
+      "at": "2026-11-24T17:40:27Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "237fac6b28b1301864371545e2e0055cf2836f7e6c5f44b1d42bdfc1ae9138b2"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo",
+        "skills sync folder: [brand-copy-review/SKILL.md, brand-copy-review/references/banned-terms.csv, legacy.json]"
+      ],
+      "at": "2026-11-24T17:40:27Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "251f882f09b96e135af3e832afc36aff665509d6eb4728d0f1ed44db837ab3a4",
+        "db-proof.json": "78a48b2f7dcfb3eaab0501a6b66d60d097039956120e0cfe6d378f2e6dde724a"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "1c9a674aac3869594aa908f737723147cfaf28e7e5c5cba10c8ed23bf16c1c42",
+    "state-before.txt": "237fac6b28b1301864371545e2e0055cf2836f7e6c5f44b1d42bdfc1ae9138b2",
+    "state-after.txt": "251f882f09b96e135af3e832afc36aff665509d6eb4728d0f1ed44db837ab3a4",
+    "db-proof.json": "78a48b2f7dcfb3eaab0501a6b66d60d097039956120e0cfe6d378f2e6dde724a"
+  }
+}

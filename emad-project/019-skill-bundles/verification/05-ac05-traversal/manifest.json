@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-files.test.ts tests/unit/skills-frontmatter.test.ts"
+      ],
+      "started": "2026-11-24T17:40:20Z",
+      "finished": "2026-11-24T17:40:23Z",
+      "exit": 0,
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "run.log": "b36db34ab833d6a55d95965dc01a969d816ffa05f3068bd996384d131a4ee1c0"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/019-skill-bundles/verification/05-ac05-traversal/interrogate.md"
+      ],
+      "at": "2026-11-24T17:40:23Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "6ea30ddb17da45a56711aa40c30580120f9640a76c1875aeca0b89ff35aa9c54"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "b36db34ab833d6a55d95965dc01a969d816ffa05f3068bd996384d131a4ee1c0",
+    "interrogate.md": "6ea30ddb17da45a56711aa40c30580120f9640a76c1875aeca0b89ff35aa9c54"
+  }
+}

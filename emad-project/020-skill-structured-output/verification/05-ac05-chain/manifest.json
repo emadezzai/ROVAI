@@ -1,0 +1,70 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/020-skill-structured-output/verification/05-ac05-chain/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:26:05Z",
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "3c0bbcc78e2372d10c3e571a71c687a8dec2400f096155f44ad2c2e27b5ac831"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-table.test.tsx tests/unit/router.test.ts"
+      ],
+      "started": "2026-11-24T18:26:05Z",
+      "finished": "2026-11-24T18:26:10Z",
+      "exit": 0,
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "35da557dad17e4793e8584e5c9728e91a8850664d0f370f7767dcf30ad2518c8"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/020-skill-structured-output/verification/05-ac05-chain/screenshot.png",
+        "emad-project/020-skill-structured-output/verification/05-ac05-chain/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:27:55Z",
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "987e284c69091919a0a0d13cea4dd5ed2943ba21239e5bc14288ccc047d5424b",
+        "playwright-report.json": "239d1507773d55c204957bb24036136ebbb96c183fce0674544949f19cb80788"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-table.test.tsx tests/unit/router.test.ts"
+      ],
+      "started": "2026-11-24T18:27:56Z",
+      "finished": "2026-11-24T18:28:00Z",
+      "exit": 0,
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "ff7ab722a8cc5c870db6e99df0dad7560c608a4c39617fa7ee20a13c500a685c"
+      }
+    }
+  ],
+  "files": {
+    "playwright-report.json": "239d1507773d55c204957bb24036136ebbb96c183fce0674544949f19cb80788",
+    "run.log": "ff7ab722a8cc5c870db6e99df0dad7560c608a4c39617fa7ee20a13c500a685c",
+    "screenshot.png": "987e284c69091919a0a0d13cea4dd5ed2943ba21239e5bc14288ccc047d5424b"
+  }
+}

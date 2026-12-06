@@ -1,0 +1,24 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/agent-handler-key.test.ts"
+      ],
+      "started": "2026-11-24T00:26:40Z",
+      "finished": "2026-11-24T00:26:46Z",
+      "exit": 0,
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "b8b6facaeed9cbac2bd3763407d8f4db5e9d1731fa9cf98b131ee3917a76938f"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "b8b6facaeed9cbac2bd3763407d8f4db5e9d1731fa9cf98b131ee3917a76938f"
+  }
+}

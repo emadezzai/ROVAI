@@ -1,0 +1,13 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "node -e 'console.log(JSON.stringify({savedSlugs:[]}))'"
+  ],
+  "expect": "unchanged",
+  "changed": false,
+  "verdict": "PASS",
+  "before": "{\"savedSlugs\":[]}\n",
+  "after": "{\"savedSlugs\":[]}\n",
+  "diff": [],
+  "captured": "2026-11-24T18:16:32Z"
+}

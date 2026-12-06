@@ -1,0 +1,73 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/028-conversation-pdf-export/verification/00-security"
+      ],
+      "started": "2026-12-02T09:43:50Z",
+      "finished": "2026-12-02T09:43:55Z",
+      "exit": 0,
+      "tree": "git:e3a18d78acadfe216b9ea4bf8f63c2482fb13e1b",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "bb92798de33bf721c91a90373c1f4491430e808ad0ed17efb63b9a61df96cc19",
+        "security-report.json": "539a93c6508fa85d3c3a716857c5e1d354e3889c0bee466c4e5967e3447b226f",
+        "security-report.md": "f2e6131f84884962fa91d0d38f75ae991c69b9d38b670dc1bc1b434dfb520c3b"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/028-conversation-pdf-export/verification/00-security"
+      ],
+      "started": "2026-12-02T09:44:15Z",
+      "finished": "2026-12-02T09:44:20Z",
+      "exit": 0,
+      "tree": "git:e3a18d78acadfe216b9ea4bf8f63c2482fb13e1b",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "9906388a59646dc46e2180d0b7e66de3fbac54c4ca9347828d50e237696d6281",
+        "security-report.json": "d75999cf8ab44404aa952fe6602731849c1863ea8e0bbd0bcbfab2bdfdfbb27b",
+        "security-report.md": "d675e98d5e04bd96728cbbc0bc3227c85d1121a3b4ada0a94ae4c9116f2c743e"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/028-conversation-pdf-export/verification/00-security"
+      ],
+      "started": "2026-12-02T09:55:05Z",
+      "finished": "2026-12-02T09:55:09Z",
+      "exit": 0,
+      "tree": "git:461e86c262e42bcee080f0be1de8e1426f301a62",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "1091e0df84bdfc7931a3092a814092746fea924fd64b773452e6d0ea7a581bc9",
+        "security-report.json": "7973350dbaad022f039b840d0577685a2b06179079c6aa6e5a81e55bdbfdc9bb",
+        "security-report.md": "ea6305c07ae76169d2df9107f32a0e7c484664fba1ebaed89d8947f669f4338d"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "1091e0df84bdfc7931a3092a814092746fea924fd64b773452e6d0ea7a581bc9",
+    "security-report.json": "7973350dbaad022f039b840d0577685a2b06179079c6aa6e5a81e55bdbfdc9bb",
+    "security-report.md": "ea6305c07ae76169d2df9107f32a0e7c484664fba1ebaed89d8947f669f4338d"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/018-scheduled-skills/verification/00-security",
+        "--offline"
+      ],
+      "started": "2026-11-24T20:07:38Z",
+      "finished": "2026-11-24T20:07:44Z",
+      "exit": 0,
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "security.log": "f94f97d10fd8213d6dc6e23d3e6da208b99709c726026643b3e6d37fa512b374",
+        "security-report.json": "691c3cc7e4eede124b5c20642285c979ffdea4131cd95b52e1b90b737ac23753",
+        "security-report.md": "6e50365a8fc4c84699e79fa8db8a9930b7e353c640366edec5de0cf911bf5384"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "f94f97d10fd8213d6dc6e23d3e6da208b99709c726026643b3e6d37fa512b374",
+    "security-report.json": "691c3cc7e4eede124b5c20642285c979ffdea4131cd95b52e1b90b737ac23753",
+    "security-report.md": "6e50365a8fc4c84699e79fa8db8a9930b7e353c640366edec5de0cf911bf5384"
+  }
+}

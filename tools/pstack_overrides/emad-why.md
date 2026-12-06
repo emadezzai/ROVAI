@@ -1,0 +1,4 @@
+- Use in `emad-01-design` when redesigning an existing subsystem, in `emad-02-plan` before altering ownership boundaries, and in `emad-playbooks` (`investigation` and `bug-fix`).
+- Investigators and synthesizer resolve from `why investigators` and `why synthesizer` in `emad-project/PROJECT.md`.
+- Convert lineage into concise English `Preserve`, `Change`, `Avoid`, and `Risk` constraints in `<NNN>-<slug>-design.md` or `02-architecture.md`. Never edit repository code from this skill.
+- Load `.agents/skills/emad-principles/references/automatic-delegation.md` only when coordinating helpers. Automatically execute applicable helpers in the same run and return to the current owner.

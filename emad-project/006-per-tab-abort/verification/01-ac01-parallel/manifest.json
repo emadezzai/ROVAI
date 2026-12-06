@@ -1,0 +1,94 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/006-per-tab-abort/verification/01-ac01-parallel npx playwright test tests/integration/concurrent-streams.test.ts"
+      ],
+      "started": "2026-11-24T01:09:12Z",
+      "finished": "2026-11-24T01:09:38Z",
+      "exit": 1,
+      "tree": "git:d89f472a04c05a4626030c93e19a9c23ebbebec3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "60f216eef23d72c0f78143446a79c23cc8c7ff6cab51fe1f097f76182304caff",
+        "ac04-cap.png": "6182fde2741202e30bc8321a624b9471d48d66eafe795da61ff995c9ccda53e1"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npm run build && SCREENSHOT_DIR=../emad-project/006-per-tab-abort/verification/01-ac01-parallel npx playwright test tests/integration/concurrent-streams.test.ts"
+      ],
+      "started": "2026-11-24T01:10:19Z",
+      "finished": "2026-11-24T01:11:03Z",
+      "exit": 0,
+      "tree": "git:271da7e8bb3c15b59017debf54a0ce12e62cd51c",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "ad978fcec5bcce4509c1195fe47007812ab57c199da9a01db7c6c665c223d06d",
+        "ac04-cap.png": "6182fde2741202e30bc8321a624b9471d48d66eafe795da61ff995c9ccda53e1",
+        "ac01-panel-b.png": "9ddf01a23aa2c7ae328a3635d41e401ed6e4da92e3272165de147c032b80a7b2",
+        "ac01-panel-a.png": "435ed7fa2c5de995523f37fb63256864055e38f813da2babde06f4a92eb2440a"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/006-per-tab-abort/verification/01-ac01-parallel PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/006-per-tab-abort/verification/01-ac01-parallel/playwright-report.json npx playwright test tests/integration/concurrent-streams.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T01:15:14Z",
+      "finished": "2026-11-24T01:15:34Z",
+      "exit": 1,
+      "tree": "git:b6de494586d2cc8c3fd6095fa1e621f2c14bcbe2",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "e0e0044d21ae929b7b9133157f5e0c6663275a3fb307d63af54a72216ea23b3f",
+        "playwright-report.json": "04876b3eb55e4b08f3799fb2b471b3d042a8c87cc79fc81945158f09e8e891c7",
+        "ac04-cap.png": "b3a3951f958c2d6faf5f45e31431c66473ea246811be3ece740a2e07d4c2c3a9"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/006-per-tab-abort/verification/01-ac01-parallel PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/006-per-tab-abort/verification/01-ac01-parallel/playwright-report.json npx playwright test tests/integration/concurrent-streams.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T01:15:55Z",
+      "finished": "2026-11-24T01:16:03Z",
+      "exit": 0,
+      "tree": "git:d361886a58d4e3f0231c1e8b38e014955db7130c",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "d8df547d619b456f7109fb54f2f99432f4ae2e252ffa6969bce0b6bed4525833",
+        "playwright-report.json": "aa8085b93af895a82d3b1ec748b2099c65736936eddca202b7e38350b637b4b5",
+        "ac04-cap.png": "b3a3951f958c2d6faf5f45e31431c66473ea246811be3ece740a2e07d4c2c3a9",
+        "ac01-panel-b.png": "845677791494cd4d9a8a673fb73ac1dcccdd891f5a8be19974ab0a4946beb751",
+        "ac01-panel-a.png": "3f73c2ad5a5fec1892fbabfd0278570739521f0761c43024a3fc622d52997ec3"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "d8df547d619b456f7109fb54f2f99432f4ae2e252ffa6969bce0b6bed4525833",
+    "ac04-cap.png": "b3a3951f958c2d6faf5f45e31431c66473ea246811be3ece740a2e07d4c2c3a9",
+    "ac01-panel-b.png": "845677791494cd4d9a8a673fb73ac1dcccdd891f5a8be19974ab0a4946beb751",
+    "ac01-panel-a.png": "3f73c2ad5a5fec1892fbabfd0278570739521f0761c43024a3fc622d52997ec3",
+    "playwright-report.json": "aa8085b93af895a82d3b1ec748b2099c65736936eddca202b7e38350b637b4b5"
+  }
+}

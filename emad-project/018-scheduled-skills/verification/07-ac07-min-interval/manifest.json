@@ -1,0 +1,57 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/schedules-settings.test.tsx"
+      ],
+      "started": "2026-11-24T20:07:05Z",
+      "finished": "2026-11-24T20:07:09Z",
+      "exit": 0,
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "run.log": "da048ff5f63eaa11c89fb5fc24e744e5f90498cbb601db837b07de2e60880c2c"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'scheduledTasks=[], intervalInput=5'"
+      ],
+      "at": "2026-11-24T20:07:10Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "801d939d47a2a82b6fbceb72911054de00ec143a831f3bd3b4b0ce0d6410e06b"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'scheduledTasks=[], intervalInput=5'"
+      ],
+      "at": "2026-11-24T20:07:10Z",
+      "tree": "git:9f73702db559c5478bdb3d501d9e9f83bfadcfac",
+      "head": "8bd5c5d80150de2ba12fe4e07988cebd3b7a1828",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "801d939d47a2a82b6fbceb72911054de00ec143a831f3bd3b4b0ce0d6410e06b",
+        "db-proof.json": "8b3001880fc28d68081f6aef9af7916014ba06979081197c9d4f2d76eacbe2f9"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "da048ff5f63eaa11c89fb5fc24e744e5f90498cbb601db837b07de2e60880c2c",
+    "state-before.txt": "801d939d47a2a82b6fbceb72911054de00ec143a831f3bd3b4b0ce0d6410e06b",
+    "state-after.txt": "801d939d47a2a82b6fbceb72911054de00ec143a831f3bd3b4b0ce0d6410e06b",
+    "db-proof.json": "8b3001880fc28d68081f6aef9af7916014ba06979081197c9d4f2d76eacbe2f9"
+  }
+}

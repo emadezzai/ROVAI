@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>023 · Skill runs and versions — ROVAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../skills-design-kit/kit.css">
+<style>
+  .stat { padding: 0 24px 0 0; margin-right: 24px; border-right: 1px solid var(--border-subtle); }
+  .stat:last-child { border: 0; }
+  .stat .v { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .stat .l { font-size: 12px; color: var(--fg-tertiary); }
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Feature 023</p>
+      <h1 class="page-title">Skill runs and versions</h1>
+      <p class="page-lede">Every run of a skill is recorded with its trigger, status, duration and trace. Every save is a version that can be compared and restored. Authors can see whether a skill works before others depend on it.</p>
+      <nav class="page-nav"><a href="../../skills-design-kit/index.html">All skill features</a><a href="../023-skill-run-history-design.md">Design spec</a><a href="../01-interview-decisions.md">Decisions</a></nav>
+    </div>
+    <dl class="page-meta"><dt>Status</dt><dd>DRAFT</dd><dt>Surfaces</dt><dd>Options</dd><dt>Mode</dt><dd>Operate</dd><dt>Depends on</dt><dd>014, 015, 018</dd></dl>
+  </header>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">01</span><h2 class="screen-title">Runs</h2>
+      <p class="screen-desc">Four numbers, then the table. Failures are filterable in one click. Selecting a run opens its trace on the right.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · Runs tab, failed run selected</span>
+        <div class="options" style="width:1240px;height:680px">
+          <nav class="opt-nav"><div class="opt-brand">ROVAI</div><div class="opt-link"><i class="i i-gear"></i>General</div><div class="opt-link"><i class="i i-key"></i>Providers</div><div class="opt-link on"><i class="i i-slash"></i>Skills</div><div class="opt-link"><i class="i i-plug"></i>MCP servers</div><div class="opt-link"><i class="i i-clock"></i>Schedules</div></nav>
+          <div class="opt-main">
+            <div class="opt-head"><div><p class="faint" style="margin:0 0 2px;font-size:12px">Skills / Weekly invoice export</p><h1 class="opt-title">Weekly invoice export</h1></div><span class="spacer"></span><button class="btn"><i class="i i-sm i-play"></i>Test run</button></div>
+            <div class="tabs"><span class="tab">Details</span><span class="tab">Steps<span class="count">6</span></span><span class="tab on">Runs<span class="count">48</span></span><span class="tab">Versions<span class="count">7</span></span></div>
+            <div style="display:grid;grid-template-columns:1fr 400px;flex:1;min-height:0">
+              <div style="padding:18px 28px;border-right:1px solid var(--border-subtle);overflow:hidden">
+                <div class="hstack" style="margin-bottom:18px">
+                  <div class="stat"><div class="v">48</div><div class="l">Runs, 30 days</div></div>
+                  <div class="stat"><div class="v">91.7%</div><div class="l">Succeeded</div></div>
+                  <div class="stat"><div class="v mono" style="font-size:18px">14.2s</div><div class="l">Median duration</div></div>
+                  <div class="stat"><div class="spark"><span style="height:60%"></span><span style="height:80%"></span><span style="height:55%"></span><span style="height:90%"></span><span class="f" style="height:40%"></span><span style="height:70%"></span><span style="height:85%"></span><span style="height:65%"></span><span class="f" style="height:35%"></span><span style="height:75%"></span><span style="height:95%"></span><span style="height:60%"></span></div><div class="l">Daily runs</div></div>
+                </div>
+                <div class="hstack" style="margin-bottom:10px"><div class="seg"><span class="on">All</span><span>Failed <span class="mono">4</span></span><span>Stopped</span></div><span class="grow"></span><div class="input" style="width:200px;height:28px"><i class="i i-sm i-search faint"></i><span class="faint">Filter</span></div></div>
+                <table class="table">
+                  <thead><tr><th>Started</th><th>Trigger</th><th>Status</th><th class="num">Duration</th><th>Version</th></tr></thead>
+                  <tbody>
+                    <tr><td class="mono">24 Nov 09:00</td><td>Schedule</td><td><span class="status warn">Waiting for approval</span></td><td class="num mono">—</td><td class="mono">v7</td></tr>
+                    <tr class="sel"><td class="mono">23 Nov 14:12</td><td>Slash · you</td><td><span class="status fail">Failed at step 2</span></td><td class="num mono">8.0s</td><td class="mono">v7</td></tr>
+                    <tr><td class="mono">17 Nov 09:00</td><td>Schedule</td><td><span class="status ok">Succeeded</span></td><td class="num mono">15.8s</td><td class="mono">v6</td></tr>
+                    <tr><td class="mono">14 Nov 11:40</td><td>Agent</td><td><span class="status ok">Succeeded</span></td><td class="num mono">13.1s</td><td class="mono">v6</td></tr>
+                    <tr><td class="mono">10 Nov 09:00</td><td>Schedule</td><td><span class="status ok">Succeeded</span></td><td class="num mono">14.0s</td><td class="mono">v6</td></tr>
+                    <tr><td class="mono">07 Nov 16:02</td><td>Right-click</td><td><span class="status">Stopped by you</span></td><td class="num mono">4.3s</td><td class="mono">v5</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div style="padding:18px 22px;overflow:hidden">
+                <div class="hstack" style="margin-bottom:12px"><div><div style="font-weight:600">Run 23 Nov 14:12</div><div class="faint mono" style="font-size:11px">run_8f21c · v7 · MiniMax-M3</div></div><span class="grow"></span><button class="btn btn-sm">Open conversation</button></div>
+                <div class="banner err" style="margin-bottom:14px"><i class="i i-alert"></i><div><b>Step 2 failed:</b> date filter not found on billing.acme.io/invoices.</div><span></span></div>
+                <p class="section-label">Trace</p>
+                <ol class="steps">
+                  <li class="step done"><span class="step-n">1</span><div><div class="step-title">Open billing portal</div><div class="step-sub mono">navigate · 200</div></div><span class="r">0.8s</span></li>
+                  <li class="step fail"><span class="step-n">2</span><div><div class="step-title">Filter 17–23 Nov</div><div class="step-sub mono">find_elements ×3 · 0 matches</div></div><span class="r">7.2s</span></li>
+                </ol>
+                <p class="section-label" style="margin-top:16px">Inputs</p>
+                <dl class="kv" style="grid-template-columns:70px 1fr"><dt>week</dt><dd class="mono">2026-W47</dd></dl>
+                <p class="section-label" style="margin-top:16px">Usage</p>
+                <dl class="kv" style="grid-template-columns:70px 1fr"><dt>Tokens</dt><dd class="mono num">12,480 in · 940 out</dd><dt>Tools</dt><dd class="mono num">5 calls</dd></dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">02</span><h2 class="screen-title">Versions</h2>
+      <p class="screen-desc">Each save is a version with who/what/when. Selecting two compares them; Restore creates a new version rather than rewriting history.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · v6 → v7 compare</span>
+        <div class="card" style="width:880px;display:grid;grid-template-columns:300px 1fr;overflow:hidden">
+          <div style="border-right:1px solid var(--border-subtle)">
+            <div class="li on"><span class="mono faint">v7</span><div><div class="li-title">Recorded new date filter</div><div class="li-sub">You · from "Show me" in a run</div></div><span class="li-meta">23 Nov</span></div>
+            <div class="li"><span class="mono faint">v6</span><div><div class="li-title">Added approval before reminders</div><div class="li-sub">You</div></div><span class="li-meta">12 Nov</span></div>
+            <div class="li"><span class="mono faint">v5</span><div><div class="li-title">Imported update a81d07b</div><div class="li-sub">github.com/acme/skills</div></div><span class="li-meta">06 Nov</span></div>
+            <div class="li" style="border:0"><span class="mono faint">v4</span><div><div class="li-title">Changed output columns</div><div class="li-sub">You</div></div><span class="li-meta">30 Oct</span></div>
+          </div>
+          <div style="padding:16px 20px" class="stack">
+            <div class="hstack"><b style="font-weight:600">v6 → v7</b><span class="faint" style="font-size:12px">1 step changed</span><span class="grow"></span><button class="btn btn-sm"><i class="i i-xs i-history"></i>Restore v6</button></div>
+            <table class="table" style="font-size:12px">
+              <thead><tr><th style="width:40px">Step</th><th>Field</th><th>v6</th><th>v7</th></tr></thead>
+              <tbody><tr><td class="mono">2</td><td>Target</td><td class="mono" style="background:var(--error-light)">input[name="from"]</td><td class="mono" style="background:var(--success-light)">[data-test="date-range"]</td></tr></tbody>
+            </table>
+            <p class="faint" style="font-size:12px;margin:0">Runs on v7: 1 · waiting for approval. Runs on v6: 23 · 22 succeeded.</p>
+          </div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Empty</b> · never run</span>
+        <div class="card pad w-320"><div class="empty" style="padding:8px 0"><div class="empty-title">No runs yet</div><div class="empty-text">Runs appear here from every place the skill starts: slash, agent, schedules and menus.</div><button class="btn"><i class="i i-sm i-play"></i>Test run</button></div></div>
+        <span class="frame-cap" style="margin-top:18px"><b>Locked</b> · history off</span>
+        <div class="card pad w-320"><div class="banner"><i class="i i-lock"></i><div><b>Run history is off</b> in Privacy. Counts are kept; traces and inputs aren't.</div><span></span></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

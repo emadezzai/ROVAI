@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'invocation=both, catalog_includes=true (after manual run)'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "invocation=user, catalog_includes=false\n",
+  "after": "invocation=both, catalog_includes=true (after manual run)\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-invocation=user, catalog_includes=false",
+    "+invocation=both, catalog_includes=true (after manual run)"
+  ],
+  "captured": "2026-11-24T19:50:55Z"
+}

@@ -1,0 +1,33 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+*.crx
+*.zip
+*.xpi
+releases/
+keys/
+
+# Environment & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Playwright & test artifacts
+playwright-report/
+test-results/
+tests/results/
+.playwright-mcp/
+
+# Vite / TypeScript caches
+.vite/
+*.tsbuildinfo
+
+# Internal workflow logs & local verification artifacts (contains local paths/reports)
+emad-project/
+work/

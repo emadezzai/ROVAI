@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>014 · Agent skill discovery — ROVAI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../skills-design-kit/kit.css">
+</head>
+<body>
+<main class="page">
+  <header class="page-head">
+    <div>
+      <p class="eyebrow">ROVAI · Skills · Feature 014</p>
+      <h1 class="page-title">Agent skill discovery</h1>
+      <p class="page-lede">The agent reads every skill's name and description, picks the right one for the request, and loads its full instructions only when it uses it. The user always sees which skill ran and can change it.</p>
+      <nav class="page-nav"><a href="../../skills-design-kit/index.html">All skill features</a><a href="../014-agent-skill-discovery-design.md">Design spec</a><a href="../01-interview-decisions.md">Decisions</a></nav>
+    </div>
+    <dl class="page-meta">
+      <dt>Status</dt><dd>DRAFT</dd>
+      <dt>Surfaces</dt><dd>Sidecar · Options</dd>
+      <dt>Mode</dt><dd>Operate</dd>
+      <dt>Depends on</dt><dd>—</dd>
+    </dl>
+  </header>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">01</span><h2 class="screen-title">Agent picks a skill from a plain request</h2>
+      <p class="screen-desc">No slash command typed. The attribution line names the skill before any output; the activity log shows the load step. "Change" reopens the turn with another skill or none.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · skill chosen by agent</span>
+        <div class="sidecar">
+          <div class="sc-head">
+            <div class="sc-ctx"><span class="favicon gh"></span><span class="ellipsis">feat: per-tab abort controller · Pull Request #412</span></div>
+            <button class="icon-btn" aria-label="History"><i class="i i-history"></i></button>
+            <button class="icon-btn" aria-label="More"><i class="i i-more"></i></button>
+          </div>
+          <div class="sc-body">
+            <div class="msg-user">Turn this PR into release notes for the changelog</div>
+            <div class="msg-ai">
+              <div class="attrib"><i class="i i-xs i-slash"></i>Using skill <span class="name">Release notes</span><span>·</span><a class="muted" href="#" style="text-decoration:underline">Change</a></div>
+              <div class="activity" style="margin-bottom:12px">
+                <div class="act done"><i class="i i-sm i-check"></i>Loaded skill instructions<span class="t">0.1s</span></div>
+                <div class="act done"><i class="i i-sm i-check"></i>Read pull request page<span class="t">1.4s</span></div>
+                <div class="act done"><i class="i i-sm i-check"></i>Read 6 changed files<span class="t">2.2s</span></div>
+              </div>
+              <p><b>v2.8.0 — Agent reliability</b></p>
+              <ul>
+                <li>Stopping a task now cancels only that tab's agent; other tabs keep running.</li>
+                <li>Abort is honoured mid-tool-call within 300 ms.</li>
+                <li>Fixed a race where a paused task resumed after closing its tab.</li>
+              </ul>
+              <p class="faint" style="font-size:12px">Breaking changes: none.</p>
+            </div>
+          </div>
+          <div class="sc-foot">
+            <div class="composer">
+              <div class="composer-input"><span class="ph">Ask about this page, or type / for skills</span></div>
+              <div class="composer-tools"><button class="icon-btn" aria-label="Skills"><i class="i i-slash"></i></button><span class="spacer"></span><button class="send off" aria-label="Send"><i class="i i-sm i-send"></i></button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="frame">
+        <span class="frame-cap"><b>Override</b> · "Change" opened</span>
+        <div class="sidecar">
+          <div class="sc-head">
+            <div class="sc-ctx"><span class="favicon gh"></span><span class="ellipsis">feat: per-tab abort controller · Pull Request #412</span></div>
+            <button class="icon-btn"><i class="i i-history"></i></button><button class="icon-btn"><i class="i i-more"></i></button>
+          </div>
+          <div class="sc-body">
+            <div class="msg-user">Turn this PR into release notes for the changelog</div>
+            <div class="msg-ai">
+              <div class="attrib"><i class="i i-xs i-slash"></i>Using skill <span class="name">Release notes</span><span>·</span><span class="muted" style="text-decoration:underline">Change</span></div>
+              <div class="menu" style="margin-top:4px">
+                <div class="menu-sec"><span>Run this turn again with</span></div>
+                <div class="menu-item on"><i class="i i-check"></i><div><div class="nm">Release notes</div><div class="ds">Chosen by the agent · matched "release notes", "PR"</div></div><span class="r"></span></div>
+                <div class="menu-item"><i class="i i-slash"></i><div><div class="nm">Code review</div><div class="ds">Also matched "PR"</div></div><span class="r"></span></div>
+                <div class="menu-item"><i class="i i-slash"></i><div><div class="nm">Summarize</div><div class="ds">Generic fallback</div></div><span class="r"></span></div>
+                <div class="menu-item"><i class="i i-x"></i><div><div class="nm">No skill</div><div class="ds">Answer with the default assistant</div></div><span class="r"></span></div>
+                <div class="menu-foot"><span><span class="kbd">↑</span> <span class="kbd">↓</span> select</span><span><span class="kbd">↵</span> rerun</span><span><span class="kbd">esc</span> close</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="sc-foot"><div class="composer"><div class="composer-input"><span class="ph">Ask about this page, or type / for skills</span></div><div class="composer-tools"><button class="icon-btn"><i class="i i-slash"></i></button><span class="spacer"></span><button class="send off"><i class="i i-sm i-send"></i></button></div></div></div>
+        </div>
+      </div>
+    </div>
+    <ul class="notes">
+      <li>The attribution line is the only place the skill name appears in the answer. No badge, no colour, no icon beyond the slash glyph.</li>
+      <li>"Change" reruns the same user message; the first answer stays in history, collapsed, so nothing is lost.</li>
+      <li>"Matched" reasons come from the agent's <code>use_skill</code> call argument <code>reason</code>, trimmed to 60 characters.</li>
+    </ul>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">02</span><h2 class="screen-title">Slash menu, grouped and keyboard-first</h2>
+      <p class="screen-desc">Emoji icons are replaced by a fixed set of line glyphs. Skills the agent can also pick show no extra marker; skills restricted to slash-only show "manual" in the right column so the user knows the agent will never choose them.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Open</b> · query empty</span>
+        <div class="sidecar" style="height:520px">
+          <div class="sc-head"><div class="sc-ctx"><span class="favicon gh"></span><span class="ellipsis">feat: per-tab abort controller · Pull Request #412</span></div></div>
+          <div class="sc-body"></div>
+          <div class="sc-foot">
+            <div class="menu">
+              <div class="menu-sec"><span>Recent</span></div>
+              <div class="menu-item on"><i class="i i-doc-text"></i><div><div class="nm"><span class="slug">/release-notes</span>Release notes</div><div class="ds">Changelog entry from a PR or commit list</div></div><span class="r"></span></div>
+              <div class="menu-item"><i class="i i-doc-text"></i><div><div class="nm"><span class="slug">/summarize</span>Summarize</div><div class="ds">Key points of the current page</div></div><span class="r"></span></div>
+              <div class="menu-sec"><span>All skills</span><span class="num">12</span></div>
+              <div class="menu-item"><i class="i i-search"></i><div><div class="nm"><span class="slug">/research</span>Research</div><div class="ds">Multi-source answer with citations</div></div><span class="r">tools</span></div>
+              <div class="menu-item"><i class="i i-table"></i><div><div class="nm"><span class="slug">/extract</span>Extract data</div><div class="ds">Pull structured fields from the page</div></div><span class="r"></span></div>
+              <div class="menu-item"><i class="i i-doc-text"></i><div><div class="nm"><span class="slug">/standup</span>Standup draft</div><div class="ds">Yesterday / today / blockers from your tabs</div></div><span class="r">manual</span></div>
+              <div class="menu-foot"><span><span class="kbd">↑</span> <span class="kbd">↓</span></span><span><span class="kbd">↵</span> use</span><span><span class="kbd">tab</span> fill args</span><span style="margin-left:auto">Manage skills</span></div>
+            </div>
+            <div class="composer"><div class="composer-input">/<span class="caret"></span></div><div class="composer-tools"><button class="icon-btn"><i class="i i-slash"></i></button><span class="spacer"></span><button class="send off"><i class="i i-sm i-send"></i></button></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="frame">
+        <span class="frame-cap"><b>Empty result</b> · query "/deploy"</span>
+        <div class="sidecar" style="height:520px">
+          <div class="sc-head"><div class="sc-ctx"><span class="favicon gh"></span><span class="ellipsis">feat: per-tab abort controller · Pull Request #412</span></div></div>
+          <div class="sc-body"></div>
+          <div class="sc-foot">
+            <div class="menu">
+              <div style="padding:14px 10px 10px">
+                <div style="font-size:13px;font-weight:500">No skill named "deploy"</div>
+                <div class="muted" style="font-size:12px;margin-top:2px">Send the message as a normal request, or create a skill with this name.</div>
+              </div>
+              <div class="menu-item"><i class="i i-plus"></i><div><div class="nm">Create skill "/deploy"</div></div><span class="r"></span></div>
+              <div class="menu-foot"><span><span class="kbd">↵</span> send as text</span><span><span class="kbd">esc</span> close</span></div>
+            </div>
+            <div class="composer"><div class="composer-input">/deploy<span class="caret"></span></div><div class="composer-tools"><button class="icon-btn"><i class="i i-slash"></i></button><span class="spacer"></span><button class="send"><i class="i i-sm i-send"></i></button></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">03</span><h2 class="screen-title">Settings: who may run a skill, and how the agent sees it</h2>
+      <p class="screen-desc">Skills page becomes a list–detail layout. The description gets its real job: it is the text the agent matches on. A live preview shows the exact catalog line the agent receives.</p></div>
+    <div class="frames">
+      <div class="frame">
+        <span class="frame-cap"><b>Populated</b> · editing a custom skill</span>
+        <div class="options">
+          <nav class="opt-nav">
+            <div class="opt-brand">ROVAI</div>
+            <div class="opt-link"><i class="i i-gear"></i>General</div>
+            <div class="opt-link"><i class="i i-key"></i>Providers</div>
+            <div class="opt-link on"><i class="i i-slash"></i>Skills</div>
+            <div class="opt-link"><i class="i i-plug"></i>MCP servers</div>
+            <div class="opt-link"><i class="i i-clock"></i>Schedules</div>
+            <div class="opt-link"><i class="i i-shield"></i>Privacy</div>
+          </nav>
+          <div class="opt-main">
+            <div class="opt-head"><div><h1 class="opt-title">Skills</h1><p class="opt-sub">Reusable instructions the agent and you can run.</p></div><span class="spacer"></span><button class="btn"><i class="i i-sm i-upload"></i>Import</button><button class="btn btn-primary"><i class="i i-sm i-plus"></i>New skill</button></div>
+            <div class="tabs"><span class="tab on">All<span class="count">12</span></span><span class="tab">Built-in<span class="count">9</span></span><span class="tab">Custom<span class="count">3</span></span><span class="tab">Disabled<span class="count">0</span></span></div>
+            <div class="split" style="flex:1">
+              <div class="list-pane">
+                <div class="li-search"><div class="input"><i class="i i-sm i-search faint"></i><span class="faint">Filter skills</span></div></div>
+                <div class="list">
+                  <div class="li on"><i class="i i-doc-text"></i><div><div class="li-title">Release notes</div><div class="li-sub">Custom · agent + you</div></div><span class="li-meta">2d</span></div>
+                  <div class="li"><i class="i i-search"></i><div><div class="li-title">Research</div><div class="li-sub">Built-in · agent + you</div></div><span class="li-meta">5h</span></div>
+                  <div class="li"><i class="i i-doc-text"></i><div><div class="li-title">Standup draft</div><div class="li-sub">Custom · you only</div></div><span class="li-meta">1w</span></div>
+                  <div class="li"><i class="i i-doc-text"></i><div><div class="li-title">Summarize</div><div class="li-sub">Built-in · agent + you</div></div><span class="li-meta">1h</span></div>
+                  <div class="li"><i class="i i-table"></i><div><div class="li-title">Extract data</div><div class="li-sub">Built-in · agent + you</div></div><span class="li-meta">3d</span></div>
+                  <div class="li"><i class="i i-doc-text"></i><div><div class="li-title">Translate</div><div class="li-sub">Built-in · agent + you</div></div><span class="li-meta">—</span></div>
+                </div>
+              </div>
+              <div class="detail-pane">
+                <div class="hstack" style="margin-bottom:16px"><h2 style="font-size:15px;margin:0">Release notes</h2><span class="tag mono">/release-notes</span><span class="grow"></span><span class="faint" style="font-size:12px">Saved</span><button class="icon-btn"><i class="i i-more"></i></button></div>
+                <div class="field"><span class="label">Who can run it</span>
+                  <div class="seg"><span class="on">You and the agent</span><span>Only you</span><span>Only the agent</span></div>
+                  <span class="field-help">"Only you" keeps it out of the agent's list; it still works as /release-notes.</span></div>
+                <div class="field"><span class="label">When to use it <span class="hint">The agent reads this to decide. Say what it does and when.</span></span>
+                  <div class="textarea">Write a changelog entry from a pull request, compare view or list of commits. Use when the user asks for release notes, a changelog, or "what changed" for a PR.</div>
+                  <span class="field-help num" style="text-align:right">164 / 1024</span></div>
+                <div class="field"><span class="label">Instructions</span>
+                  <div class="textarea" style="min-height:96px">Group changes under Features, Fixes, Breaking. One line per change, user-facing language, no internal ticket numbers. Read the diff when the description is thin…</div></div>
+                <div class="field"><span class="label">What the agent sees</span>
+                  <div class="code">- release-notes: Write a changelog entry from a pull request, compare
+  view or list of commits. Use when the user asks for release notes,…</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen">
+    <div class="screen-head"><span class="screen-no">04</span><h2 class="screen-title">Edge states</h2>
+      <p class="screen-desc">Validation, failure and the catalog budget, each shown in place rather than as a modal.</p></div>
+    <div class="frames">
+      <div class="frame w-420">
+        <span class="frame-cap"><b>Validation</b> · description too vague</span>
+        <div class="card pad">
+          <div class="field" style="margin:0"><span class="label">When to use it</span>
+            <div class="textarea" style="border-color:var(--error);box-shadow:0 0 0 3px var(--error-light);min-height:44px">Notes</div>
+            <span class="field-err"><i class="i i-sm i-alert"></i>Too short for the agent to match on. Describe what it does and when, in at least 40 characters.</span>
+            <span class="field-help">Or set "Who can run it" to Only you.</span></div>
+        </div>
+      </div>
+      <div class="frame w-420">
+        <span class="frame-cap"><b>Failure</b> · skill removed while the turn ran</span>
+        <div class="card pad stack">
+          <div class="attrib" style="margin:0"><i class="i i-xs i-slash"></i>Using skill <span class="name">Release notes</span></div>
+          <div class="banner warn"><i class="i i-alert"></i><div><b>Skill no longer available.</b> It was deleted or disabled during this turn. The answer below uses the default assistant.</div><span></span></div>
+        </div>
+      </div>
+      <div class="frame w-420">
+        <span class="frame-cap"><b>Limit</b> · catalog over budget</span>
+        <div class="card pad">
+          <div class="banner info"><i class="i i-info"></i><div><b>64 skills, agent sees 50.</b> Skills for the current site and recently used skills are listed first. Set rarely used skills to "Only you" to keep them out of the list.</div><span></span></div>
+        </div>
+      </div>
+      <div class="frame w-420">
+        <span class="frame-cap"><b>Loading</b> · settings list</span>
+        <div class="card" style="overflow:hidden">
+          <div class="li"><span class="sk" style="width:16px;height:16px"></span><div class="stack" style="gap:6px"><span class="sk" style="width:140px"></span><span class="sk" style="width:90px"></span></div><span></span></div>
+          <div class="li"><span class="sk" style="width:16px;height:16px"></span><div class="stack" style="gap:6px"><span class="sk" style="width:110px"></span><span class="sk" style="width:80px"></span></div><span></span></div>
+          <div class="li" style="border:0"><span class="sk" style="width:16px;height:16px"></span><div class="stack" style="gap:6px"><span class="sk" style="width:150px"></span><span class="sk" style="width:70px"></span></div><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

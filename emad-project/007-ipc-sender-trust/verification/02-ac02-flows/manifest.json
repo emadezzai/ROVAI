@@ -1,0 +1,38 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/ipc-trust.test.ts -g 'AC-02' tests/integration/inline-action.test.ts tests/integration/selection.test.ts --reporter=json > /tmp/pw-007-ac02.json"
+      ],
+      "started": "2026-11-24T00:27:00Z",
+      "finished": "2026-11-24T00:27:04Z",
+      "exit": 0,
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "e712b5a9e1391ed2b5b240e9b071df64f971344c1d4f1cfb84fe87727b774ff4"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/007-ipc-sender-trust/verification/02-ac02-flows/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:27:21Z",
+      "tree": "git:4574495fa0264b1d3268699cbb9cecc4c46dc0c3",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "8e468319496434660c2c845bb8ff6d6bc11dec820781d05ff400d6f0685c0dda"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "e712b5a9e1391ed2b5b240e9b071df64f971344c1d4f1cfb84fe87727b774ff4",
+    "playwright-report.json": "8e468319496434660c2c845bb8ff6d6bc11dec820781d05ff400d6f0685c0dda"
+  }
+}

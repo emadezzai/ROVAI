@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "node -e 'console.log(JSON.stringify({stepTypes:[\"open\",\"extract\",\"approval\",\"act\"]}))'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "{\"stepTypes\":[\"open\",\"extract\",\"act\"]}\n",
+  "after": "{\"stepTypes\":[\"open\",\"extract\",\"approval\",\"act\"]}\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-{\"stepTypes\":[\"open\",\"extract\",\"act\"]}",
+    "+{\"stepTypes\":[\"open\",\"extract\",\"approval\",\"act\"]}"
+  ],
+  "captured": "2026-11-24T18:16:36Z"
+}

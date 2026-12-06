@@ -1,0 +1,145 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-migrate.test.ts"
+      ],
+      "started": "2026-11-24T11:46:02Z",
+      "finished": "2026-11-24T11:46:05Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "run.log": "53bda3b4be65cd97e1810cd7053c9e3a45c375df39f6f05ee874e3240381c57d"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-migrate.test.ts -t 'broken variant'"
+      ],
+      "started": "2026-11-24T11:46:05Z",
+      "finished": "2026-11-24T11:46:08Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "b74152bd8730be44ab24f2421a6e4e7c59eea2d8e2f59b718c65398d953cb7aa"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "live",
+      "command": [
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/013-multi-provider-ai-sdk/verification/06-ac06-migration PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/013-multi-provider-ai-sdk/verification/06-ac06-migration/playwright-report.json npx playwright test tests/integration/providers-switch.test.ts -g 'AC-06' --reporter=json,list"
+      ],
+      "started": "2026-11-24T11:46:31Z",
+      "finished": "2026-11-24T11:46:38Z",
+      "exit": 0,
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "live.log": "23a11fae530a9d2a381a9b13bd8ea42724e5b2bf1f2ae4fc6bdc931e39f27336",
+        "playwright-report.json": "108bb3a2d0dbe2a20dc2d4636f0bdd049d99efe8608826431066414421216a03",
+        "screenshot.png": "66dbb3dee6b177aba78d565f98fb20a7fbf39f034b9bcb39f88a7b89f6bf795a",
+        "after-storage.txt": "21647f9ad23abb1696a4117c9f885d2a69720f8942ac74e8fe8c9eeb344e222b",
+        "before-storage.txt": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/013-multi-provider-ai-sdk/verification/06-ac06-migration/interrogate.md"
+      ],
+      "at": "2026-11-24T11:46:39Z",
+      "tree": "git:1c6d7ac1fd4346029182dfd0042f39d17999a4e9",
+      "head": "40ad32fa045b71096f0e8107a28a4600b83e059f",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "a99a682863b616a57a6373ec781fdced436a35bf598af1b1453117a9160ca9ca"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-migrate.test.ts"
+      ],
+      "started": "2026-11-24T12:20:36Z",
+      "finished": "2026-11-24T12:20:40Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "run.log": "687c2f454429e03ae6a9c195f57d1ec2a70dd015d61a27d9c8a9176377bcee27"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "broken-variant",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/provider-migrate.test.ts -t 'broken variant'"
+      ],
+      "started": "2026-11-24T12:20:41Z",
+      "finished": "2026-11-24T12:20:46Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "broken-variant.log": "890957720ea3d3892d5e9d0d4ea672183cf11d34b3818aac78811d2b4edf8a9c"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "live",
+      "command": [
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/013-multi-provider-ai-sdk/verification/06-ac06-migration PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/013-multi-provider-ai-sdk/verification/06-ac06-migration/playwright-report.json npx playwright test tests/integration/providers-switch.test.ts -g 'AC-06' --reporter=json,list"
+      ],
+      "started": "2026-11-24T12:21:18Z",
+      "finished": "2026-11-24T12:21:26Z",
+      "exit": 0,
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "live.log": "fcec43f5482b5d64dd8a21144201c60d0c5659c386946f5054ea036548121978",
+        "playwright-report.json": "89e3babf1cd9b5d81acf754e4f95725f80a8680b6a71b0e233a595e937f30c9e",
+        "screenshot.png": "e48cbf3204437e01c6ebcffe293744382e8a9fcf57e86e132cf082f78923389a",
+        "after-storage.txt": "ef87bb1c7c1ff13cd8a9e23ea2384225b1742b43cbabb67b0b3e63b7a4ec400e",
+        "before-storage.txt": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/013-multi-provider-ai-sdk/verification/06-ac06-migration/interrogate.md"
+      ],
+      "at": "2026-11-24T12:21:26Z",
+      "tree": "git:fa98222829b07e74806a9036ecbd616f38640a95",
+      "head": "b51e501e0d98a8711d50241e5fbaba7c4b75314d",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "a99a682863b616a57a6373ec781fdced436a35bf598af1b1453117a9160ca9ca"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "687c2f454429e03ae6a9c195f57d1ec2a70dd015d61a27d9c8a9176377bcee27",
+    "broken-variant.log": "890957720ea3d3892d5e9d0d4ea672183cf11d34b3818aac78811d2b4edf8a9c",
+    "live.log": "fcec43f5482b5d64dd8a21144201c60d0c5659c386946f5054ea036548121978",
+    "playwright-report.json": "89e3babf1cd9b5d81acf754e4f95725f80a8680b6a71b0e233a595e937f30c9e",
+    "screenshot.png": "e48cbf3204437e01c6ebcffe293744382e8a9fcf57e86e132cf082f78923389a",
+    "after-storage.txt": "ef87bb1c7c1ff13cd8a9e23ea2384225b1742b43cbabb67b0b3e63b7a4ec400e",
+    "before-storage.txt": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "interrogate.md": "a99a682863b616a57a6373ec781fdced436a35bf598af1b1453117a9160ca9ca"
+  }
+}

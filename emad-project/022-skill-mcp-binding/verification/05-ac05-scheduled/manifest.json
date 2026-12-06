@@ -1,0 +1,38 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-approval.test.ts tests/unit/router.test.ts"
+      ],
+      "started": "2026-11-24T17:54:46Z",
+      "finished": "2026-11-24T17:54:50Z",
+      "exit": 0,
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "run.log": "6a6a30f370caad1cf91ac9eddea2b533098ba2a12723296d383b65d2d39cc5ad"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/022-skill-mcp-binding/verification/05-ac05-scheduled/interrogate.md"
+      ],
+      "at": "2026-11-24T17:56:08Z",
+      "tree": "git:0ef5fbe6f2d334876ee547d7d17556bdfd98d759",
+      "head": "960b91c5e691d9aa83e40abc977951af756cfa4a",
+      "dirty": true,
+      "files": {
+        "interrogate.md": "481424f20a0f5db6ce00468881d88cd0a58a865631ec4214ee825f1716a9e0df"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "6a6a30f370caad1cf91ac9eddea2b533098ba2a12723296d383b65d2d39cc5ad",
+    "interrogate.md": "481424f20a0f5db6ce00468881d88cd0a58a865631ec4214ee825f1716a9e0df"
+  }
+}

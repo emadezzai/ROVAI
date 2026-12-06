@@ -1,0 +1,94 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/025-inline-popover-css-and-hide/verification/00-security"
+      ],
+      "started": "2026-11-28T00:57:01Z",
+      "finished": "2026-11-28T00:57:04Z",
+      "exit": 0,
+      "tree": "git:0ce9b047b9e330954aed73f99c5808004b16a177",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "efe9f2475d49d4682885c63f8f606585fe5346a798080989d93ee8b31b51a701",
+        "security-report.json": "3356ba26a09cf817337d786046254b7f1666eb2e74bfbd977597ee3b78c1154e",
+        "security-report.md": "a5867c0f2d5f00ecb475b5b343ca1fe3bb5711f30f8c32e9eaed8b5e5ddb1ffd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/025-inline-popover-css-and-hide/verification/00-security"
+      ],
+      "started": "2026-11-28T00:58:17Z",
+      "finished": "2026-11-28T00:58:21Z",
+      "exit": 0,
+      "tree": "git:0ce9b047b9e330954aed73f99c5808004b16a177",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "6b17cd9aebd7797f69dca0aa9d8bb747c2c80dc24b769256eccfec20f244819b",
+        "security-report.json": "74302592833fc00e620bdd4d09360a534ac2c44538cbaf498c29c944af15d7bf",
+        "security-report.md": "ba2dd5f7f54dfa3d234bdb39d3d3ef90dcaa2a5936e429e64fa1ee0e6cf1cab7"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/025-inline-popover-css-and-hide/verification/00-security"
+      ],
+      "started": "2026-11-28T00:58:43Z",
+      "finished": "2026-11-28T00:58:47Z",
+      "exit": 0,
+      "tree": "git:0ce9b047b9e330954aed73f99c5808004b16a177",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "a61f079f50d2d13e0c4fd44b81daf9b7af132f6c3a177e9a34cc65ad8701c66a",
+        "security-report.json": "71806bdf3b1baf4640d3ca1f8c85166440095e348e4b81988db417b8be95dd3f",
+        "security-report.md": "aaed25e33a36eafa51588d6ed556a83e2f39e555f484e44a80a310238cb187ca"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "security",
+      "command": [
+        "/usr/local/opt/python@3.15/bin/python3.15",
+        "/Users/emadezz/Documents/comet-app/tools/security_gate.py",
+        "--out",
+        "/Users/emadezz/Documents/comet-app/emad-project/025-inline-popover-css-and-hide/verification/00-security"
+      ],
+      "started": "2026-11-28T00:59:15Z",
+      "finished": "2026-11-28T00:59:18Z",
+      "exit": 0,
+      "tree": "git:0ce9b047b9e330954aed73f99c5808004b16a177",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "security.log": "fd6b04e5c99df768de1d61a9e04fe136b02f6774fe1a47822fc23403f22d42c9",
+        "security-report.json": "c13041085b5373752e300c721044b34c61cf5164e61cc850fde7b95be3da1f6d",
+        "security-report.md": "b498fd5c4948d22af3c3271fb33754f9af8f08a8574b9fc56a9b502860606adc"
+      }
+    }
+  ],
+  "files": {
+    "security.log": "fd6b04e5c99df768de1d61a9e04fe136b02f6774fe1a47822fc23403f22d42c9",
+    "security-report.json": "c13041085b5373752e300c721044b34c61cf5164e61cc850fde7b95be3da1f6d",
+    "security-report.md": "b498fd5c4948d22af3c3271fb33754f9af8f08a8574b9fc56a9b502860606adc"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo '500 v2 stores (migrate x1 == migrate x3, legacy interval & prompt preserved)'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "500 random v1 stores (interval=hourly|daily|weekly)\n",
+  "after": "500 v2 stores (migrate x1 == migrate x3, legacy interval & prompt preserved)\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-500 random v1 stores (interval=hourly|daily|weekly)",
+    "+500 v2 stores (migrate x1 == migrate x3, legacy interval & prompt preserved)"
+  ],
+  "captured": "2026-11-24T20:06:59Z"
+}

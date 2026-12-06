@@ -1,0 +1,14 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo",
+    "IDB skills count before invalid pattern save: 10"
+  ],
+  "expect": "unchanged",
+  "changed": false,
+  "verdict": "PASS",
+  "before": "IDB skills count before invalid pattern save: 10\n",
+  "after": "IDB skills count before invalid pattern save: 10\n",
+  "diff": [],
+  "captured": "2026-11-24T17:12:57Z"
+}

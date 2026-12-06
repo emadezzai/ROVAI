@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-web-explainer to turn this resource into a complete two-way interactive website in ~/Desktop/websites/."
+  display_name: "Emad Web Explainer"
+  short_description: "Standalone interactive web explainer (~/Desktop/websites/NNN-*) in Egyptian Arabic with Zapier theme, live code runners, and block-by-block code builders"

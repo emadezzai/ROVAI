@@ -1,0 +1,57 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/004-api-key-single-source/verification/04-ac04-masked/screenshot.png",
+        "emad-project/004-api-key-single-source/verification/04-ac04-masked/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:11:08Z",
+      "tree": "git:150c632a42731b22a7ea5ca53e08215bb7158b30",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "94de1c9acad167711628d5140e9ebb63198ff2d46f678019832326124df553e7",
+        "playwright-report.json": "0b9cb28d76850210efbfc2a5ddd950e98fb49831d95c5b1038999c0f8b4282dd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts -g 'AC-04'"
+      ],
+      "started": "2026-11-24T00:11:25Z",
+      "finished": "2026-11-24T00:11:34Z",
+      "exit": 0,
+      "tree": "git:150c632a42731b22a7ea5ca53e08215bb7158b30",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "26083bc2f705024763ed116733303eb684111a5c8b932413f51c33c0195b2465"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts -g 'AC-04'"
+      ],
+      "started": "2026-11-24T00:14:59Z",
+      "finished": "2026-11-24T00:15:09Z",
+      "exit": 0,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "d9259215ae70637d94c6485965eb656e6f088b6721e522250eb87e90cee732ef"
+      }
+    }
+  ],
+  "files": {
+    "screenshot.png": "94de1c9acad167711628d5140e9ebb63198ff2d46f678019832326124df553e7",
+    "playwright-report.json": "0b9cb28d76850210efbfc2a5ddd950e98fb49831d95c5b1038999c0f8b4282dd",
+    "run.log": "d9259215ae70637d94c6485965eb656e6f088b6721e522250eb87e90cee732ef"
+  }
+}

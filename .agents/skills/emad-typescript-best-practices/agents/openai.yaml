@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-typescript-best-practices for this stage of the Emad project workflow."
+  display_name: "Emad Typescript Best Practices"
+  short_description: "TypeScript rules for .ts and .tsx work"

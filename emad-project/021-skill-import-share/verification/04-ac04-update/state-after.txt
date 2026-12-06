@@ -1,0 +1,1 @@
+requires.mcp=[sheets-writer], pendingUpdates=0 (for brand-copy-review)

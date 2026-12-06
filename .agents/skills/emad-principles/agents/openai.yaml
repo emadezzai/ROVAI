@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-principles for this stage of the Emad project workflow."
+  display_name: "Emad Principles"
+  short_description: "Engineering Principles, Delegation & Self-Correction"
+policy:
+  allow_implicit_invocation: false

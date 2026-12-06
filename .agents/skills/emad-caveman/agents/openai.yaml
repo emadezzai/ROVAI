@@ -1,0 +1,4 @@
+interface:
+  default_prompt: "Use $emad-caveman for this stage of the Emad project workflow."
+  display_name: "Emad Caveman"
+  short_description: "Token efficiency, cavecrew subagent compression, and AI-slop removal"

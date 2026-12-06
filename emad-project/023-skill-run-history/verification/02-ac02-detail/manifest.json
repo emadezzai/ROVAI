@@ -1,0 +1,41 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-runs-tab.test.tsx tests/unit/skill-run-stats.test.ts"
+      ],
+      "started": "2026-11-24T20:34:18Z",
+      "finished": "2026-11-24T20:34:24Z",
+      "exit": 0,
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "run.log": "a0f2c5b370efbda4118588250d613ab958bb30533c6a34def2def9afd8b1f92f"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-023-shots/02-run-detail-failed.png",
+        "/tmp/rovai-023-shots/playwright-report.json"
+      ],
+      "at": "2026-11-24T20:34:24Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "02-run-detail-failed.png": "287cd34893e887a5a49f9e1464d57ae16fde5557992bec446869a3b406ee3d10",
+        "playwright-report.json": "dd6212a70750c39d261f76945b451e217d2f1079ce0baf0209be6c77235c19f8"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "a0f2c5b370efbda4118588250d613ab958bb30533c6a34def2def9afd8b1f92f",
+    "02-run-detail-failed.png": "287cd34893e887a5a49f9e1464d57ae16fde5557992bec446869a3b406ee3d10",
+    "playwright-report.json": "dd6212a70750c39d261f76945b451e217d2f1079ce0baf0209be6c77235c19f8"
+  }
+}

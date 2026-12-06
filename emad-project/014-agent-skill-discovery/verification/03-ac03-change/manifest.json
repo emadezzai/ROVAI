@@ -1,0 +1,72 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-attribution.test.tsx"
+      ],
+      "started": "2026-11-24T16:53:44Z",
+      "finished": "2026-11-24T16:53:47Z",
+      "exit": 0,
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "a3cd908bf3f4e840d9fd7b1a59044bc66b6d65a7d2d2290de1f7881667d93eca"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/03-ac03-change/screenshot.png",
+        "emad-project/014-agent-skill-discovery/verification/03-ac03-change/playwright-report.json"
+      ],
+      "at": "2026-11-24T16:53:47Z",
+      "tree": "git:5b4fc953e0a3650156904a272eb0909c6969ec64",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "c36842632faf670d2e06ccb5e1476a06f4feec7227766154307d9e2b1cd523db",
+        "playwright-report.json": "9febb44f2a2f6720ed400bffa8c9cab4f035318c7514e3c2256e158a7cf2b73e"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/014-agent-skill-discovery/verification/03-ac03-change/screenshot.png",
+        "emad-project/014-agent-skill-discovery/verification/03-ac03-change/playwright-report.json"
+      ],
+      "at": "2026-11-24T16:56:11Z",
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "91ac5e0aaf02a7eabf9ee2fd06e7b8c62e4369190192e1dd15e19d8822665c00",
+        "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skill-attribution.test.tsx"
+      ],
+      "started": "2026-11-24T16:57:23Z",
+      "finished": "2026-11-24T16:57:26Z",
+      "exit": 0,
+      "tree": "git:d10ff03baeb621bb522d0620ef680089965f50fe",
+      "head": "a1afdb84d89b4e915593bb2d8776f22712cac55e",
+      "dirty": true,
+      "files": {
+        "run.log": "928344d206dc8ed572899dfb9b7ac4fa50c17488f2e982c89f07dfe9efff0430"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "928344d206dc8ed572899dfb9b7ac4fa50c17488f2e982c89f07dfe9efff0430",
+    "screenshot.png": "91ac5e0aaf02a7eabf9ee2fd06e7b8c62e4369190192e1dd15e19d8822665c00",
+    "playwright-report.json": "c74903f48e3f53b538e79c5aa50c019a9f18a8441b4c7dca837942e1ffde5087"
+  }
+}

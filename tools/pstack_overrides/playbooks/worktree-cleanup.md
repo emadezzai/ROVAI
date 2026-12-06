@@ -1,0 +1,4 @@
+- Deleting a worktree is irreversible work on the Always-pause list. Show the audit and get the user's choice before removing anything.
+- Worktree locations depend on the host (for example `.cursor/worktrees` or `.kilo/worktrees`). Resolve them with `git worktree list`; do not hand-type a path.
+- The audit script is `.agents/skills/emad-playbooks/scripts/worktree-audit.sh`.
+- For concurrent features, keep one worktree per branch/feature and do not let two worktrees edit the same shared artifact. Feature folders are safe to update in parallel; `emad-project/INDEX.md` and `emad-project/CODEBASE-MAP.md` are merge-owned shared files and should be updated by the integration pass after branches merge.

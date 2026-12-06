@@ -1,0 +1,75 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-files.test.ts"
+      ],
+      "started": "2026-11-24T17:40:16Z",
+      "finished": "2026-11-24T17:40:19Z",
+      "exit": 0,
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "run.log": "99783a4482385ec7ed9dc2dd0c2766b82b96c6676db63ff51af78a823ca0d4b0"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo",
+        "skill record saved: no broken refs"
+      ],
+      "at": "2026-11-24T17:40:19Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "00ad8b47c74b425e588d1ff82a5ba2e62354f33e1195614ec52c28c2094da178"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo",
+        "skill record saved with missing ref references/missing-guide.md flagged"
+      ],
+      "at": "2026-11-24T17:40:19Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "f756fcb522055ecb2b89d4d0e5ab4351a0473c63db8ffc2bc49bead6591242e4",
+        "db-proof.json": "89c28f3752f576788b0ec103800797d0b3ebf560d7d3f161c90804016f471448"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/019-skill-bundles/verification/04-ac04-broken-ref/screenshot.png"
+      ],
+      "at": "2026-11-24T17:40:20Z",
+      "tree": "git:c1bea881b7f282337a4197f8e86236c3fe640191",
+      "head": "d555e4dd52b74c48f902540facf070f96beb214b",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "f2097c7271b6683888bea510abbae04adf82bb4cfeedc50bfb9a1ec90cdd1763"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "99783a4482385ec7ed9dc2dd0c2766b82b96c6676db63ff51af78a823ca0d4b0",
+    "state-before.txt": "00ad8b47c74b425e588d1ff82a5ba2e62354f33e1195614ec52c28c2094da178",
+    "state-after.txt": "f756fcb522055ecb2b89d4d0e5ab4351a0473c63db8ffc2bc49bead6591242e4",
+    "db-proof.json": "89c28f3752f576788b0ec103800797d0b3ebf560d7d3f161c90804016f471448",
+    "screenshot.png": "f2097c7271b6683888bea510abbae04adf82bb4cfeedc50bfb9a1ec90cdd1763"
+  }
+}

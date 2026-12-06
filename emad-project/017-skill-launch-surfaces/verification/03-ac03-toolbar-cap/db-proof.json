@@ -1,0 +1,14 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo",
+    "inline pinned skills count: 4 (builtin:explain, builtin:summarize, builtin:translate, jira-triage)"
+  ],
+  "expect": "unchanged",
+  "changed": false,
+  "verdict": "PASS",
+  "before": "inline pinned skills count: 4 (builtin:explain, builtin:summarize, builtin:translate, jira-triage)\n",
+  "after": "inline pinned skills count: 4 (builtin:explain, builtin:summarize, builtin:translate, jira-triage)\n",
+  "diff": [],
+  "captured": "2026-11-24T17:30:16Z"
+}

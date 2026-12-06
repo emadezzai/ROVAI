@@ -1,0 +1,1 @@
+- Record the pause state in `03-execution-log.md` of the active feature folder: what is running, what is done, what is next, and the exact command to resume.

@@ -1,0 +1,51 @@
+{
+  "llm.apiKey": "••••7890",
+  "llm.baseUrl": "http://127.0.0.1:60857",
+  "llm.model": "MiniMax-M3",
+  "providers.migrated": 1,
+  "providers.v1": {
+    "entries": [
+      {
+        "auth": "apiKey",
+        "id": "minimax",
+        "provider": "minimax",
+        "settings": {
+          "baseURL": "http://127.0.0.1:60857/v1"
+        },
+        "status": "ready"
+      }
+    ],
+    "slots": {
+      "agent": {
+        "entryId": "minimax",
+        "modelId": "MiniMax-M3"
+      },
+      "chat": {
+        "entryId": "minimax",
+        "modelId": "MiniMax-M3"
+      },
+      "fast": {
+        "entryId": "minimax",
+        "modelId": "MiniMax-M2.5-highspeed"
+      },
+      "image": {
+        "entryId": "minimax",
+        "modelId": "image-01"
+      },
+      "speech": {
+        "entryId": "minimax",
+        "modelId": "speech-2.8-hd"
+      },
+      "vision": {
+        "entryId": "minimax",
+        "modelId": "MiniMax-M3"
+      }
+    }
+  },
+  "providers.v1.secrets": {
+    "minimax": {
+      "apiKey": "••••7890"
+    }
+  },
+  "schemaVersion": 2
+}

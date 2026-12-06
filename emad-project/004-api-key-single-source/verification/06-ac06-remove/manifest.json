@@ -1,0 +1,68 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/004-api-key-single-source/verification/06-ac06-remove/screenshot.png"
+      ],
+      "at": "2026-11-24T00:11:09Z",
+      "tree": "git:150c632a42731b22a7ea5ca53e08215bb7158b30",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "1d56c935cb520b04b4ce262c13d776f7c6c8844ce610b4b0150a03db7267ac00"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts -g 'AC-06'"
+      ],
+      "started": "2026-11-24T00:11:35Z",
+      "finished": "2026-11-24T00:11:48Z",
+      "exit": 0,
+      "tree": "git:150c632a42731b22a7ea5ca53e08215bb7158b30",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "4183d95028a802c0a69c976866a002a111c32b61732a07142797bc28ce61ba24"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/004-api-key-single-source/verification/06-ac06-remove/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:12:41Z",
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "playwright-report.json": "0b9cb28d76850210efbfc2a5ddd950e98fb49831d95c5b1038999c0f8b4282dd"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/api-key-store.test.ts -g 'AC-06'"
+      ],
+      "started": "2026-11-24T00:15:10Z",
+      "finished": "2026-11-24T00:15:24Z",
+      "exit": 0,
+      "tree": "git:e64048efbe12d2ed0aa8df99f269d133a6e39b09",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "2e880cf23c87d3c404d08c52cf73de0c36a412613c255cbe59918e1405c00a9a"
+      }
+    }
+  ],
+  "files": {
+    "screenshot.png": "1d56c935cb520b04b4ce262c13d776f7c6c8844ce610b4b0150a03db7267ac00",
+    "run.log": "2e880cf23c87d3c404d08c52cf73de0c36a412613c255cbe59918e1405c00a9a",
+    "playwright-report.json": "0b9cb28d76850210efbfc2a5ddd950e98fb49831d95c5b1038999c0f8b4282dd"
+  }
+}

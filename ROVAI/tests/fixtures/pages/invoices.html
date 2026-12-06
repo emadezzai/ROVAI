@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Invoices Fixture</title>
+</head>
+<body>
+  <main>
+    <h1>Monthly Invoices</h1>
+    <div>
+      <label for="date-filter">Date filter</label>
+      <input id="date-filter" data-testid="date-filter" type="text" placeholder="2026-W47" />
+    </div>
+    <table id="invoices-table" data-testid="invoices-table">
+      <thead>
+        <tr><th>Invoice</th><th>Customer</th><th>Amount</th><th>Status</th><th>Action</th></tr>
+      </thead>
+      <tbody data-testid="invoice-rows">
+        <tr>
+          <td>INV-101</td>
+          <td>Acme Corp</td>
+          <td>$420</td>
+          <td>Overdue</td>
+          <td>
+            <button
+              type="button"
+              data-testid="send-reminder-101"
+              onclick="window.__reminderSent = 'INV-101'; this.textContent = 'Sent';"
+            >
+              Send reminder
+            </button>
+          </td>
+        </tr>
+        <tr>
+          <td>INV-102</td>
+          <td>Globex Ltd</td>
+          <td>$190</td>
+          <td>Paid</td>
+          <td><span>Paid</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

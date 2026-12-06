@@ -1,0 +1,74 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/skills-history.test.ts --reporter=list"
+      ],
+      "started": "2026-11-24T20:34:02Z",
+      "finished": "2026-11-24T20:34:15Z",
+      "exit": 0,
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "run.log": "5306a9f91af39c5120d65c83e823979e13a7577f9c9cc4517851d869e11fa263"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo 'skillRuns=0'"
+      ],
+      "at": "2026-11-24T20:34:16Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "645dddd038ab7256a23df20cbd3ac14d312ec5d1eb5e6dc03613a8b93e17a86f"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo 'skillRuns=3 (triggers=[slash,agent,schedule], status=done, version=1)'"
+      ],
+      "at": "2026-11-24T20:34:17Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "6fc1f2f8042456301167cc3799d54b7101dfdbcbba59e47d771912df7eccaaba",
+        "db-proof.json": "bf95428b87921a0d88dc39ba2669d3dca2db0ca631dd7a25c250703fb3e3dd30"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "/tmp/rovai-023-shots/screenshot.png",
+        "/tmp/rovai-023-shots/playwright-report.json"
+      ],
+      "at": "2026-11-24T20:34:17Z",
+      "tree": "git:5e6b153e03b49953343723e6ae61462f60e3d5a6",
+      "head": "51474d4c45947040ceac4f4c368c3e1124f731fd",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "6b9fd33349ef788257c876df3adce6df7f1fc08b54f5f2d8191aa41fe08523d9",
+        "playwright-report.json": "dd6212a70750c39d261f76945b451e217d2f1079ce0baf0209be6c77235c19f8"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "5306a9f91af39c5120d65c83e823979e13a7577f9c9cc4517851d869e11fa263",
+    "state-before.txt": "645dddd038ab7256a23df20cbd3ac14d312ec5d1eb5e6dc03613a8b93e17a86f",
+    "state-after.txt": "6fc1f2f8042456301167cc3799d54b7101dfdbcbba59e47d771912df7eccaaba",
+    "db-proof.json": "bf95428b87921a0d88dc39ba2669d3dca2db0ca631dd7a25c250703fb3e3dd30",
+    "screenshot.png": "6b9fd33349ef788257c876df3adce6df7f1fc08b54f5f2d8191aa41fe08523d9",
+    "playwright-report.json": "dd6212a70750c39d261f76945b451e217d2f1079ce0baf0209be6c77235c19f8"
+  }
+}

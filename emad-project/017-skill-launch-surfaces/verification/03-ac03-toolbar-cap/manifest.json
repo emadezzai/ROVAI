@@ -1,0 +1,75 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skills-settings.test.tsx"
+      ],
+      "started": "2026-11-24T17:30:12Z",
+      "finished": "2026-11-24T17:30:15Z",
+      "exit": 0,
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "run.log": "98dd70a9e6231b5a6364cb4f0fdb47fbb3cf8c6edd66c34fe382cd09966a0e77"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "before",
+      "command": [
+        "echo",
+        "inline pinned skills count: 4 (builtin:explain, builtin:summarize, builtin:translate, jira-triage)"
+      ],
+      "at": "2026-11-24T17:30:16Z",
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "state-before.txt": "a2bc06cc2d47034778d13f9622b9e56fa60ddb12efec98a93a4071edb25b6f69"
+      }
+    },
+    {
+      "kind": "snapshot",
+      "label": "after",
+      "command": [
+        "echo",
+        "inline pinned skills count: 4 (builtin:explain, builtin:summarize, builtin:translate, jira-triage)"
+      ],
+      "at": "2026-11-24T17:30:16Z",
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "verdict": "PASS",
+      "files": {
+        "state-after.txt": "a2bc06cc2d47034778d13f9622b9e56fa60ddb12efec98a93a4071edb25b6f69",
+        "db-proof.json": "008e7abd5f9d885b92c1b910c23455486060ac7476b6cc5f4a8c67f6731c2f9b"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/017-skill-launch-surfaces/verification/03-ac03-toolbar-cap/screenshot.png"
+      ],
+      "at": "2026-11-24T17:30:16Z",
+      "tree": "git:d4efa90bb9f57080201ac1dbacdbe976dd9697e3",
+      "head": "7546a08e73825db18dda17d6f26a552816da11c5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "e93a2b90190d7f7801021eb4cb14995acb13c7b9f986fb99f1bd91e43e0dd8d5"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "98dd70a9e6231b5a6364cb4f0fdb47fbb3cf8c6edd66c34fe382cd09966a0e77",
+    "state-before.txt": "a2bc06cc2d47034778d13f9622b9e56fa60ddb12efec98a93a4071edb25b6f69",
+    "state-after.txt": "a2bc06cc2d47034778d13f9622b9e56fa60ddb12efec98a93a4071edb25b6f69",
+    "db-proof.json": "008e7abd5f9d885b92c1b910c23455486060ac7476b6cc5f4a8c67f6731c2f9b",
+    "screenshot.png": "e93a2b90190d7f7801021eb4cb14995acb13c7b9f986fb99f1bd91e43e0dd8d5"
+  }
+}

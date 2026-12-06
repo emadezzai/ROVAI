@@ -1,0 +1,26 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/skill-suggestions.test.tsx"
+      ],
+      "started": "2026-11-24T17:12:57Z",
+      "finished": "2026-11-24T17:13:00Z",
+      "exit": 0,
+      "tree": "git:a815aed382a2b1f47b4891953b5a593106a774c0",
+      "head": "119ac2aa7f0a28dee5bb89beb414676455e5a2d7",
+      "dirty": true,
+      "files": {
+        "run.log": "0651dfa52cdfe2a15877c489b4b1a78301b4d7148e809483a73e75ce35e74ab5"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "0651dfa52cdfe2a15877c489b4b1a78301b4d7148e809483a73e75ce35e74ab5"
+  }
+}

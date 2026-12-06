@@ -1,0 +1,56 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/conversation-pdf-export.test.ts"
+      ],
+      "started": "2026-12-02T09:40:56Z",
+      "finished": "2026-12-02T09:41:01Z",
+      "exit": 0,
+      "tree": "git:61e9df1e0e4ff40e0b2007ea732385862182ae83",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "35f0ab0be1bc22038cf2dc59edb2b1a1a060e4a508ffe7f70488d683932565ba"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/conversation-pdf-export.test.ts"
+      ],
+      "started": "2026-12-02T09:44:08Z",
+      "finished": "2026-12-02T09:44:14Z",
+      "exit": 0,
+      "tree": "git:e3a18d78acadfe216b9ea4bf8f63c2482fb13e1b",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "6489613d45a60d96779aa3b8296235edfd42124deeb453f8abacc98a062989d4"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/conversation-pdf-export.test.ts"
+      ],
+      "started": "2026-12-02T09:53:58Z",
+      "finished": "2026-12-02T09:54:01Z",
+      "exit": 0,
+      "tree": "git:461e86c262e42bcee080f0be1de8e1426f301a62",
+      "head": "1079e656e9eecfb6298b819fff48f79839d4b0c1",
+      "dirty": true,
+      "files": {
+        "run.log": "24bab20cd42ccaed9739bbf19e491adda520339a7af60abd787b8caa8cdd783e"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "24bab20cd42ccaed9739bbf19e491adda520339a7af60abd787b8caa8cdd783e"
+  }
+}

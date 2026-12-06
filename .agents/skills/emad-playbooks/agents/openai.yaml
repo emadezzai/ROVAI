@@ -1,0 +1,6 @@
+interface:
+  default_prompt: "Use $emad-playbooks for this stage of the Emad project workflow."
+  display_name: "Emad Playbooks"
+  short_description: "Operational Playbooks, 6-Phase Bug Diagnosis, Context Recall & Decision Trails"
+policy:
+  allow_implicit_invocation: false

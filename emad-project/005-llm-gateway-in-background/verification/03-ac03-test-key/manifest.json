@@ -1,0 +1,41 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/llm-gateway.test.ts -g 'AC-03' --reporter=json > /tmp/pw-005-ac03.json"
+      ],
+      "started": "2026-11-24T00:22:48Z",
+      "finished": "2026-11-24T00:22:53Z",
+      "exit": 0,
+      "tree": "git:801040361c61d8d5ff76f86c1ebbfb1055dfff0b",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "66ec2d3db699be6a03fbe0afd4e5caad96529746b72c080519c8255d40f1d1d2"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/005-llm-gateway-in-background/verification/03-ac03-test-key/screenshot.png",
+        "emad-project/005-llm-gateway-in-background/verification/03-ac03-test-key/playwright-report.json"
+      ],
+      "at": "2026-11-24T00:22:57Z",
+      "tree": "git:801040361c61d8d5ff76f86c1ebbfb1055dfff0b",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "95c089661a5e2ae50c9beca3581db968af5c74dfd23274f1874704352b171dba",
+        "playwright-report.json": "43b9fcac591810764842a763b6cbd2161d2f60e470f80dc99cc9234e36c06c6b"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "66ec2d3db699be6a03fbe0afd4e5caad96529746b72c080519c8255d40f1d1d2",
+    "screenshot.png": "95c089661a5e2ae50c9beca3581db968af5c74dfd23274f1874704352b171dba",
+    "playwright-report.json": "43b9fcac591810764842a763b6cbd2161d2f60e470f80dc99cc9234e36c06c6b"
+  }
+}

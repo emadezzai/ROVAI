@@ -1,0 +1,42 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && npx vitest run tests/unit/single-executor.test.ts"
+      ],
+      "started": "2026-11-24T01:40:03Z",
+      "finished": "2026-11-24T01:40:08Z",
+      "exit": 0,
+      "tree": "git:6946bfa97520efea10ff11805b06ad160219da88",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "680db8763bcfc3adb5979b957a5fcf0f4e2458a035dfe4e77f9154d7110893fa"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/single-executor.test.ts"
+      ],
+      "started": "2026-11-24T09:16:32Z",
+      "finished": "2026-11-24T09:16:33Z",
+      "exit": 0,
+      "tree": "git:22ec72bd163ea99e48c28fa77b4ceb491f019070",
+      "head": "4f4722ecd49cf9cac7b103a06bc8f01771160148",
+      "dirty": true,
+      "files": {
+        "run.log": "088549377d3f614ee20bca292bd824447e6c595446507d837f63d03f55bbab3b"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "088549377d3f614ee20bca292bd824447e6c595446507d837f63d03f55bbab3b"
+  }
+}

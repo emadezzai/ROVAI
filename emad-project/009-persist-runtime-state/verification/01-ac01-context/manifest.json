@@ -1,0 +1,55 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/009-persist-runtime-state/verification/01-ac01-context PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/009-persist-runtime-state/verification/01-ac01-context/playwright-report.json npx playwright test tests/integration/sw-lifecycle.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T01:21:49Z",
+      "finished": "2026-11-24T01:22:10Z",
+      "exit": 1,
+      "tree": "git:dc8382d3b2ff34825de7a9aec17646e169554a31",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "6607e8e62224ea5081f9913921ed63f6ba54bfab4be4dd1ef8952be06eaf1565",
+        "ac02-unlocked.png": "128468a2bd417f14e6030782c0081d766053a6145b1c665b2d5fdc1e5dc15a7e",
+        "playwright-report.json": "4e281422c36012e96e6571dbf02a7731e0aae90783d82377a23f1125de6b2ba7",
+        "ac03-interrupted.png": "f22c9a3c2bea6ada5c9f59086a55287db8840d936696943f41d8e23eda970db8"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "bash",
+        "-c",
+        "cd ROVAI && SCREENSHOT_DIR=../emad-project/009-persist-runtime-state/verification/01-ac01-context PLAYWRIGHT_JSON_OUTPUT_NAME=../emad-project/009-persist-runtime-state/verification/01-ac01-context/playwright-report.json npx playwright test tests/integration/sw-lifecycle.test.ts --reporter=json,list"
+      ],
+      "started": "2026-11-24T01:22:37Z",
+      "finished": "2026-11-24T01:22:54Z",
+      "exit": 0,
+      "tree": "git:51c7cbef8c25697c896c84f54f570f808f6df721",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "5daf8e4ba6805601449a390def7bcdd559d0771dc71992e8ad61c9c7abcbdeaa",
+        "ac02-unlocked.png": "128468a2bd417f14e6030782c0081d766053a6145b1c665b2d5fdc1e5dc15a7e",
+        "playwright-report.json": "c9a0c552f901ec002a9e63e056c68e3222784958ae000b785c0cd0b2ef824d55",
+        "ac01-context.png": "1b0d6860860ba8cdbe79bcf40a02bb406e6ecd174c1078a204a48ee526acdd0e",
+        "ac03-interrupted.png": "4d38bfc457ea31253169c0c5434553b337fbd0191f7284abe24b120aaca3ac27"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "5daf8e4ba6805601449a390def7bcdd559d0771dc71992e8ad61c9c7abcbdeaa",
+    "ac02-unlocked.png": "128468a2bd417f14e6030782c0081d766053a6145b1c665b2d5fdc1e5dc15a7e",
+    "playwright-report.json": "c9a0c552f901ec002a9e63e056c68e3222784958ae000b785c0cd0b2ef824d55",
+    "ac03-interrupted.png": "4d38bfc457ea31253169c0c5434553b337fbd0191f7284abe24b120aaca3ac27",
+    "ac01-context.png": "1b0d6860860ba8cdbe79bcf40a02bb406e6ecd174c1078a204a48ee526acdd0e"
+  }
+}

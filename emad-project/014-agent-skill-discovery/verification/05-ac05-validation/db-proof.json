@@ -1,0 +1,13 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "node -e 'const d=require(\"fs\").readFileSync(\"/tmp/rovai-014-shots/ac05-idb-proof.json\",\"utf8\"); console.log(JSON.stringify(JSON.parse(d).after))'"
+  ],
+  "expect": "unchanged",
+  "changed": false,
+  "verdict": "PASS",
+  "before": "[]\n",
+  "after": "[]\n",
+  "diff": [],
+  "captured": "2026-11-24T16:56:12Z"
+}

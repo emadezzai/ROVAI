@@ -1,0 +1,24 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/ci-config.test.ts"
+      ],
+      "started": "2026-11-24T00:39:48Z",
+      "finished": "2026-11-24T00:39:50Z",
+      "exit": 0,
+      "tree": "git:17f715f879b254a303f1f1cb0c8890bc984e87fb",
+      "head": "8d6edfb4a5d82eea9e86c08bcadd3cea641026bd",
+      "dirty": true,
+      "files": {
+        "run.log": "d41bf4826315f77339c87090130cac5648a21919823d6c021a607956ef7b41b0"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "d41bf4826315f77339c87090130cac5648a21919823d6c021a607956ef7b41b0"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/01-ac01-run-order/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/01-ac01-run-order/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:11:26Z",
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "b462719a6e713ee165b59ecddcc9f90db1b012132c29b19439249f6a1a586f40",
+        "playwright-report.json": "c0547779a1c234550e94882d122df4f977318f7f57ab2aaf0e423def317c9ab9"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/skills-workflow.test.ts --reporter=list"
+      ],
+      "started": "2026-11-24T18:11:27Z",
+      "finished": "2026-11-24T18:11:40Z",
+      "exit": 0,
+      "tree": "git:15113455b54df5130985944a644f5b62b026eeab",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "6a9184688100b8d14e8455524c5805021c345abbd38944db4495ae258dcc9ae5"
+      }
+    },
+    {
+      "kind": "attach",
+      "sources": [
+        "emad-project/015-skill-workflow-steps/verification/01-ac01-run-order/screenshot.png",
+        "emad-project/015-skill-workflow-steps/verification/01-ac01-run-order/playwright-report.json"
+      ],
+      "at": "2026-11-24T18:15:59Z",
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "screenshot.png": "0668e886ee41abe9eb51e87c16626fe5f89fa5d56dca9b6d86f2452dc4c2d0c5",
+        "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx playwright test tests/integration/skills-workflow.test.ts --reporter=list"
+      ],
+      "started": "2026-11-24T18:15:59Z",
+      "finished": "2026-11-24T18:16:15Z",
+      "exit": 0,
+      "tree": "git:7ad9cfb2982b3078d605536113e89b2a483cffeb",
+      "head": "e5ddc28717dff60a48484b28f5d38f30453355b5",
+      "dirty": true,
+      "files": {
+        "run.log": "cfb477c1f5838b7dada96639224d6d639741618f104f7cd7eab25ced3bb2e63f"
+      }
+    }
+  ],
+  "files": {
+    "screenshot.png": "0668e886ee41abe9eb51e87c16626fe5f89fa5d56dca9b6d86f2452dc4c2d0c5",
+    "playwright-report.json": "c631a6d97f0433d03f94f902947df89f480f0eae850ec89ab3d09304992bbc26",
+    "run.log": "cfb477c1f5838b7dada96639224d6d639741618f104f7cd7eab25ced3bb2e63f"
+  }
+}

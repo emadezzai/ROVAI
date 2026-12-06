@@ -1,0 +1,40 @@
+{
+  "protocol": "emad-evidence/1",
+  "entries": [
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-output.test.ts tests/unit/skill-table.test.tsx"
+      ],
+      "started": "2026-11-24T18:25:53Z",
+      "finished": "2026-11-24T18:25:56Z",
+      "exit": 0,
+      "tree": "git:ea74c1befa247a7f726592fbbc4c2d25adeab372",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "3a75fbd7389431670b6dde2dddc01292e982d3435ecf0a76fb3cc1780927e11d"
+      }
+    },
+    {
+      "kind": "run",
+      "name": "run",
+      "command": [
+        "cd ROVAI && npx vitest run tests/unit/skills-output.test.ts tests/unit/skill-table.test.tsx"
+      ],
+      "started": "2026-11-24T18:27:42Z",
+      "finished": "2026-11-24T18:27:45Z",
+      "exit": 0,
+      "tree": "git:a832cda11cda053bf08a5715273a59b526ec9e55",
+      "head": "f0f4d9d1e12674832bd8c340047840ea5fcffc99",
+      "dirty": true,
+      "files": {
+        "run.log": "0d73acc2bf32c3f1d36bf011cccaa5b387ba8df3f2425fa27cd1bb6f1d438c03"
+      }
+    }
+  ],
+  "files": {
+    "run.log": "0d73acc2bf32c3f1d36bf011cccaa5b387ba8df3f2425fa27cd1bb6f1d438c03"
+  }
+}

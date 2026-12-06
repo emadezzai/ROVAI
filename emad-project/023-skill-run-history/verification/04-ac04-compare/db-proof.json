@@ -1,0 +1,19 @@
+{
+  "protocol": "emad-evidence/1",
+  "query": [
+    "echo 'skillVersions=[v1,v2], fieldDiffs>0, fileDiffs=[references/guide.md:added]'"
+  ],
+  "expect": "changed",
+  "changed": true,
+  "verdict": "PASS",
+  "before": "skillVersions=[v1(init)]\n",
+  "after": "skillVersions=[v1,v2], fieldDiffs>0, fileDiffs=[references/guide.md:added]\n",
+  "diff": [
+    "--- before",
+    "+++ after",
+    "@@ -1 +1 @@",
+    "-skillVersions=[v1(init)]",
+    "+skillVersions=[v1,v2], fieldDiffs>0, fileDiffs=[references/guide.md:added]"
+  ],
+  "captured": "2026-11-24T20:34:37Z"
+}
