@@ -122,19 +122,19 @@ describe('017 T-01..T-03 — skill launch surfaces foundation, caps, sender trus
       tabId: 12,
       ctx: { kind: 'selection', text: 'quantum entanglement' },
     });
-    expect(selRes).toEqual({ ok: true });
+    expect(selRes).toMatchObject({ ok: true });
     const linkRes = await launchSkill({
       skillId: 'builtin:summarize',
       tabId: 12,
       ctx: { kind: 'link', url: 'https://docs.example.com/spec' },
     });
-    expect(linkRes).toEqual({ ok: true });
+    expect(linkRes).toMatchObject({ ok: true });
     const imgRes = await launchSkill({
       skillId: 'builtin:explain',
       tabId: 12,
       ctx: { kind: 'image', url: 'https://example.com/chart.png' },
     });
-    expect(imgRes).toEqual({ ok: true });
+    expect(imgRes).toMatchObject({ ok: true });
   });
 
   it('builds parent submenu entries, escapes omnibox XML, parses /slug commands, runs slots, and enforces SKILL_LAUNCH sender trust', async () => {

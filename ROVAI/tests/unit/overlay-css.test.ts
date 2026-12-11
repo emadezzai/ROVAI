@@ -20,25 +20,25 @@ describe('8.T1 — File test: CSS properties', () => {
     expect(content).toMatch(/inherits:\s*false/);
   });
 
-  it('verifies animation: a 1250ms linear infinite', () => {
+  it('verifies animation: a 1600ms linear infinite', () => {
     const content = readFileSync(overlayCssPath, 'utf8');
-    expect(content).toMatch(/animation:\s*a\s+1250ms\s+linear\s+infinite/);
+    expect(content).toMatch(/animation:\s*a\s+1600ms\s+linear\s+infinite/);
   });
 
   it('verifies conic-gradient definition in root tokens', () => {
     const content = readFileSync(overlayCssPath, 'utf8');
     expect(content).toContain('--overlay-gradient');
     expect(content).toContain('conic-gradient');
-    expect(content).toContain('#20808d');
-    expect(content).toContain('#34d399');
-    expect(content).toContain('#a78bfa');
-    expect(content).toContain('#f472b6');
+    expect(content).toContain('#FF4F01');
+    expect(content).toContain('#FF8A66');
+    expect(content).toContain('#FFB347');
+    expect(content).toContain('#FFD166');
   });
 
   it('verifies #cc-overlay-border styles and blur filter', () => {
     const content = readFileSync(overlayCssPath, 'utf8');
     expect(content).toContain('#cc-overlay-border');
-    expect(content).toContain('filter: blur(24px)');
+    expect(content).toContain('filter: blur(20px)');
     expect(content).toContain('border-image: var(--overlay-gradient) 1');
     expect(content).toContain('#cc-overlay-border.active');
   });

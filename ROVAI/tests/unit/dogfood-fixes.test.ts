@@ -55,6 +55,24 @@ describe('027 dogfood regression suite — root causes', () => {
     }
   });
 
+  it('029: after a page action, merely announcing the next action is not a final answer', () => {
+    const task = new AgentTask({
+      taskId: 'test-stall-1',
+      initialPrompt: 'حل الكويز',
+      reflection: 'on-mutation',
+      overlay: 'never',
+      checkpoint: false,
+      skipInitialObservation: true,
+    });
+    Object.assign(task as unknown as Record<string, unknown>, { currentStep: 3, usedMutatingTool: true });
+
+    for (const reply of ['هضغط Submit', 'خليني أضغط على الزرار', 'دلوقتي هختار الإجابة التانية', 'Now I will click Submit']) {
+      const decision = task.shouldStop({ assistantText: reply, toolCalls: [], toolResults: [] });
+      expect(decision.reason, reply).toBe('missing_completion');
+    }
+    expect(task.shouldStop({ assistantText: 'ضغطت Submit والإجابة اتسجلت.', toolCalls: [], toolResults: [] }).shouldStop).toBe(true);
+  });
+
   it('Bug 3: ConversationHistory.trim preserves user-first invariant and compacts old screenshots', () => {
     const hist = new ConversationHistory('test-trim');
     hist.addUserMessage('Start a long task');

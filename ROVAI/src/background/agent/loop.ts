@@ -722,7 +722,8 @@ export class AgentTask {
     // instead of keeping the spinner + Stop button stuck waiting for a redundant task_complete call.
     const isShortStall =
       trimmedText.length < 90 &&
-      /^(let me|i'll|i will|now i|checking|searching|clicking|خليني|هفتح|هدور|هبحث|سأقوم|جاري)\b/i.test(trimmedText);
+      // Not `\b`: it is ASCII-only, so it never matched after an Arabic word.
+      /^(دلوقتي\s+)?(let me|i'll|i will|now i|checking|searching|clicking|خليني|هفتح|هدور|هبحث|هضغط|هدوس|هكتب|هختار|هقرا|سأقوم|جاري)(?![\p{L}\p{N}])/iu.test(trimmedText);
     const hasSubstantiveFinalAnswer =
       stepResult.toolCalls.length === 0 &&
       this.currentStep > 1 &&

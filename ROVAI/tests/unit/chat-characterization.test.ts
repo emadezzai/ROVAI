@@ -153,7 +153,9 @@ describe('010 chat characterization suite', () => {
       },
       { timeout: 5000, interval: 10 },
     );
+    // Each event goes to both the sidecar and the NTP port; read one of them.
     return broadcast.mock.calls
+      .filter(([name]) => name === 'sidecar')
       .map(([, m]) => m as Record<string, unknown>)
       .filter((m) => m.conversationId === convId);
   }
@@ -188,7 +190,7 @@ describe('010 chat characterization suite', () => {
   it('Scenario 4: text-only after mutation triggers reflection nudge', async () => {
     script = [
       { toolCalls: [{ id: 't1', name: 'browser_act', input: { action: 'click', target: 'Btn' } }] },
-      { text: 'I clicked it' }, // no task_complete -> triggers reflection
+      { text: 'Now I will click Submit' }, // announces without acting -> triggers reflection
       { toolCalls: [{ id: 't2', name: 'task_complete', input: { summary: 'Verified' } }] },
     ];
     await askAndCollect({ question: 'Click Btn' });

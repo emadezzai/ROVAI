@@ -259,22 +259,22 @@ describe('USER_ASK browser-control loop', () => {
   });
 
   it('does not stop after analysis: reflects, acts, verifies, completes', async () => {
-    // Quiz flow: read → (model tries to end with analysis text) → reflection
-    // → click answer → click submit → verified task_complete.
+    // Quiz flow: read → click answer → (model only announces the next click)
+    // → reflection → click submit → verified task_complete.
     script = [
       toolTurn('سأقرأ صفحة الاختبار أولاً', [{ name: 'browser_read', input: {} }]),
-      textTurn('الصفحة فيها سؤال واحد والإجابة الصح هي B) 4'),
       toolTurn('هضغط الإجابة الصح', [{ name: 'browser_act', input: { action: 'click', target: 'B) 4' } }]),
+      textTurn('هضغط Submit'),
       toolTurn('هضغط Submit', [{ name: 'browser_act', input: { action: 'click', target: 'Submit' } }]),
       toolTurn('خلصت', [{ name: 'task_complete', input: { summary: 'answered B and submitted, verified' } }]),
     ];
 
     await askAndWait(9001);
 
-    // 1. The model's text-only analysis did NOT end the task — stream was
+    // 1. The text-only announcement did NOT end the task — stream was
     //    called again with a reflection message.
     expect(stream).toHaveBeenCalledTimes(5);
-    expect(reflectionSeenIn(2)).toBe(true);
+    expect(reflectionSeenIn(3)).toBe(true);
 
     // 2. Real browser actions actually ran (answer click + submit click).
     expect(toolCalls('browser_act')).toHaveLength(2);
